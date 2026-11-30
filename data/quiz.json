@@ -1,0 +1,395 @@
+{
+  "title": "Which species are you?",
+  "blurb": "Seven short questions. Your result is one of the Alien Index species, with its current Earth-file art. This is a personality quiz, not a science claim. The aliens are fiction.",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Where would you rather spend a quiet hour?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Under cold water, where the maps are remembered, not written.",
+          "scores": {
+            "ventkin": 3,
+            "icecutters": 1,
+            "hazedrift": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "In a warm workshop, fixing what other people gave up on.",
+          "scores": {
+            "icecutters": 3,
+            "junkwrights": 2,
+            "lodestars": 2,
+            "slagbacks": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "At a desk, writing every price so a promise can’t slip.",
+          "scores": {
+            "red-watchers": 3,
+            "bronzeridge": 2,
+            "the-forgotten-men": 1
+          }
+        },
+        {
+          "id": "d",
+          "label": "In a garden, checking on things that are still growing.",
+          "scores": {
+            "greenlings": 3,
+            "wellkeepers": 2,
+            "the-kindled": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "What do you pack first?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "A sealed jar of something useful.",
+          "scores": {
+            "ventkin": 2,
+            "wellkeepers": 3,
+            "hazedrift": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "A tool, a spare part, or a pair of gloves.",
+          "scores": {
+            "lodestars": 3,
+            "icecutters": 2,
+            "junkwrights": 2,
+            "slagbacks": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "A ledger, a seal, or a copy of the paperwork.",
+          "scores": {
+            "red-watchers": 3,
+            "bronzeridge": 3,
+            "the-forgotten-men": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "A secret, a rumor, or a story you haven’t told yet.",
+          "scores": {
+            "the-hushed": 3,
+            "mimics": 1,
+            "the-forgotten-men": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "A deal goes sideways. What do you do?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Write it down and never change the price again.",
+          "scores": {
+            "red-watchers": 3,
+            "bronzeridge": 2,
+            "greylight": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "Stay and fix the broken part yourself.",
+          "scores": {
+            "lodestars": 3,
+            "icecutters": 2,
+            "wellkeepers": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "Say almost nothing, and keep the useful piece of the story.",
+          "scores": {
+            "the-hushed": 3,
+            "hazedrift": 1,
+            "farfallen": 1
+          }
+        },
+        {
+          "id": "d",
+          "label": "Salvage what’s left and make something new from it.",
+          "scores": {
+            "junkwrights": 3,
+            "slagbacks": 1,
+            "greenlings": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "What’s your pace?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Slow. A puddle can take all day.",
+          "scores": {
+            "hazedrift": 3,
+            "the-hushed": 1,
+            "veilborn": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "Steady crew work, on a schedule, until the job is done.",
+          "scores": {
+            "icecutters": 3,
+            "lodestars": 2,
+            "wellkeepers": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "Careful counting, then a decision.",
+          "scores": {
+            "red-watchers": 2,
+            "bronzeridge": 2,
+            "greylight": 3,
+            "darkreed": 1
+          }
+        },
+        {
+          "id": "d",
+          "label": "Quick, warm, and a little too bright for the seedlings.",
+          "scores": {
+            "the-kindled": 3,
+            "slagbacks": 2,
+            "greenlings": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Who do you want beside you?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "A work crew that already knows the vents and the tools.",
+          "scores": {
+            "icecutters": 3,
+            "ventkin": 2,
+            "lodestars": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "One trusted escort who will keep a single crate safe.",
+          "scores": {
+            "lodestars": 3,
+            "wellkeepers": 2,
+            "edgewardens": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "Almost no one. Quiet is easier.",
+          "scores": {
+            "the-hushed": 3,
+            "farfallen": 2,
+            "hazedrift": 1
+          }
+        },
+        {
+          "id": "d",
+          "label": "Whoever needs a fair inspection, even if they don’t want one.",
+          "scores": {
+            "bronzeridge": 3,
+            "the-forgotten-men": 3,
+            "red-watchers": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "Which job would you take on the ship?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Keep the water clean and the lamps on.",
+          "scores": {
+            "wellkeepers": 3,
+            "ventkin": 2,
+            "lodestars": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "Cut a path, or keep a path from freezing shut.",
+          "scores": {
+            "icecutters": 3,
+            "edgewardens": 2,
+            "slagbacks": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "Weigh the cargo and write the Manifest line.",
+          "scores": {
+            "bronzeridge": 3,
+            "red-watchers": 2,
+            "the-forgotten-men": 2,
+            "edgewardens": 1
+          }
+        },
+        {
+          "id": "d",
+          "label": "Tend the living things along the lounge wall.",
+          "scores": {
+            "greenlings": 3,
+            "the-kindled": 2,
+            "amberhive": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "If you had one rule, what would it be?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Keep it cold, or keep it wet. Heat is a problem.",
+          "scores": {
+            "hazedrift": 3,
+            "ventkin": 3,
+            "farfallen": 2,
+            "icecutters": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "If it’s broken, repair it. If it’s scrap, it still has a use.",
+          "scores": {
+            "lodestars": 2,
+            "junkwrights": 3,
+            "icecutters": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "A promise written down is a promise kept.",
+          "scores": {
+            "red-watchers": 3,
+            "bronzeridge": 3,
+            "the-forgotten-men": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "Don’t say more than you mean to.",
+          "scores": {
+            "the-hushed": 3,
+            "hazedrift": 1,
+            "mimics": 1
+          }
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "ventkin",
+      "name": "Ventkin",
+      "slug": "ventkin",
+      "index": "archives.html#brine-court",
+      "home": "Europa, a moon of Jupiter",
+      "blurb": "You remember the safe paths and you keep what matters sealed. Warmth is a risk, and a careful jar is a kind of promise. People trust you with the wet cargo because you never pretend it can live in the dry air."
+    },
+    {
+      "id": "icecutters",
+      "name": "Icecutters",
+      "slug": "icecutters",
+      "index": "archives.html#plume-kin",
+      "home": "Enceladus, a moon of Saturn",
+      "blurb": "You open a path and you keep it open. The work is cold, the window is short, and you would rather cut a fresh channel than wait for someone else to do it. Just don’t dawdle: some jobs only keep for one trip."
+    },
+    {
+      "id": "hazedrift",
+      "name": "Hazedrift",
+      "slug": "hazedrift",
+      "index": "archives.html#haze-wick",
+      "home": "Titan, a moon of Saturn",
+      "blurb": "You take the long way across a puddle and you like your world kept at its own temperature. Warm rooms feel like a threat, not a comfort. People who rush past you miss the pigment in the air."
+    },
+    {
+      "id": "red-watchers",
+      "name": "Red Watchers",
+      "slug": "red-watchers",
+      "index": "archives.html#red-ledger",
+      "home": "Mars",
+      "blurb": "You write the price once and you mean it. A broken promise is worse than a hard bargain, and a tally book is how you sleep at night. Dry worlds run on records, and you are the one who keeps them straight."
+    },
+    {
+      "id": "wellkeepers",
+      "name": "Wellkeepers",
+      "slug": "wellkeepers",
+      "index": "archives.html#wellhold",
+      "home": "Ceres, in the asteroid belt",
+      "blurb": "You keep the lamps on and the water moving, even when that means a long haul with a bucket. Useful work matters more than a perfect deal. When the lights fail, you are already on the way down with spare parts."
+    },
+    {
+      "id": "lodestars",
+      "name": "Lodestars",
+      "slug": "lodestars",
+      "index": "archives.html#ganymede-yard",
+      "home": "Ganymede, a moon of Jupiter",
+      "blurb": "You are the escort and the repair crew. Lodestars are robots: surveyors out front, builders in the hold, paid in metal, loyal to the crate they agreed to keep safe. If someone is eyeing the magnets, you wave and you stay on the job."
+    },
+    {
+      "id": "junkwrights",
+      "name": "Junkwrights",
+      "slug": "junkwrights",
+      "index": "archives.html#scrap-wake",
+      "home": "The dust ring around Fomalhaut",
+      "blurb": "Nothing is worth nothing if you’re looking closely. You can make a useful piece from a spoiled crate, and you notice hardware other people have given up on. Just try not to unhook a magnet that still belongs to someone."
+    },
+    {
+      "id": "bronzeridge",
+      "name": "Bronzeridge",
+      "slug": "bronzeridge",
+      "index": "archives.html#keel-scale",
+      "home": "Kepler-452b",
+      "blurb": "The papers have to match the face. You would rather halt a deal than let a perfect seal hide a bad copy. People call it picky. You call it how the lane stays honest."
+    },
+    {
+      "id": "greenlings",
+      "name": "Greenlings",
+      "slug": "greenlings",
+      "index": "archives.html#pip-moss",
+      "home": "Proxima Centauri b",
+      "blurb": "You take care of what’s still growing, and you think a garden gnome might be a cousin. Living cargo needs time, not a hot lamp all night. Give you a seedling and a little patience, and you’ll hand back more than you were given."
+    },
+    {
+      "id": "the-hushed",
+      "name": "The Hushed",
+      "slug": "the-hushed",
+      "index": "archives.html#quiet-margin",
+      "home": "Epsilon Eridani",
+      "blurb": "You listen more than you talk, and you don’t give answers away for free. A quiet mouth — and The Hushed have none — can still hold a route tip. People who want the story will have to trade something true for it."
+    },
+    {
+      "id": "the-forgotten-men",
+      "name": "The Forgotten Men",
+      "slug": "the-forgotten-men",
+      "index": "archives.html#plain-coat",
+      "home": "Barnard's Star (they say; the paperwork is unclear)",
+      "blurb": "You want the copy, the record, the missing line on the Manifest. You will follow a trail of offcuts if that’s what the audit needs. Other people forget. You file."
+    }
+  ]
+}

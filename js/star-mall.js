@@ -1,4 +1,4 @@
-/* Star Mall — one trading post per Alien Index species. Preview only. */
+/* Star Mall — one trading post per Alien Index species. */
 (function () {
   "use strict";
 

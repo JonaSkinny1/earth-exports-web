@@ -1,0 +1,28 @@
+{
+  "title": "Captain’s Log",
+  "eyebrow": "Workshop diary · Cosmic Voyager build",
+  "blurb": "Behind-the-scenes notes from the Cosmic Voyager basement build and the printer bay. This preview is seeded with sample entries so you can see how the page will work. They are placeholders. They do not describe real build events that have been logged here yet.",
+  "posts": [
+    {
+      "id": "sample-how",
+      "sample": true,
+      "dateLabel": "Sample · placeholder · no real date",
+      "title": "How this log will be used",
+      "body": "When there is a real update, it will land here with a real date: a photo from the printer bay, a note on a hull piece, or a short diary line about the Cosmic Voyager build. This entry is only a sample of that format. Nothing in it claims a print, a paint session, or a build step has happened."
+    },
+    {
+      "id": "sample-printer",
+      "sample": true,
+      "dateLabel": "Sample · placeholder · no real date",
+      "title": "Printer-bay entry (format only)",
+      "body": "A finished printer-bay post would name the part, the material, and whether the test print passed. It would carry a real date and a photo once those exist. This card is a blank to hold that shape. There is no test print being announced in this preview."
+    },
+    {
+      "id": "sample-hull",
+      "sample": true,
+      "dateLabel": "Sample · placeholder · no real date",
+      "title": "Hull and lounge notes (format only)",
+      "body": "Later entries can cover the basement ship’s hull, the lounge wall, or a fixture that got finished. Until a real note is ready, this stays a clearly marked placeholder so the page isn’t empty, and so no one has to invent a work day that didn’t happen."
+    }
+  ]
+}

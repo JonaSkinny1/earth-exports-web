@@ -1,0 +1,477 @@
+{
+  "title": "Pocket Scanner",
+  "blurb": "Type a species file name, an Alien Index code (SOL-01, BY-07), or a card slug to open a short secret log. If your browser allows it, you can also point the camera at a QR code. Nothing is stored on a server. Index codes follow the Alien Index order; they are scanner conveniences, not a new book numbering.",
+  "qrHint": "A QR can encode a species slug (ventkin), an Index code (SOL-01), or a full link to this page with ?q=ventkin.",
+  "files": [
+    {
+      "code": "SOL-01",
+      "id": "brine-court",
+      "slug": "ventkin",
+      "name": "Ventkin",
+      "aliases": [
+        "SOL-01",
+        "brine-court",
+        "ventkin",
+        "Ventkin",
+        "ventkin",
+        "SOL01"
+      ],
+      "art": "images/cards/ventkin-ee.webp",
+      "index": "archives.html#brine-court",
+      "log": "Private note, not for the Manifest: the elders still argue over which vent map is oldest. The sealed brine is the easy part. The memory is the cargo they won’t sell.",
+      "kind": "species"
+    },
+    {
+      "code": "SOL-02",
+      "id": "plume-kin",
+      "slug": "icecutters",
+      "name": "Icecutters",
+      "aliases": [
+        "SOL-02",
+        "plume-kin",
+        "icecutters",
+        "Icecutters",
+        "icecutters",
+        "SOL02"
+      ],
+      "art": "images/cards/icecutters-ee.webp",
+      "index": "archives.html#plume-kin",
+      "log": "A crack that freezes shut is a dead city. Tonight’s cut is already aging. If the hauler is late, the jar will look full and be empty.",
+      "kind": "species"
+    },
+    {
+      "code": "SOL-03",
+      "id": "haze-wick",
+      "slug": "hazedrift",
+      "name": "Hazedrift",
+      "aliases": [
+        "SOL-03",
+        "haze-wick",
+        "hazedrift",
+        "Hazedrift",
+        "hazedrift",
+        "SOL03"
+      ],
+      "art": "images/cards/hazedrift-ee.webp",
+      "index": "archives.html#haze-wick",
+      "log": "The pigment is fine if the hold stays Titan-cold. A dock that smells like Io sulfur is a dock we walk past, even if the price is friendly.",
+      "kind": "species"
+    },
+    {
+      "code": "SOL-04",
+      "id": "glass-lung",
+      "slug": "veilborn",
+      "name": "Veilborn",
+      "aliases": [
+        "SOL-04",
+        "glass-lung",
+        "veilborn",
+        "Veilborn",
+        "veilborn",
+        "SOL04"
+      ],
+      "art": "images/cards/veilborn-ee.webp",
+      "index": "archives.html#glass-lung",
+      "log": "They held a jar of ocean water to the light for a long time and did not speak. Helion is what they actually want. The vault stays locked.",
+      "kind": "species"
+    },
+    {
+      "code": "SOL-05",
+      "id": "red-ledger",
+      "slug": "red-watchers",
+      "name": "Red Watchers",
+      "aliases": [
+        "SOL-05",
+        "red-ledger",
+        "red-watchers",
+        "Red Watchers",
+        "red watchers",
+        "SOL05"
+      ],
+      "art": "images/cards/red-watchers-ee.webp",
+      "index": "archives.html#red-ledger",
+      "log": "Price written, price kept. They sent a red dust jar home with the last sale, whether we wanted it or not. The Veilborn will not meet us until it’s off the ship.",
+      "kind": "species"
+    },
+    {
+      "code": "SOL-06",
+      "id": "cinder-mote",
+      "slug": "slagbacks",
+      "name": "Slagbacks",
+      "aliases": [
+        "SOL-06",
+        "cinder-mote",
+        "slagbacks",
+        "Slagbacks",
+        "slagbacks",
+        "SOL06"
+      ],
+      "art": "images/cards/slagbacks-ee.webp",
+      "index": "archives.html#cinder-mote",
+      "log": "The cake is hot. They bought oven mitts at double and said they were for a friend. Do not stow this crate next to any ice, for anyone’s sake.",
+      "kind": "species"
+    },
+    {
+      "code": "SOL-07",
+      "id": "wellhold",
+      "slug": "wellkeepers",
+      "name": "Wellkeepers",
+      "aliases": [
+        "SOL-07",
+        "wellhold",
+        "wellkeepers",
+        "Wellkeepers",
+        "wellkeepers",
+        "SOL07"
+      ],
+      "art": "images/cards/wellkeepers-ee.webp",
+      "index": "archives.html#wellhold",
+      "log": "When the lamps failed, they still offered a bucket for every good we brought. The captain took one. The rest, they said, was what we’re here for.",
+      "kind": "species"
+    },
+    {
+      "code": "SOL-08",
+      "id": "cold-wake",
+      "slug": "farfallen",
+      "name": "Farfallen",
+      "aliases": [
+        "SOL-08",
+        "cold-wake",
+        "farfallen",
+        "Farfallen",
+        "farfallen",
+        "SOL08"
+      ],
+      "art": "images/cards/farfallen-ee.webp",
+      "index": "archives.html#cold-wake",
+      "log": "Nitrogen ice left Triton at a high value and has already lost a little in the hold. They find that funny. We do not.",
+      "kind": "species"
+    },
+    {
+      "code": "SOL-09",
+      "id": "ganymede-yard",
+      "slug": "lodestars",
+      "name": "Lodestars",
+      "aliases": [
+        "SOL-09",
+        "ganymede-yard",
+        "lodestars",
+        "Lodestars",
+        "lodestars",
+        "SOL09"
+      ],
+      "art": "images/cards/lodestars-ee.webp",
+      "index": "archives.html#ganymede-yard",
+      "log": "Two robots on the escort: a lantern out front, a builder in the hold, paid in metal. A Junkwright skiff eyed the magnets, got a wave, and left.",
+      "kind": "species"
+    },
+    {
+      "code": "SOL-10",
+      "id": "charon-scale",
+      "slug": "edgewardens",
+      "name": "Edgewardens",
+      "aliases": [
+        "SOL-10",
+        "charon-scale",
+        "edgewardens",
+        "Edgewardens",
+        "edgewardens",
+        "SOL10"
+      ],
+      "art": "images/cards/edgewardens-ee.webp",
+      "index": "archives.html#charon-scale",
+      "log": "Weigh-stone issued; one good now has a fixed price at the table. Twenty minutes later a visitor skipped the toll. The record is slow, and it is complete.",
+      "kind": "species"
+    },
+    {
+      "code": "SOL-11",
+      "id": "tumble-fair",
+      "slug": "starwake-comet",
+      "name": "Starwake Comet",
+      "aliases": [
+        "SOL-11",
+        "tumble-fair",
+        "starwake-comet",
+        "Starwake Comet",
+        "starwake comet",
+        "SOL11"
+      ],
+      "art": "images/cards/starwake-comet-ee.webp",
+      "index": "archives.html#tumble-fair",
+      "log": "They sold a face-down crate and were gone before the ink dried. Sometimes the crate holds comet ice. Sometimes it holds nothing. One time, it didn’t.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-01",
+      "id": "ash-court",
+      "slug": "greylight",
+      "name": "Greylight",
+      "aliases": [
+        "BY-01",
+        "ash-court",
+        "greylight",
+        "Greylight",
+        "greylight",
+        "BY01"
+      ],
+      "art": "images/cards/greylight-ee.webp",
+      "index": "archives.html#ash-court",
+      "log": "They live in the twilight band and they will recount a deal until the numbers sit still. Carry pale cloth onto their dock and the conversation ends.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-02",
+      "id": "keel-scale",
+      "slug": "bronzeridge",
+      "name": "Bronzeridge",
+      "aliases": [
+        "BY-02",
+        "keel-scale",
+        "bronzeridge",
+        "Bronzeridge",
+        "bronzeridge",
+        "BY02"
+      ],
+      "art": "images/cards/bronzeridge-ee.webp",
+      "index": "archives.html#keel-scale",
+      "log": "Inspection held. Face did not match the papers. Cords seized. The fine is already in the ledger, in a hand that does not hurry.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-03",
+      "id": "bright-holt",
+      "slug": "ceti-highborn",
+      "name": "Ceti Highborn",
+      "aliases": [
+        "BY-03",
+        "bright-holt",
+        "ceti-highborn",
+        "Ceti Highborn",
+        "ceti highborn",
+        "BY03"
+      ],
+      "art": "images/cards/ceti-highborn-ee.webp",
+      "index": "archives.html#bright-holt",
+      "log": "They will pay late, and they will pay the bonus. The cloth is light. Greylight will not look at us while we still have it in the hold.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-04",
+      "id": "reed-tally",
+      "slug": "darkreed",
+      "name": "Darkreed",
+      "aliases": [
+        "BY-04",
+        "reed-tally",
+        "darkreed",
+        "Darkreed",
+        "darkreed",
+        "BY04"
+      ],
+      "art": "images/cards/darkreed-ee.webp",
+      "index": "archives.html#reed-tally",
+      "log": "Four crates arrived. Three were counted. The fourth is still sitting on the dock because four is not a number they will take.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-05",
+      "id": "lamp-drift",
+      "slug": "the-kindled",
+      "name": "The Kindled",
+      "aliases": [
+        "BY-05",
+        "lamp-drift",
+        "the-kindled",
+        "The Kindled",
+        "the kindled",
+        "BY05"
+      ],
+      "art": "images/cards/the-kindled-ee.webp",
+      "index": "archives.html#lamp-drift",
+      "log": "One free answer per visit, given before we asked. The Hushed went quiet for the rest of the run. The jar of living light stays covered around seedlings.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-06",
+      "id": "waxwright-hive",
+      "slug": "amberhive",
+      "name": "Amberhive",
+      "aliases": [
+        "BY-06",
+        "waxwright-hive",
+        "amberhive",
+        "Amberhive",
+        "amberhive",
+        "BY06"
+      ],
+      "art": "images/cards/amberhive-ee.webp",
+      "index": "archives.html#waxwright-hive",
+      "log": "Six-sided tiles, priced as loyalty: the second deal in a row cost more. Darkreed will not take a crate that still smells like wax.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-07",
+      "id": "pip-moss",
+      "slug": "greenlings",
+      "name": "Greenlings",
+      "aliases": [
+        "BY-07",
+        "pip-moss",
+        "greenlings",
+        "Greenlings",
+        "greenlings",
+        "BY07"
+      ],
+      "art": "images/cards/greenlings-ee.webp",
+      "index": "archives.html#pip-moss",
+      "log": "The seedling will be a crop if we give it time. A garden gnome from Earth made them kinder than the price list suggested. No living light in that hold.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-08",
+      "id": "plain-coat",
+      "slug": "the-forgotten-men",
+      "name": "The Forgotten Men",
+      "aliases": [
+        "BY-08",
+        "plain-coat",
+        "the-forgotten-men",
+        "The Forgotten Men",
+        "the forgotten men",
+        "BY08"
+      ],
+      "art": "images/cards/the-forgotten-men-ee.webp",
+      "index": "archives.html#plain-coat",
+      "log": "They asked for a copy of the Alien Index and followed a box of nickel-iron offcuts down the lane. If the paperwork is unclear, they will stay until it isn’t.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-09",
+      "id": "scrap-wake",
+      "slug": "junkwrights",
+      "name": "Junkwrights",
+      "aliases": [
+        "BY-09",
+        "scrap-wake",
+        "junkwrights",
+        "Junkwrights",
+        "junkwrights",
+        "BY09"
+      ],
+      "art": "images/cards/junkwrights-ee.webp",
+      "index": "archives.html#scrap-wake",
+      "log": "Spoiled cargo is not nothing here. Half value, paid in offcuts, no speech required. They are still not allowed near the Lodestars’ magnets.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-10",
+      "id": "split-kin",
+      "slug": "bisola",
+      "name": "Bisola",
+      "aliases": [
+        "BY-10",
+        "split-kin",
+        "bisola",
+        "Bisola",
+        "bisola",
+        "BY10"
+      ],
+      "art": "images/cards/bisola-ee.webp",
+      "index": "archives.html#split-kin",
+      "log": "Two suns, two colors, one honest cord. A cheaper copy is already in circulation. If the seal is perfect and the face is not, send it to Bronzeridge.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-11",
+      "id": "quiet-margin",
+      "slug": "the-hushed",
+      "name": "The Hushed",
+      "aliases": [
+        "BY-11",
+        "quiet-margin",
+        "the-hushed",
+        "The Hushed",
+        "the hushed",
+        "BY11"
+      ],
+      "art": "images/cards/the-hushed-ee.webp",
+      "index": "archives.html#quiet-margin",
+      "log": "They sell answers for secrets and they have no mouth to waste on small talk. Today they are not speaking to us, which may also be an answer.",
+      "kind": "species"
+    },
+    {
+      "code": "BY-12",
+      "id": "echo-fold",
+      "slug": "mimics",
+      "name": "Mimics",
+      "aliases": [
+        "BY-12",
+        "echo-fold",
+        "mimics",
+        "Mimics",
+        "mimics",
+        "BY12"
+      ],
+      "art": "images/cards/mimics-ee.webp",
+      "index": "archives.html#echo-fold",
+      "log": "Only the two dark eye spots stayed still. The voice was ours. The code was typed. The Manifest check held, and the vault is still locked.",
+      "kind": "species"
+    },
+    {
+      "code": "VAULT",
+      "id": "helion-vault",
+      "name": "Helion vault leaf",
+      "aliases": [
+        "VAULT",
+        "HELION",
+        "HELION-VAULT",
+        "CRYSTAL"
+      ],
+      "href": "files/helion-vault.html",
+      "kind": "hidden",
+      "log": "A misfiled leaf from the vault book. The list is redacted. The last line is not: the vault stays locked."
+    },
+    {
+      "code": "TOLL",
+      "id": "edge-toll",
+      "name": "Edge weigh record",
+      "aliases": [
+        "TOLL",
+        "WEIGH",
+        "WEIGH-STONE",
+        "CHARON"
+      ],
+      "href": "files/edge-toll.html",
+      "kind": "hidden",
+      "log": "A typist’s copy of a Charon weigh record. One visitor is listed as unpaid."
+    },
+    {
+      "code": "LOCK",
+      "id": "vex-lock",
+      "name": "Crew lock transcript",
+      "aliases": [
+        "LOCK",
+        "VEX",
+        "CREWLOCK",
+        "CREW-LOCK"
+      ],
+      "href": "files/vex-lock.html",
+      "kind": "hidden",
+      "log": "A short transcript from the crew deck. The voice is familiar. The vault is not mentioned by name, and still everyone knows."
+    },
+    {
+      "code": "LAMPS",
+      "id": "ceres-lamps",
+      "name": "Ceres pump note",
+      "aliases": [
+        "LAMPS",
+        "CERES",
+        "PUMP",
+        "BUCKET"
+      ],
+      "href": "files/ceres-lamps.html",
+      "kind": "hidden",
+      "log": "A torn page from a Ceres work slate: lamps, a pump, one bucket kept, the rest given back."
+    }
+  ]
+}
