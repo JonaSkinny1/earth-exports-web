@@ -1,0 +1,162 @@
+/* Star Mall — shopping concourse. Preview branch only. */
+.mall-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem 1.2rem;
+  margin: 0 0 1.25rem;
+}
+.mall-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+.mall-tabs button {
+  font-family: var(--font-mono);
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--offwhite);
+  background: var(--subdeck);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: .45rem .9rem;
+  min-height: 2.4rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.mall-tabs button[aria-selected="true"] {
+  border-color: var(--teal);
+  background: linear-gradient(180deg, rgba(0,168,150,.28), rgba(28,35,49,.9));
+  box-shadow: var(--glow-teal);
+  color: var(--teal-bright);
+}
+.mall-count {
+  font-family: var(--font-mono);
+  font-size: .72rem;
+  letter-spacing: .06em;
+  color: var(--muted);
+  margin: 0;
+}
+.mall-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.1rem;
+  list-style: none;
+  margin: 0 0 2.5rem;
+  padding: 0;
+}
+.mall-post {
+  display: flex;
+  flex-direction: column;
+  background: var(--face-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-hull);
+  min-height: 100%;
+}
+.mall-post .mp-art {
+  margin: 0;
+  background: #0A0E14;
+  border-bottom: 1px solid var(--border);
+  aspect-ratio: 3 / 2.15;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mall-post .mp-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.mall-post .mp-body {
+  display: flex;
+  flex-direction: column;
+  gap: .55rem;
+  padding: .95rem 1rem 1.1rem;
+  flex: 1;
+}
+.mall-post .mp-kicker {
+  font-family: var(--font-mono);
+  font-size: .62rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--teal-bright);
+  margin: 0;
+}
+.mall-post h2 {
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  letter-spacing: .02em;
+  margin: 0;
+  color: var(--offwhite);
+}
+.mall-post .mp-home {
+  margin: 0;
+  font-size: .86rem;
+  color: var(--face-muted);
+}
+.mall-post .mp-trade {
+  display: grid;
+  gap: .35rem;
+  margin: .15rem 0;
+  padding: .65rem .75rem;
+  background: rgba(11,14,20,.45);
+  border: 1px solid rgba(46,56,76,.8);
+  border-radius: 6px;
+}
+.mall-post .mp-trade div { margin: 0; font-size: .92rem; line-height: 1.45; }
+.mall-post .mp-trade dt,
+.mall-post .mp-k {
+  font-family: var(--font-mono);
+  font-size: .62rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--orange);
+  display: block;
+  margin-bottom: .1rem;
+}
+.mall-post .mp-flavor {
+  margin: 0;
+  font-size: .95rem;
+  color: var(--cream-soft);
+  line-height: 1.5;
+  font-style: italic;
+}
+.mall-post .mp-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem .65rem;
+  margin-top: auto;
+  padding-top: .35rem;
+}
+.mall-post .mp-links a {
+  font-family: var(--font-mono);
+  font-size: .68rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--teal-bright);
+  border: 1px solid rgba(0,168,150,.35);
+  border-radius: var(--radius-pill);
+  padding: .35rem .7rem;
+  text-decoration: none;
+}
+.mall-post .mp-links a:hover,
+.mall-post .mp-links a:focus-visible {
+  background: rgba(0,168,150,.14);
+  outline: none;
+}
+.mall-note {
+  font-size: .9rem;
+  color: var(--face-muted);
+  max-width: 62ch;
+  margin: 0 0 2rem;
+}
+@media (max-width: 640px) {
+  .mall-grid { grid-template-columns: 1fr; }
+  .mall-tabs button { flex: 1 1 auto; }
+}

@@ -1,0 +1,117 @@
+/* Preview 2026-11-30: founding tagline, hero ship compare. Preview branch only. */
+.founding-tagline {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+.scene-title .founding-tagline {
+  color: var(--offwhite);
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  text-shadow: 0 0 14px rgba(0,0,0,.95), 0 1px 2px rgba(0,0,0,.9);
+}
+.lead-secondary {
+  margin: .35rem 0 0;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: .95rem;
+  color: var(--cream-soft);
+  opacity: .88;
+  text-shadow: 0 0 10px rgba(0,0,0,.9);
+}
+.footer-tagline {
+  display: block;
+  color: var(--teal-bright);
+  font-family: var(--font-sans);
+  font-size: .86rem;
+  letter-spacing: 0.02em;
+  margin: 0 0 .35rem;
+  font-weight: 600;
+}
+
+/* Homepage compare: classic saucer vs click-together ship */
+.hero-craft-toggle {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: .7rem;
+  transform: translateX(-50%);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  padding: .28rem .35rem;
+  background: rgba(11,14,20,.78);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  pointer-events: auto;
+}
+.hero-craft-toggle .hct-label {
+  font-family: var(--font-mono);
+  font-size: .58rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 0 .4rem;
+}
+.hero-craft-toggle button {
+  font-family: var(--font-mono);
+  font-size: .68rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--offwhite);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-pill);
+  padding: .4rem .7rem;
+  min-height: 2.2rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.hero-craft-toggle button[aria-pressed="true"] {
+  background: linear-gradient(180deg, rgba(0,168,150,.4), rgba(2,128,144,.25));
+  box-shadow: var(--glow-teal);
+}
+.hero-craft-toggle a {
+  font-family: var(--font-mono);
+  font-size: .62rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--teal-bright);
+  padding: 0 .5rem;
+}
+.hero-craft-dock {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: none;
+  pointer-events: none;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 4.6rem 1rem 3.4rem;
+}
+html[data-hero-craft="builder"] .hero-craft-dock { display: flex; }
+html[data-hero-craft="builder"] .scene .scene-gl,
+html[data-hero-craft="builder"] .scene .fb-ufo {
+  opacity: 0 !important;
+}
+.hero-craft-dock .ee-ship-stage {
+  width: min(720px, 92%);
+  height: 58%;
+  pointer-events: none;
+}
+.hero-craft-dock .ee-ship-stage svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+@media (max-width: 640px) {
+  .hero-craft-toggle { width: calc(100% - 1.2rem); bottom: .45rem; }
+  .hero-craft-toggle .hct-label { display: none; }
+  .scene-title .founding-tagline { font-size: 1rem; }
+  .lead-secondary { font-size: .82rem; }
+  .hero-craft-dock { padding: 5.2rem .6rem 3.6rem; }
+}
