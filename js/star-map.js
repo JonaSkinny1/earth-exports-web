@@ -741,6 +741,7 @@
       ["folklore", "Folklore nod"],
       ["look", "Look"],
       ["trade", "Trade"],
+      ["valuableCargo", "Valuable cargo"],
       ["tradeRule", "Trade rule"],
       ["weakness", "Weakness"],
       ["rival", "Rival"],
@@ -756,6 +757,22 @@
     });
     paintScan(species);
     paintRoutes(species);
+    var extra = document.getElementById("sd-hidden");
+    if (!extra) {
+      extra = document.createElement("p");
+      extra.id = "sd-hidden";
+      extra.className = "eg-fineprint";
+      if (els.facts && els.facts.parentNode) els.facts.parentNode.appendChild(extra);
+    }
+    extra.innerHTML = "";
+    if (species.id === "charon-scale" || species.id === "tumble-fair") {
+      extra.innerHTML = '<a class="eg-subtle" href="files/edge-toll.html">A typist’s copy of a weigh record was misfiled with this chart.</a>';
+    } else if (species.id === "wellhold") {
+      extra.innerHTML = '<a class="eg-subtle" href="files/ceres-lamps.html">A torn work slate was tucked behind this file.</a>';
+    } else if (species.id === "echo-fold") {
+      extra.innerHTML = '<a class="eg-subtle" href="files/vex-lock.html">A short lock transcript was clipped to this file.</a>';
+    }
+
     var slug = species.cardSlug || String(species.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
     var base = "images/cards/" + slug;
     [["light", "ee", "light Earth file"], ["dark", "cv", "dark Smuggler file"]].forEach(function (face) {

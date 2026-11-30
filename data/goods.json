@@ -1,0 +1,696 @@
+{
+  "_comment": "Cost, Value and Keeps from the Field Guide Beyond Sol ledger and the official Sol cargo cards (artstyle/gamecards). Maple syrup exists on a work card but is not in the Field Guide goods catalog, so it is omitted. Mystery-crate goods (Helion Crystal, Comet Ice, Empty Crate) and barter-only Well Water are listed for reference but the Daily Trade Run only buys goods with a numeric Cost.",
+  "source": [
+    "Field Guide goods catalog (Earth, space, Beyond Sol ledger)",
+    "Sol cargo card stats in artstyle/gamecards/make_game_cards.py"
+  ],
+  "tags": {
+    "WET": "Liquid or water goods",
+    "COLD": "Must stay cold",
+    "HOT": "Gives off heat",
+    "HEAT-PROOF": "Won’t burn",
+    "LIGHT": "Light enough to float",
+    "HEAVY": "Too heavy to float",
+    "METAL": "Metal goods",
+    "LIVING": "Alive (Beyond Sol)",
+    "FRESH": "Keeps 1 turn or less"
+  },
+  "rules": [
+    "HOT and COLD cargo can’t share a hold. Only the Kiln Barge carries both.",
+    "Spoiled cargo is worth nothing, except to the Junkwrights (half Value) or aboard a Salvage Tug.",
+    "Earth exports keep forever.",
+    "The shop’s Helion Crystal stays in the vault and is not for sale."
+  ],
+  "goods": [
+    {
+      "id": "creek-stones",
+      "name": "Creek Stones",
+      "from": "Earth",
+      "fromSpecies": null,
+      "cost": 1,
+      "value": 2,
+      "keeps": "forever",
+      "tags": [
+        "HEAVY",
+        "HEAT-PROOF"
+      ],
+      "notes": "The Ventkin call them “the dry gifts” and will take them even though they are dry.",
+      "buyable": true
+    },
+    {
+      "id": "ocean-water",
+      "name": "Ocean Water",
+      "from": "Earth",
+      "fromSpecies": null,
+      "cost": 1,
+      "value": 3,
+      "keeps": "forever",
+      "tags": [
+        "WET"
+      ],
+      "notes": "The Veilborn pay +2. Their clouds have never held a real sea.",
+      "modifiers": [
+        {
+          "species": "veilborn",
+          "kind": "valuePlus",
+          "n": 2
+        }
+      ],
+      "buyable": true
+    },
+    {
+      "id": "oven-mitts",
+      "name": "Oven Mitts",
+      "from": "Earth",
+      "fromSpecies": null,
+      "cost": 1,
+      "value": 2,
+      "keeps": "forever",
+      "tags": [
+        "LIGHT",
+        "HEAT-PROOF"
+      ],
+      "notes": "Slagbacks pay double and pretend they don’t need them. (The cargo card also titles this Heat-Proof Gloves.)",
+      "modifiers": [
+        {
+          "species": "slagbacks",
+          "kind": "valueTimes",
+          "n": 2
+        }
+      ],
+      "buyable": true
+    },
+    {
+      "id": "tally-books",
+      "name": "Tally Books",
+      "from": "Earth",
+      "fromSpecies": null,
+      "cost": 1,
+      "value": 2,
+      "keeps": "forever",
+      "tags": [
+        "LIGHT"
+      ],
+      "notes": "Red Watchers write every price in one. Selling one to them also gives a free Red Dust Jar.",
+      "modifiers": [
+        {
+          "species": "red-watchers",
+          "kind": "bonusGood",
+          "good": "red-dust-jar"
+        }
+      ],
+      "buyable": true
+    },
+    {
+      "id": "cast-iron-pans",
+      "name": "Cast-Iron Pans",
+      "from": "Earth",
+      "fromSpecies": null,
+      "cost": 1,
+      "value": 3,
+      "keeps": "forever",
+      "tags": [
+        "HEAVY",
+        "METAL",
+        "HEAT-PROOF"
+      ],
+      "notes": "Heavy, cheap at home, prized at Charon. They work as payment for a Lodestars escort.",
+      "buyable": true
+    },
+    {
+      "id": "milkweed-fluff",
+      "name": "Milkweed Fluff",
+      "from": "Earth",
+      "fromSpecies": null,
+      "cost": 1,
+      "value": 2,
+      "keeps": "forever",
+      "tags": [
+        "LIGHT"
+      ],
+      "notes": "Light enough for the Veilborn to carry home.",
+      "buyable": true
+    },
+    {
+      "id": "brine-jar",
+      "name": "Brine Jar",
+      "from": "Ventkin",
+      "fromSpecies": "ventkin",
+      "cost": 1,
+      "value": 3,
+      "keeps": "forever",
+      "tags": [
+        "WET"
+      ],
+      "notes": "Worth double at the dry worlds (Red Watchers, Wellkeepers).",
+      "modifiers": [
+        {
+          "species": "red-watchers",
+          "kind": "valueTimes",
+          "n": 2
+        },
+        {
+          "species": "wellkeepers",
+          "kind": "valueTimes",
+          "n": 2
+        }
+      ],
+      "buyable": true
+    },
+    {
+      "id": "vent-cut-ice",
+      "name": "Vent-Cut Ice",
+      "from": "Icecutters",
+      "fromSpecies": "icecutters",
+      "cost": 1,
+      "value": 4,
+      "keeps": 1,
+      "tags": [
+        "WET",
+        "COLD",
+        "FRESH"
+      ],
+      "notes": "Get it to a buyer within one turn.",
+      "buyable": true
+    },
+    {
+      "id": "bottled-haze",
+      "name": "Bottled Haze",
+      "from": "Hazedrift",
+      "fromSpecies": "hazedrift",
+      "cost": 1,
+      "value": 3,
+      "keeps": 2,
+      "tags": [
+        "LIGHT",
+        "COLD"
+      ],
+      "notes": "Titan’s air in a jar; keep it cold.",
+      "buyable": true
+    },
+    {
+      "id": "glass-floats",
+      "name": "Glass Floats",
+      "from": "Veilborn",
+      "fromSpecies": "veilborn",
+      "cost": 2,
+      "value": 4,
+      "keeps": "forever",
+      "tags": [
+        "LIGHT"
+      ],
+      "notes": "The Veilborn’s best cargo.",
+      "buyable": true
+    },
+    {
+      "id": "red-dust-jar",
+      "name": "Red Dust Jar",
+      "from": "Red Watchers",
+      "fromSpecies": "red-watchers",
+      "cost": 1,
+      "value": 2,
+      "keeps": "forever",
+      "tags": [
+        "HEAVY"
+      ],
+      "notes": "The Veilborn won’t trade while you carry one.",
+      "refuseWhileCarrying": [
+        "veilborn"
+      ],
+      "buyable": true
+    },
+    {
+      "id": "sulfur-cake",
+      "name": "Sulfur Cake",
+      "from": "Slagbacks",
+      "fromSpecies": "slagbacks",
+      "cost": 1,
+      "value": 3,
+      "keeps": "forever",
+      "tags": [
+        "HOT"
+      ],
+      "notes": "Io’s export. Never stow it next to ice. Icecutters pay +2. Hazedrift, Farfallen and Lodestars refuse you while you carry one.",
+      "modifiers": [
+        {
+          "species": "icecutters",
+          "kind": "valuePlus",
+          "n": 2
+        }
+      ],
+      "refuseWhileCarrying": [
+        "hazedrift",
+        "farfallen",
+        "lodestars"
+      ],
+      "buyable": true
+    },
+    {
+      "id": "well-water",
+      "name": "Well Water",
+      "from": "Wellkeepers",
+      "fromSpecies": "wellkeepers",
+      "cost": null,
+      "costLabel": "BARTER",
+      "value": 4,
+      "keeps": "forever",
+      "tags": [
+        "WET"
+      ],
+      "notes": "Barter only, except for rescue crews.",
+      "buyable": false
+    },
+    {
+      "id": "nitrogen-ice",
+      "name": "Nitrogen Ice",
+      "from": "Farfallen",
+      "fromSpecies": "farfallen",
+      "cost": 2,
+      "value": 7,
+      "keeps": "shrinks",
+      "tags": [
+        "COLD"
+      ],
+      "notes": "Worth a lot, but it shrinks: −1 Value at the end of each turn you hold it.",
+      "buyable": true
+    },
+    {
+      "id": "helion-crystal",
+      "name": "Helion Crystal",
+      "from": "Starwake Comet",
+      "fromSpecies": "starwake-comet",
+      "cost": null,
+      "costLabel": "CRATE",
+      "value": 10,
+      "keeps": "forever",
+      "tags": [],
+      "notes": "The galaxy’s rarest cargo. The shop’s stays in the vault, not for sale. The Veilborn and the Lodestars pay 15.",
+      "buyable": false
+    },
+    {
+      "id": "comet-ice",
+      "name": "Comet Ice",
+      "from": "Starwake Comet",
+      "fromSpecies": "starwake-comet",
+      "cost": null,
+      "costLabel": "CRATE",
+      "value": 5,
+      "keeps": 1,
+      "tags": [
+        "WET",
+        "COLD"
+      ],
+      "notes": "Only from the Starwake Comet.",
+      "buyable": false
+    },
+    {
+      "id": "empty-crate",
+      "name": "Empty Crate",
+      "from": "Starwake Comet",
+      "fromSpecies": "starwake-comet",
+      "cost": null,
+      "costLabel": "CRATE",
+      "value": 0,
+      "keeps": null,
+      "tags": [],
+      "notes": "Sometimes that’s what a Mystery Crate holds.",
+      "buyable": false
+    },
+    {
+      "id": "garden-gnome",
+      "name": "Garden Gnome",
+      "from": "Earth",
+      "fromSpecies": null,
+      "cost": 1,
+      "value": 2,
+      "keeps": "forever",
+      "tags": [
+        "HEAVY"
+      ],
+      "notes": "The Greenlings pay double; they believe gnomes are cousins.",
+      "modifiers": [
+        {
+          "species": "greenlings",
+          "kind": "valueTimes",
+          "n": 2
+        }
+      ],
+      "buyable": true
+    },
+    {
+      "id": "flower-seed-packets",
+      "name": "Flower Seed Packets",
+      "from": "Earth",
+      "fromSpecies": null,
+      "cost": 1,
+      "value": 2,
+      "keeps": 3,
+      "tags": [
+        "LIGHT",
+        "LIVING"
+      ],
+      "notes": "The Amberhive pay +2. The Greenlings eat them first.",
+      "modifiers": [
+        {
+          "species": "amberhive",
+          "kind": "valuePlus",
+          "n": 2
+        }
+      ],
+      "buyable": true
+    },
+    {
+      "id": "seal-wax",
+      "name": "Seal Wax",
+      "from": "Bronzeridge",
+      "fromSpecies": "bronzeridge",
+      "cost": 2,
+      "value": 3,
+      "keeps": "forever",
+      "tags": [],
+      "notes": "Proof of paperwork: avoids one Bronzeridge fine.",
+      "buyable": true
+    },
+    {
+      "id": "pale-cloth",
+      "name": "Pale Cloth",
+      "from": "Ceti Highborn",
+      "fromSpecies": "ceti-highborn",
+      "cost": 2,
+      "value": 4,
+      "keeps": "forever",
+      "tags": [
+        "LIGHT"
+      ],
+      "notes": "The Greylight refuse you while you carry it.",
+      "refuseWhileCarrying": [
+        "greylight"
+      ],
+      "buyable": true
+    },
+    {
+      "id": "jar-of-living-light",
+      "name": "Jar of Living Light",
+      "from": "The Kindled",
+      "fromSpecies": "the-kindled",
+      "cost": 2,
+      "value": 5,
+      "keeps": 2,
+      "tags": [
+        "LIGHT",
+        "LIVING"
+      ],
+      "notes": "The Greenlings refuse you while you carry it.",
+      "refuseWhileCarrying": [
+        "greenlings"
+      ],
+      "buyable": true
+    },
+    {
+      "id": "wax-tiles",
+      "name": "Wax Tiles",
+      "from": "Amberhive",
+      "fromSpecies": "amberhive",
+      "cost": 2,
+      "value": 4,
+      "keeps": "forever",
+      "tags": [],
+      "notes": "Six-sided. The Darkreed refuse you while you carry them.",
+      "refuseWhileCarrying": [
+        "darkreed"
+      ],
+      "buyable": true
+    },
+    {
+      "id": "seedling",
+      "name": "Seedling",
+      "from": "Greenlings",
+      "fromSpecies": "greenlings",
+      "cost": 1,
+      "value": 2,
+      "keeps": 3,
+      "tags": [
+        "LIVING"
+      ],
+      "notes": "Grows into a Full Crop worth 6 after three turns. The Daily Trade Run uses the seedling’s listed Value of 2 (a one-minute board is shorter than three turns).",
+      "buyable": true
+    },
+    {
+      "id": "nickel-iron-offcuts",
+      "name": "Nickel-Iron Offcuts",
+      "from": "Junkwrights",
+      "fromSpecies": "junkwrights",
+      "cost": 1,
+      "value": 3,
+      "keeps": "forever",
+      "tags": [
+        "METAL",
+        "HEAT-PROOF"
+      ],
+      "notes": "The Forgotten Men follow anyone carrying them.",
+      "buyable": true
+    },
+    {
+      "id": "two-color-cords",
+      "name": "Two-Color Cords",
+      "from": "Bisola",
+      "fromSpecies": "bisola",
+      "cost": 2,
+      "value": 4,
+      "keeps": "forever",
+      "tags": [],
+      "notes": "The Mimics sell a cheaper copy.",
+      "buyable": true
+    }
+  ],
+  "docks": [
+    {
+      "id": "ventkin",
+      "name": "Ventkin",
+      "world": "Europa",
+      "buys": "WET",
+      "buysNote": "Buys only goods that can get wet, plus Creek Stones.",
+      "sells": [
+        "brine-jar"
+      ],
+      "lane": "sol"
+    },
+    {
+      "id": "icecutters",
+      "name": "Icecutters",
+      "world": "Enceladus",
+      "buys": "Any",
+      "buysNote": "Trades when the geysers fire.",
+      "sells": [
+        "vent-cut-ice"
+      ],
+      "lane": "sol"
+    },
+    {
+      "id": "hazedrift",
+      "name": "Hazedrift",
+      "world": "Titan",
+      "buys": "COLD",
+      "buysNote": "Only takes cold cargo.",
+      "sells": [
+        "bottled-haze"
+      ],
+      "lane": "sol"
+    },
+    {
+      "id": "veilborn",
+      "name": "Veilborn",
+      "world": "Venus",
+      "buys": "Any",
+      "buysNote": "Won’t trade while you carry a Red Dust Jar.",
+      "sells": [
+        "glass-floats"
+      ],
+      "lane": "sol"
+    },
+    {
+      "id": "red-watchers",
+      "name": "Red Watchers",
+      "world": "Mars",
+      "buys": "Any",
+      "buysNote": "Dry world: brine jars pay double.",
+      "sells": [
+        "red-dust-jar"
+      ],
+      "lane": "sol"
+    },
+    {
+      "id": "slagbacks",
+      "name": "Slagbacks",
+      "world": "Io",
+      "buys": "Any",
+      "buysNote": "Oven Mitts pay double. Their cargo is hot.",
+      "sells": [
+        "sulfur-cake"
+      ],
+      "lane": "sol"
+    },
+    {
+      "id": "wellkeepers",
+      "name": "Wellkeepers",
+      "world": "Ceres",
+      "buys": "Any",
+      "buysNote": "Dry world: brine jars pay double. Well Water is barter only and is not in this run.",
+      "sells": [],
+      "lane": "sol"
+    },
+    {
+      "id": "farfallen",
+      "name": "Farfallen",
+      "world": "Triton",
+      "buys": "Any",
+      "buysNote": "Refuse you while you carry Sulfur Cake.",
+      "sells": [
+        "nitrogen-ice"
+      ],
+      "lane": "sol"
+    },
+    {
+      "id": "lodestars",
+      "name": "Lodestars",
+      "world": "Ganymede",
+      "buys": "Any",
+      "buysNote": "Refuse you while you carry Sulfur Cake.",
+      "sells": [],
+      "lane": "sol"
+    },
+    {
+      "id": "edgewardens",
+      "name": "Edgewardens",
+      "world": "Charon",
+      "buys": "Any",
+      "buysNote": "They weigh cargo at the edge. Cast-Iron Pans, an Earth export, are prized at Charon and can be sold here at listed Value.",
+      "sells": [],
+      "lane": "sol"
+    },
+    {
+      "id": "greylight",
+      "name": "Greylight",
+      "world": "TRAPPIST-1e",
+      "buys": "Any",
+      "buysNote": "Refuse you while you carry Pale Cloth.",
+      "sells": [],
+      "lane": "beyond"
+    },
+    {
+      "id": "bronzeridge",
+      "name": "Bronzeridge",
+      "world": "Kepler-452b",
+      "buys": "Any",
+      "buysNote": "Seal Wax is their paperwork.",
+      "sells": [
+        "seal-wax"
+      ],
+      "lane": "beyond"
+    },
+    {
+      "id": "ceti-highborn",
+      "name": "Ceti Highborn",
+      "world": "Tau Ceti",
+      "buys": "Any",
+      "buysNote": "They pay late in the book, with a bonus; this one-minute run uses the listed Value.",
+      "sells": [
+        "pale-cloth"
+      ],
+      "lane": "beyond"
+    },
+    {
+      "id": "darkreed",
+      "name": "Darkreed",
+      "world": "Kepler-186f",
+      "buys": "Any",
+      "buysNote": "Refuse you while you carry Wax Tiles. In the book they buy in threes; this short run sells one crate at listed Value.",
+      "sells": [],
+      "lane": "beyond"
+    },
+    {
+      "id": "the-kindled",
+      "name": "The Kindled",
+      "world": "55 Cancri e",
+      "buys": "Any",
+      "buysNote": "Living light is their cargo.",
+      "sells": [
+        "jar-of-living-light"
+      ],
+      "lane": "beyond"
+    },
+    {
+      "id": "amberhive",
+      "name": "Amberhive",
+      "world": "Kepler-62f",
+      "buys": "Any",
+      "buysNote": "Flower Seed Packets pay +2.",
+      "sells": [
+        "wax-tiles"
+      ],
+      "lane": "beyond"
+    },
+    {
+      "id": "greenlings",
+      "name": "Greenlings",
+      "world": "Proxima Centauri b",
+      "buys": "Any",
+      "buysNote": "Garden Gnomes pay double. They refuse you while you carry a Jar of Living Light.",
+      "sells": [
+        "seedling"
+      ],
+      "lane": "beyond"
+    },
+    {
+      "id": "the-forgotten-men",
+      "name": "The Forgotten Men",
+      "world": "Barnard's Star",
+      "buys": "Any",
+      "buysNote": "They follow nickel-iron offcuts.",
+      "sells": [],
+      "lane": "beyond"
+    },
+    {
+      "id": "junkwrights",
+      "name": "Junkwrights",
+      "world": "Fomalhaut dust ring",
+      "buys": "Any",
+      "buysNote": "They buy spoiled cargo at half Value.",
+      "sells": [
+        "nickel-iron-offcuts"
+      ],
+      "lane": "beyond",
+      "buysSpoiled": true
+    },
+    {
+      "id": "bisola",
+      "name": "Bisola",
+      "world": "Kepler-47",
+      "buys": "Any",
+      "buysNote": "Two-color cords are their cargo.",
+      "sells": [
+        "two-color-cords"
+      ],
+      "lane": "beyond"
+    },
+    {
+      "id": "earth",
+      "name": "Earth Exports dock",
+      "world": "Earth",
+      "buys": "Any",
+      "buysNote": "Home dock. Sells ordinary Earth exports at listed Cost.",
+      "sells": [
+        "creek-stones",
+        "ocean-water",
+        "oven-mitts",
+        "tally-books",
+        "cast-iron-pans",
+        "milkweed-fluff",
+        "garden-gnome",
+        "flower-seed-packets"
+      ],
+      "lane": "sol",
+      "isHome": true
+    }
+  ]
+}

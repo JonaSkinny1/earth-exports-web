@@ -1,0 +1,35 @@
+{
+  "title": "Fan Ship Gallery",
+  "blurb": "A place to look at ships people have built or drawn, and to send yours in. There is no upload form on this site. Email a picture and a short caption, and a featured ship can be pinned for a month once real entries arrive.",
+  "submitEmail": "earthexportsshop@gmail.com",
+  "submitSubject": "Fan ship gallery submission",
+  "submitBody": "Ship name:\nBuilder name (or alias):\nA sentence about the ship:\n\nPlease attach your picture. By sending it, you say we may show it in this gallery and credit the name you give.\n",
+  "featured": {
+    "placeholder": true,
+    "title": "Featured this month",
+    "caption": "Placeholder. No ship has been chosen yet. When a real entry is featured, it will sit here with the builder’s name and a short line about the ship."
+  },
+  "entries": [
+    {
+      "id": "ph-1",
+      "placeholder": true,
+      "title": "Sample berth",
+      "builder": "Placeholder",
+      "caption": "This card marks an empty berth. A real submitted ship would show a picture, a name, and a credit here."
+    },
+    {
+      "id": "ph-2",
+      "placeholder": true,
+      "title": "Sample berth",
+      "builder": "Placeholder",
+      "caption": "Another empty berth, so you can see how a row of ships will look. Nothing in this row is a real submission."
+    },
+    {
+      "id": "ph-3",
+      "placeholder": true,
+      "title": "Sample berth",
+      "builder": "Placeholder",
+      "caption": "Reserved for a future print, drawing, or builder ship. Clearly marked as a placeholder, not a hidden real entry."
+    }
+  ]
+}

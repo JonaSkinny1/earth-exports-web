@@ -1,0 +1,190 @@
+{
+  "title": "Look Up Tonight",
+  "blurb": "Real sky, story species. Planet and shower facts below are from named public sources. The species are fiction. We never invent distances or unverified dates. Rise and set times change with your location, so this page does not invent clock times.",
+  "timezoneNote": "Shower dates are given in Universal Time where the source uses UT. The page highlights what’s in season for today’s calendar date.",
+  "verifiedOn": "2026-11-30",
+  "planets": [
+    {
+      "name": "Saturn",
+      "status": "verified",
+      "when": "Evening sky through December 2026, well placed in the south after dark.",
+      "source": "EarthSky, “Visible planets and night sky guide for November and December,” dated 29 Nov 2026; The Planetary Society, “What’s up in the night sky: December 2026.”",
+      "sourceUrls": [
+        "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/",
+        "https://www.planetary.org/night-sky/night-sky-what-to-see-this-month"
+      ],
+      "species": [
+        {
+          "name": "Icecutters",
+          "id": "plume-kin",
+          "world": "Enceladus, a moon of Saturn"
+        },
+        {
+          "name": "Hazedrift",
+          "id": "haze-wick",
+          "world": "Titan, a moon of Saturn"
+        }
+      ]
+    },
+    {
+      "name": "Jupiter",
+      "status": "verified",
+      "when": "Late evening into dawn through December 2026. Rises earlier as the month goes on; high before dawn.",
+      "source": "EarthSky (29 Nov 2026) and The Planetary Society, December 2026 night-sky guide.",
+      "sourceUrls": [
+        "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/",
+        "https://www.planetary.org/night-sky/night-sky-what-to-see-this-month"
+      ],
+      "species": [
+        {
+          "name": "Ventkin",
+          "id": "brine-court",
+          "world": "Europa, a moon of Jupiter"
+        },
+        {
+          "name": "Slagbacks",
+          "id": "cinder-mote",
+          "world": "Io, a moon of Jupiter"
+        },
+        {
+          "name": "Lodestars",
+          "id": "ganymede-yard",
+          "world": "Ganymede, a moon of Jupiter"
+        }
+      ]
+    },
+    {
+      "name": "Mars",
+      "status": "verified",
+      "when": "Late night and morning sky through December 2026, near Jupiter in Leo. Brightening as Earth and Mars draw closer toward early 2027.",
+      "source": "EarthSky (29 Nov 2026) and The Planetary Society, December 2026 night-sky guide.",
+      "sourceUrls": [
+        "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/",
+        "https://www.planetary.org/night-sky/night-sky-what-to-see-this-month"
+      ],
+      "species": [
+        {
+          "name": "Red Watchers",
+          "id": "red-ledger",
+          "world": "Mars"
+        }
+      ]
+    },
+    {
+      "name": "Venus",
+      "status": "verified",
+      "when": "Pre-dawn eastern sky through December 2026. Very bright.",
+      "source": "EarthSky (29 Nov 2026) and The Planetary Society, December 2026 night-sky guide.",
+      "sourceUrls": [
+        "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/",
+        "https://www.planetary.org/night-sky/night-sky-what-to-see-this-month"
+      ],
+      "species": [
+        {
+          "name": "Veilborn",
+          "id": "glass-lung",
+          "world": "Venus"
+        }
+      ]
+    },
+    {
+      "name": "Mercury",
+      "status": "verified",
+      "when": "Very low in the pre-dawn east for only the first few mornings of December 2026, then it is gone. Easy to miss.",
+      "source": "EarthSky (29 Nov 2026) and The Planetary Society, December 2026 night-sky guide.",
+      "sourceUrls": [
+        "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/",
+        "https://www.planetary.org/night-sky/night-sky-what-to-see-this-month"
+      ],
+      "species": []
+    }
+  ],
+  "showers": [
+    {
+      "name": "Leonids",
+      "status": "verified",
+      "active": "2026-11-06/2026-11-30",
+      "peak": "Peak night was 16–17 November 2026 (already passed).",
+      "notes": "The International Meteor Organization lists the 2026 Leonids as active 6–30 November, so 30 November is the last calendar day of that window. This page does not claim a peak tonight.",
+      "source": "International Meteor Organization, 2026/2027 Meteor Shower Calendar.",
+      "sourceUrls": [
+        "https://www.imo.net/calendar/"
+      ],
+      "species": []
+    },
+    {
+      "name": "Northern Taurids",
+      "status": "verified",
+      "active": "2026-10-20/2026-12-10",
+      "peak": "Peak night was 11–12 November 2026 (already passed).",
+      "notes": "Still inside the IMO activity window through 10 December 2026. A weaker shower after its peak.",
+      "source": "International Meteor Organization, 2026/2027 Meteor Shower Calendar.",
+      "sourceUrls": [
+        "https://www.imo.net/calendar/"
+      ],
+      "species": []
+    },
+    {
+      "name": "Geminids",
+      "status": "verified",
+      "active": "2026-12-04/2026-12-17",
+      "peak": "Peak night 13–14 December 2026. The IMO 2026 shower calendar places the broad maximum on 14 December at 14:00 UT, with reliably reported maxima in a window from 13 December 21:00 UT to 14 December 18:00 UT.",
+      "notes": "Usually the strongest annual shower. Waxing crescent moon (about 15% lit) on the peak night, generally favorable. Parent body: asteroid 3200 Phaethon. In the story, the Starwake Comet rides visitors from other stars through our solar system — a fiction link only, not a claim that the Geminids are Starwake.",
+      "source": "IMO 2026 Meteor Shower Calendar (cal2026.pdf and imo.net/calendar); NASA Science Geminids page.",
+      "sourceUrls": [
+        "https://www.imo.net/files/meteor-shower/cal2026.pdf",
+        "https://www.imo.net/calendar/",
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "species": [
+        {
+          "name": "Starwake Comet",
+          "id": "tumble-fair",
+          "world": "No fixed home world · wandering"
+        }
+      ]
+    },
+    {
+      "name": "Ursids",
+      "status": "verified",
+      "active": "2026-12-17/2026-12-26",
+      "peak": "Peak night 21–22 December 2026.",
+      "notes": "A northern-hemisphere shower with lower rates than the Geminids. The IMO calendar notes an 89% illuminated waxing gibbous moon on the peak night, so moonlight will interfere.",
+      "source": "International Meteor Organization, 2026/2027 Meteor Shower Calendar.",
+      "sourceUrls": [
+        "https://www.imo.net/calendar/"
+      ],
+      "species": [
+        {
+          "name": "Starwake Comet",
+          "id": "tumble-fair",
+          "world": "No fixed home world · wandering"
+        }
+      ]
+    },
+    {
+      "name": "Quadrantids",
+      "status": "verified",
+      "active": "2026-12-28/2027-01-12",
+      "peak": "Peak night 3–4 January 2027. IMO predictions for 2027 show a peak near 3:30 UT on 4 January, a timing that favors Europe and western Asia. Waning crescent, about 18% lit, generally favorable.",
+      "notes": "Short peak (about six hours). Best from the northern hemisphere.",
+      "source": "International Meteor Organization, 2026/2027 Meteor Shower Calendar.",
+      "sourceUrls": [
+        "https://www.imo.net/calendar/"
+      ],
+      "species": [
+        {
+          "name": "Starwake Comet",
+          "id": "tumble-fair",
+          "world": "No fixed home world · wandering"
+        }
+      ]
+    }
+  ],
+  "placeholders": [
+    {
+      "name": "Exact local rise and set times for a named street or town",
+      "reason": "Those times depend on the observer’s location. This page will not invent them. Use a local planetarium app or a source such as EarthSky for your sky."
+    }
+  ]
+}

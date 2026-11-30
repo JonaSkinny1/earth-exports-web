@@ -1,0 +1,272 @@
+{
+  "title": "Lane Dispatch",
+  "blurb": "Shipping notices from the lanes, mixed with real shop updates. In-world bulletins are fiction. Real news uses real Earth dates and is true.",
+  "posts": [
+    {
+      "id": "sample-ice-convoy",
+      "kind": "in-world",
+      "sample": true,
+      "dateLabel": "Sample bulletin · in-world",
+      "title": "Ice convoy: geyser round at Enceladus",
+      "body": "The Icecutters have vent-cut ice on the dock while the south-pole geysers are open. The ice is salty and mineral-rich, and it only keeps for one trip, so it has to reach a buyer fast and stay cold. The Ventkin, who sell sealed brine from Europa’s ocean, still say this ice is half-melted. Both say theirs is fresher. Hold is COLD. Do not stow it next to Sulfur Cake.",
+      "species": [
+        "Icecutters",
+        "Ventkin"
+      ],
+      "cargo": [
+        "Vent-Cut Ice"
+      ]
+    },
+    {
+      "id": "sample-haze",
+      "kind": "in-world",
+      "sample": true,
+      "dateLabel": "Sample bulletin · in-world",
+      "title": "Bottled haze: keep the hold Titan-cold",
+      "body": "Hazedrift on Titan are selling bottled haze pigment, which is Titan’s air in a jar. The crate is COLD. Anything warm gets turned away at their dock, and a hold that has just left the Slagbacks on Io comes back warm. The fire-and-frost rule still stands: HOT and COLD cargo can’t share a hold.",
+      "species": [
+        "Hazedrift",
+        "Slagbacks"
+      ],
+      "cargo": [
+        "Bottled Haze"
+      ]
+    },
+    {
+      "id": "sample-brine",
+      "kind": "in-world",
+      "sample": true,
+      "dateLabel": "Sample bulletin · in-world",
+      "title": "Brine jars bound for the dry worlds",
+      "body": "Ventkin brine is outbound from Europa toward the dry worlds. The jars keep forever, and they are worth double with the Red Watchers on Mars and the Wellkeepers on Ceres. Creek stones, the dry gifts, are still accepted in payment on the Ventkin dock even though they cannot get wet.",
+      "species": [
+        "Ventkin",
+        "Red Watchers",
+        "Wellkeepers"
+      ],
+      "cargo": [
+        "Brine Jar",
+        "Creek Stones"
+      ]
+    },
+    {
+      "id": "sample-nitrogen",
+      "kind": "in-world",
+      "sample": true,
+      "dateLabel": "Sample bulletin · in-world",
+      "title": "Nitrogen ice: value drops in a warm hold",
+      "body": "Farfallen nitrogen ice is leaving Triton with a high listed value, but it shrinks in the hold: minus one Value at the end of each turn it is carried. A cold shroud helps. The Farfallen will refuse a hauler who is still carrying Sulfur Cake from Io.",
+      "species": [
+        "Farfallen",
+        "Slagbacks"
+      ],
+      "cargo": [
+        "Nitrogen Ice"
+      ]
+    },
+    {
+      "id": "sample-seedlings",
+      "kind": "in-world",
+      "sample": true,
+      "dateLabel": "Sample bulletin · in-world",
+      "title": "Living cargo: seedlings on the long lane",
+      "body": "Greenlings seedlings are LIVING cargo from Proxima Centauri b. In the ledger they keep for three turns, then grow into a Full Crop. Flower seed packets from Earth are also living, and the Amberhive pay extra for them; the Greenlings eat the packets first. A Jar of Living Light from The Kindled will get you refused at the Greenlings dock, and The Kindled’s glow is said to keep seedlings up all night.",
+      "species": [
+        "Greenlings",
+        "Amberhive",
+        "The Kindled"
+      ],
+      "cargo": [
+        "Seedling",
+        "Flower Seed Packets"
+      ]
+    },
+    {
+      "id": "sample-cords",
+      "kind": "in-world",
+      "sample": true,
+      "dateLabel": "Sample bulletin · in-world",
+      "title": "Two-color cords: check the seal",
+      "body": "Bisola two-color cords are moving out of the Kepler-47 yards. Mimics sell a cheaper copy, and Bronzeridge has already fined a Mimic whose papers did not match its face and seized a crate of copied cords. If a seal looks perfect and the face does not, send the crate to inspection before it reaches the Manifest.",
+      "species": [
+        "Bisola",
+        "Mimics",
+        "Bronzeridge"
+      ],
+      "cargo": [
+        "Two-Color Cords"
+      ]
+    },
+    {
+      "id": "ty-342-ceres",
+      "kind": "in-world",
+      "sample": false,
+      "dateLabel": "Story · TY 2076 · Day 342",
+      "title": "Lights back on at Ceres",
+      "body": "A pump failed deep under Ceres and the Wellkeepers’ lamps went dark. They can’t dig and haul at the same time, so the crew went down with lanterns and spare parts and hauled water up bucket by bucket while they fixed the pump. A Lodestar escort shielded the spare-parts canister the whole way. When the lights came back, the Wellkeepers offered a bucket for every good we’d brought. The captain took one bucket and said the rest was what we’re here for. Earth Exports. Always there.",
+      "species": [
+        "Wellkeepers",
+        "Lodestars"
+      ],
+      "cargo": [
+        "Well Water"
+      ]
+    },
+    {
+      "id": "ty-341-vex",
+      "kind": "in-world",
+      "sample": false,
+      "dateLabel": "Story · TY 2076 · Day 341",
+      "title": "Vex tried the crew lock again",
+      "body": "A familiar voice asked the crew deck for the code. It was our own voice, which is how we knew. Vex is a Mimic: it copies voices, faces, goods and seals, and only its two dark eye spots never change. It typed the code, said “i got you,” and walked straight into the Manifest check. The Helion vault stays locked.",
+      "species": [
+        "Mimics"
+      ],
+      "cargo": [
+        "Helion Crystal"
+      ]
+    },
+    {
+      "id": "real-2026-10-12-smuggler",
+      "kind": "real",
+      "sample": false,
+      "date": "2026-10-12",
+      "dateLabel": "Oct 12, 2026",
+      "title": "Smuggler files issued",
+      "body": "the dark species cards are now called Smuggler cards, next to the Earth file cards, on the Cards & Games page. In the story, a Smuggler file is the off-the-record meeting: a bigger reward, and a fair chance the species’ weakness or rival wrecks the deal. The Merchant Starter and the Beyond Sol expansion still have no release date. Preorder questions are welcome.",
+      "species": [],
+      "cargo": []
+    },
+    {
+      "id": "ty-338-water",
+      "kind": "in-world",
+      "sample": false,
+      "dateLabel": "Story · TY 2076 · Day 338",
+      "title": "Ventkin and Icecutters argue about water",
+      "body": "Geyser round at Saturn Rings. The Icecutters had fresh-cut ice and called the Ventkin’s brine old-fashioned. On Europa the Ventkin called the Icecutters reckless and their ice half-melted. Both say theirs is fresher. We bought from neither. The quartermaster kept a screw-lid Lab Quarantine display canister empty; it is not food-safe or watertight.",
+      "species": [
+        "Ventkin",
+        "Icecutters"
+      ],
+      "cargo": [
+        "Vent-Cut Ice",
+        "Brine Jar"
+      ]
+    },
+    {
+      "id": "ty-336-toll",
+      "kind": "in-world",
+      "sample": false,
+      "dateLabel": "Story · TY 2076 · Day 336",
+      "title": "Toll paid at the edge",
+      "body": "The Edgewardens weighed our cargo at Charon and sold us a weigh-stone, so one good now has a fixed price for everyone at the table. Twenty minutes later the Starwake Comet came through and skipped the toll. Again. The Edgewardens wrote it down, slowly.",
+      "species": [
+        "Edgewardens",
+        "Starwake Comet"
+      ],
+      "cargo": []
+    },
+    {
+      "id": "ty-334-bronzeridge",
+      "kind": "in-world",
+      "sample": false,
+      "dateLabel": "Story · TY 2076 · Day 334",
+      "title": "Bronzeridge fines a Mimic",
+      "body": "Inspection day at Kepler-452b. A Mimic arrived with perfect papers and a face that didn’t match them. Bronzeridge fined it on the spot and seized a crate of copied two-color cords. The Bisola want those back. The Mimic slumped into a puddle until someone new walked by, then sold the whole story to The Hushed as a secret.",
+      "species": [
+        "Bronzeridge",
+        "Mimics",
+        "Bisola",
+        "The Hushed"
+      ],
+      "cargo": [
+        "Two-Color Cords"
+      ]
+    },
+    {
+      "id": "ty-331-lodestar",
+      "kind": "in-world",
+      "sample": false,
+      "dateLabel": "Story · TY 2076 · Day 331",
+      "title": "Lodestar escort hired",
+      "body": "Two Lodestars rode with us past Jupiter: a lantern-headed surveyor out front and a four-legged builder in the hold, paid in metal for repairs. They kept one canister safe the whole trip. A Junkwright skiff followed for a while, eyeing their magnets. The Lodestars waved. The skiff left.",
+      "species": [
+        "Lodestars",
+        "Junkwrights"
+      ],
+      "cargo": [
+        "Cast-Iron Pans"
+      ]
+    },
+    {
+      "id": "ty-329-darkreed",
+      "kind": "in-world",
+      "sample": false,
+      "dateLabel": "Story · TY 2076 · Day 329",
+      "title": "Darkreed only count in threes",
+      "body": "We brought four crates to Kepler-186f. The Darkreed bought three and refused the fourth: sets of 3, 6 or 9, no leftovers. An Amberhive trader at the next stall offered to take it, then raised the price because it was our second deal in a row. Loyalty pays, apparently.",
+      "species": [
+        "Darkreed",
+        "Amberhive"
+      ],
+      "cargo": []
+    },
+    {
+      "id": "ty-326-kindled",
+      "kind": "in-world",
+      "sample": false,
+      "dateLabel": "Story · TY 2076 · Day 326",
+      "title": "The Kindled answered for free",
+      "body": "The Kindled told us the next storm before we asked. One free answer per visit. The Hushed, who sell answers for secrets, did not speak to us for the rest of the run.",
+      "species": [
+        "The Kindled",
+        "The Hushed"
+      ],
+      "cargo": []
+    },
+    {
+      "id": "real-2026-09-25-index",
+      "kind": "real",
+      "sample": false,
+      "date": "2026-09-25",
+      "dateLabel": "Sep 25, 2026",
+      "title": "Alien Index dossiers are open",
+      "body": "the Alien Index lists all twenty-three species, grouped into Sol System and Beyond Sol. Each file has a home world, a scientific name and a link to that species on the star map. The Forgotten Men have already asked for a copy.",
+      "species": [],
+      "cargo": []
+    },
+    {
+      "id": "real-2026-09-25-comms",
+      "kind": "real",
+      "sample": false,
+      "date": "2026-09-25",
+      "dateLabel": "Sep 25, 2026",
+      "title": "Our comms channel is open",
+      "body": "you can reach us at earthexportsshop@gmail.com. The contact form opens your email app with your note filled in. Every message gets read on the bridge, usually within a few days.",
+      "species": [],
+      "cargo": []
+    },
+    {
+      "id": "real-2026-09-log",
+      "kind": "real",
+      "sample": false,
+      "date": "2026-09",
+      "dateLabel": "September 2026",
+      "title": "The ship’s log is online",
+      "body": "the new website is up, and news will land here first. The Etsy shop link isn’t ready yet.",
+      "species": [],
+      "cargo": []
+    },
+    {
+      "id": "real-2026-09-props",
+      "kind": "real",
+      "sample": false,
+      "date": "2026-09",
+      "dateLabel": "September 2026",
+      "title": "Props and STL files in the workshop",
+      "body": "the first four display props are being finished and the STL files are being test-printed. Both stay placeholders until they’re ready. Nothing ships until it passes the Manifest.",
+      "species": [],
+      "cargo": []
+    }
+  ]
+}
