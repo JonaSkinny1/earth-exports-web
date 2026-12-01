@@ -1,0 +1,1 @@
+These files are crops of the illustration window on the current approved Earth file cards in images/cards/*-ee.webp. They are not new art and were not retouched. Used only as souvenir ID headshots on the Galactic Identification page.

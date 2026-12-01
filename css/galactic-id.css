@@ -1,0 +1,169 @@
+/* Galactic Identification souvenir card maker. Preview 2026-12-01. */
+.gid-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 24rem) minmax(0, 1fr);
+  gap: 1.4rem 1.8rem;
+  align-items: start;
+  margin: 0 0 2.5rem;
+}
+@media (max-width: 860px) {
+  .gid-wrap { grid-template-columns: 1fr; }
+  .gid-preview { position: static; }
+}
+@media (min-width: 861px) {
+  .gid-preview { position: sticky; top: 5.5rem; }
+}
+.gid-form {
+  display: grid;
+  gap: 0.65rem;
+  min-width: 0;
+}
+.gid-form label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--face-muted);
+  margin-top: 0.25rem;
+}
+.gid-form label:first-child { margin-top: 0; }
+.gid-form input[type="text"],
+.gid-form input[type="search"],
+.gid-form select,
+.gid-form input[type="number"] {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 0.55rem 0.7rem;
+  background: #111822;
+  color: #e0e6ed;
+  border: 1px solid #3a465c;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: var(--font-sans);
+}
+.gid-form input[type="range"] { width: 100%; min-height: 32px; }
+.gid-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.55rem;
+  align-items: end;
+}
+.gid-row label { margin-top: 0; }
+@media (max-width: 600px) {
+  .gid-row { grid-template-columns: 1fr; }
+}
+.gid-photo-source {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.9rem;
+}
+.gid-photo-source label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  color: var(--offwhite);
+  min-height: 44px;
+  cursor: pointer;
+}
+.gid-form input[type="file"] {
+  width: 100%;
+  max-width: 100%;
+  color: var(--face-muted);
+  font-size: 0.9rem;
+}
+.gid-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+}
+.gid-toolbar .btn { min-height: 44px; }
+.gid-fineprint { margin: 0.7rem 0 0; color: var(--face-muted); font-size: 0.88rem; line-height: 1.5; }
+.gid-stage {
+  perspective: 1400px;
+  width: 100%;
+}
+.gid-flip {
+  position: relative;
+  width: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.7s cubic-bezier(.2,.7,.2,1);
+}
+.gid-flip.is-back { transform: rotateY(180deg); }
+.gid-face {
+  position: relative;
+  width: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 10px;
+}
+.gid-face canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 16px 40px rgba(0,0,0,.45);
+  background: #0B0E14;
+}
+.gid-back {
+  position: absolute;
+  inset: 0;
+  transform: rotateY(180deg);
+}
+.gid-back canvas { height: 100%; object-fit: contain; }
+.gid-shimmer {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  background: linear-gradient(115deg, transparent 20%, rgba(255,255,255,.0) 35%, rgba(180,230,255,.18) 50%, rgba(255,200,255,.08) 58%, transparent 72%);
+  background-size: 220% 100%;
+  animation: gid-sheen 5.5s ease-in-out infinite;
+  mix-blend-mode: screen;
+  opacity: .55;
+}
+.gid-flip[data-style="worn"] .gid-shimmer,
+.gid-flip[data-style="retro"] .gid-shimmer { opacity: .22; }
+.gid-flip[data-style="holographic"] .gid-shimmer { opacity: .85; animation-duration: 3.6s; }
+@media (prefers-reduced-motion: reduce) {
+  .gid-flip { transition: none; }
+  .gid-shimmer { animation: none; opacity: .2; }
+}
+@keyframes gid-sheen {
+  0% { background-position: 120% 0; }
+  100% { background-position: -40% 0; }
+}
+.gid-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+.gid-status {
+  margin: 0.4rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--face-muted);
+}
+.gid-hidden { display: none !important; }
+.gid-notice {
+  margin: 0 0 1rem;
+  padding: 0.75rem 0.9rem;
+  border-left: 3px solid var(--orange);
+  background: rgba(17, 24, 34, 0.7);
+  color: var(--face-muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.gid-flip { border-radius: 10px; }
+.gid-face { overflow: hidden; }
+@media (max-width: 860px) {
+  .gid-wrap { display: flex; flex-direction: column; }
+  .gid-preview { order: -1; }
+}
+.gid-photo-source label { white-space: normal; line-height: 1.3; padding: 0.15rem 0; }
