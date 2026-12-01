@@ -133,9 +133,9 @@
   }
 
   function canBuy(dock, g) {
-    if (!g.buyable || g.cost == null) return { ok: false, reason: "Not for sale for credits on this run." };
+    if (!g.buyable || g.cost == null) return { ok: false, reason: "Not for sale for ledger marks on this run." };
     if (state.hold.length >= HOLD) return { ok: false, reason: "Hold is full (2 crates)." };
-    if (state.credits < g.cost) return { ok: false, reason: "Not enough credits." };
+    if (state.credits < g.cost) return { ok: false, reason: "Not enough ledger marks." };
     var hc = holdingHotCold();
     if (g.tags.indexOf("HOT") !== -1 && hc.cold) return { ok: false, reason: "Fire-and-frost rule: HOT and COLD can’t share a hold." };
     if (g.tags.indexOf("COLD") !== -1 && hc.hot) return { ok: false, reason: "Fire-and-frost rule: HOT and COLD can’t share a hold." };
@@ -231,7 +231,7 @@
   function shareText() {
     var s = state;
     var names = s.route.map(function (d) { return d.name; }).join(" → ");
-    return "Earth Exports Daily Trade Run\n" + niceDate(s.date) + "\nScore: " + s.credits + " credits (started with " + START_CREDITS + ")\nRoute: " + names + "\nPacked on Sol-3, bound for the stars.\nhttps://earthexportsshop.com/trade-run.html";
+    return "Earth Exports Daily Trade Run\n" + niceDate(s.date) + "\nScore: " + s.credits + " ledger marks (started with " + START_CREDITS + ")\nRoute: " + names + "\nPacked on Sol-3, bound for the stars.\nhttps://earthexportsshop.com/trade-run.html";
   }
 
   function render() {
@@ -241,10 +241,10 @@
       return;
     }
     var dock = state.route[state.stop];
-    var hud = '<div class="eg-run-hud" aria-live="polite"><span>Credits <strong>' + state.credits + "</strong></span><span>Hold <strong>" + state.hold.length + "/" + HOLD + "</strong></span><span>Dock <strong>" + (state.stop + 1) + "/" + state.route.length + '</strong></span><span class="eg-timer' + (state.left <= 10 ? " warn" : "") + '">Time <strong>' + state.left + "s</strong></span></div>";
+    var hud = '<div class="eg-run-hud" aria-live="polite"><span>Ledger marks <strong>' + state.credits + "</strong></span><span>Hold <strong>" + state.hold.length + "/" + HOLD + "</strong></span><span>Dock <strong>" + (state.stop + 1) + "/" + state.route.length + '</strong></span><span class="eg-timer' + (state.left <= 10 ? " warn" : "") + '">Time <strong>' + state.left + "s</strong></span></div>";
 
     if (state.over) {
-      mount.innerHTML = hud + '<div class="eg-dock"><h2>Manifest check</h2><p>' + state.why + "</p><p>Final score: <strong>" + state.credits + " credits</strong> from a start of " + START_CREDITS + ".</p><pre class='eg-share' id='share-box'></pre><div class='eg-toolbar'><button class='btn' type='button' id='run-copy'>Copy result</button><button class='btn btn-secondary' type='button' id='run-again'>Same board again</button></div></div>";
+      mount.innerHTML = hud + '<div class="eg-dock"><h2>Manifest check</h2><p>' + state.why + "</p><p>Final score: <strong>" + state.credits + " ledger marks</strong> from a start of " + START_CREDITS + ".</p><pre class='eg-share' id='share-box'></pre><div class='eg-toolbar'><button class='btn' type='button' id='run-copy'>Copy result</button><button class='btn btn-secondary' type='button' id='run-again'>Same board again</button></div></div>";
       document.getElementById("share-box").textContent = shareText();
       document.getElementById("run-copy").addEventListener("click", function () {
         var t = shareText();

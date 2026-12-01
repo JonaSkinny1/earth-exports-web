@@ -52,7 +52,7 @@
       } else {
         nowBits += "<h2>In season tonight</h2><p>No listed meteor shower is inside its IMO activity window on this date. Upcoming showers are below.</p>";
       }
-      nowBits += "<p>Bright planets for this season (December 2026 pattern, already in the sources dated 29 Nov 2026): Saturn in the evening south; Jupiter and Mars late night into dawn; Venus before dawn in the east. Mercury is only a very low pre-dawn object in the first few mornings of December. This page does not invent local clock times.</p>";
+      nowBits += "<p>Bright planets for this season (December 2026 pattern, sources read 1 Dec 2026): Saturn in the evening south; Jupiter and Mars late night into dawn; Venus before dawn in the east. Mercury is very low before dawn in early December, fading by about Dec 10; a thin Moon is nearby on Dec 7. This page does not invent local clock times.</p>";
 
       var showers = (data.showers || []).map(function (s) {
         var on = inRange(today, s.active);
@@ -63,11 +63,16 @@
         return '<article class="eg-sky-item"><p class="eg-quiz-progress">Planet · ' + p.status + "</p><h3>" + p.name + "</h3><p>" + p.when + "</p>" + speciesLine(p.species) + sources(p) + "</article>";
       }).join("");
 
+      var events = (data.events || []).map(function (e) {
+        return '<article class="eg-sky-item"><p class="eg-quiz-progress">Calendar · ' + e.status + "</p><h3>" + e.name + "</h3><p>" + e.when + "</p><p>" + (e.notes || "") + "</p>" + sources(e) + "</article>";
+      }).join("");
+      var eventsBlock = events ? "<h2>Calendar events</h2><div class='eg-sky-list'>" + events + "</div>" : "";
+
       var ph = (data.placeholders || []).map(function (p) {
         return '<div class="eg-placeholder-box"><strong>Placeholder / not invented:</strong> ' + p.name + " — " + p.reason + "</div>";
       }).join("");
 
-      mount.innerHTML = '<div class="eg-sky-now">' + nowBits + "</div><h2>Meteor showers</h2><div class='eg-sky-list'>" + showers + "</div><h2>Planets</h2><div class='eg-sky-list'>" + planets + "</div><h2>What we will not invent</h2>" + ph;
+      mount.innerHTML = '<div class="eg-sky-now">' + nowBits + "</div><h2>Meteor showers</h2><div class='eg-sky-list'>" + showers + "</div><h2>Planets</h2><div class='eg-sky-list'>" + planets + "</div>" + eventsBlock + "<h2>What we will not invent</h2>" + ph;
     })
     .catch(function () { mount.innerHTML = "<p>Sky data could not be loaded.</p>"; });
 })();

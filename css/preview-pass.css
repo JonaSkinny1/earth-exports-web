@@ -28,3 +28,65 @@ html {scroll-padding-top:7rem} body {font-size:1.0625rem;line-height:1.65} main{
 /* 2026-11-07: footer = top menu + Policies; phone-size tap targets */
 .footer-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 .5rem}
 @media(max-width:640px){.footer-nav{display:flex;flex-wrap:wrap;gap:.25rem .5rem}.footer-nav a{min-height:44px;padding:0 .6rem;font-size:.95rem}.site-footer .helion-crystal,.site-footer .vex-chat-open{min-height:44px}}
+
+/* 2026-12-01 review: opaque phone menu, wrap long labels, nothing clipped. */
+@media (max-width: 1023px) {
+  .js-preview .site-nav.is-open,
+  .site-nav.is-open {
+    display: flex !important;
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    background: #0B0E14 !important;
+    background-color: #0B0E14 !important;
+    opacity: 1 !important;
+    z-index: 400 !important;
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: min(80vh, 36rem);
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+  .js-preview .site-nav.is-open > li,
+  .site-nav.is-open > li {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 auto !important;
+    position: relative !important;
+  }
+  .js-preview .site-nav.is-open .nav-group,
+  .site-nav.is-open .nav-group {
+    display: block !important;
+    width: 100% !important;
+    position: relative !important;
+  }
+  .js-preview .site-nav.is-open .nav-group > ul,
+  .site-nav.is-open .nav-group > ul {
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+  .js-preview .site-nav.is-open a,
+  .js-preview .site-nav.is-open summary,
+  .js-preview .nav-group a,
+  .site-nav.is-open a,
+  .site-nav.is-open summary {
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    line-height: 1.35 !important;
+    min-width: 0;
+    max-width: 100%;
+  }
+  html[data-face="outpost"].js-preview .site-nav.is-open,
+  html[data-face="outpost"] .site-nav.is-open {
+    background: #080604 !important;
+    background-color: #080604 !important;
+  }
+}

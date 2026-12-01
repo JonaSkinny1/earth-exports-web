@@ -4473,3 +4473,78 @@ html[data-face="cv"] .fg-dlg-bar p { color: #9fd0ff; }
 .ix-card .ix-fieldpage .fg-open { max-width: 100%; }
 .ix-card .ix-fieldpage .fg-open img { aspect-ratio: 16 / 9; object-fit: cover; }
 .fg-dlg img.fg-card-view, .fg-dlg img[src*="images/cards/"] { width: auto; max-width: 100%; max-height: 82vh; margin: 0 auto; }
+
+
+/* Review fixes 2026-12-01: opaque, scrollable phone menu; wrap long labels. */
+@media (max-width: 860px) {
+  .header-inner { position: relative; }
+  .site-nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(100% + 0.35rem);
+    z-index: 200;
+    width: 100%;
+    box-sizing: border-box;
+    max-height: min(80vh, 36rem);
+    overflow-x: hidden;
+    overflow-y: auto;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 0.15rem;
+    margin: 0;
+    padding: 0.6rem 0.7rem 0.85rem;
+    background: #0B0E14;
+    border: 1px solid rgba(0, 168, 150, 0.4);
+    border-radius: 8px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.72);
+  }
+  .site-nav.is-open { display: flex; }
+  .site-nav > li { width: 100%; }
+  .site-nav a,
+  .site-nav .nav-group > summary {
+    display: block;
+    clip-path: none;
+    border-radius: 4px;
+    white-space: normal;
+    overflow: visible;
+    overflow-wrap: anywhere;
+    text-overflow: unset;
+    line-height: 1.35;
+    padding: 0.7rem 0.75rem;
+    font-size: 0.86rem;
+    letter-spacing: 0.04em;
+  }
+  .site-nav .nav-group > summary {
+    cursor: pointer;
+    list-style: none;
+    font-family: var(--font-mono);
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--teal-bright);
+  }
+  .site-nav .nav-group > summary::-webkit-details-marker { display: none; }
+  .site-nav .nav-group ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    margin: 0.15rem 0 0.35rem;
+    padding: 0 0 0 0.35rem;
+    list-style: none;
+  }
+}
+@media (max-width: 860px) {
+  html[data-face="outpost"] .site-nav {
+    background: #080604;
+    border-color: rgba(255, 176, 0, 0.4);
+  }
+  html[data-face="outpost"] .site-nav .nav-group > summary { color: var(--amber); }
+}
+.cam-disclaimer {
+  margin: 0.35rem 0 0;
+  color: var(--face-muted);
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
