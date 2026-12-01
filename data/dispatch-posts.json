@@ -83,7 +83,7 @@
       "kind": "in-world",
       "dateLabel": "Story · TY 2076 · Day 241",
       "title": "Vex tried the crew lock again",
-      "body": "A familiar voice asked the crew lock for the code. It was our own voice, which is how we knew. Vex is a Mimic: it copies voices, faces, goods and seals, and only its two dark eye spots never change. It typed the code, said “i got you,” and walked straight into the Manifest check. Vex keeps trying the crew lock for one reason: it wants what’s in the Helion vault. The Helion vault stays locked.",
+      "body": "A familiar voice asked the crew lock for the code. It was our own voice, which is how we knew. Vex is a Mimic: he copies voices, faces, goods and seals, and only his two dark eye spots never change. He typed the code, said “I got you,” and walked straight into the Manifest check. Vex keeps trying the crew lock for one reason: he wants what’s in the Helion vault. The Helion vault stays locked.",
       "species": [
         "Mimics"
       ],
@@ -311,7 +311,7 @@
       "date": "2026-09",
       "dateLabel": "September 2026",
       "title": "Props and STL files in the workshop",
-      "body": "The first four display props are being finished and the STL files are being test-printed. Both stay placeholders until they’re ready. Nothing ships until it passes the Manifest.",
+      "body": "The first five display props are being finished and the STL files are being test-printed. Both stay placeholders until they’re ready. Nothing ships until it passes the Manifest.",
       "species": [],
       "cargo": []
     }

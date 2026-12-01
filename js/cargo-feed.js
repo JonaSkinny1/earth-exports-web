@@ -26,7 +26,7 @@
     ["EARTH-SIDE", "Tea tins stamped in the gravity well. Not on the shelf yet."],
     ["ALERT", "Starwake Comet mystery crate stays sealed. Please stop asking the vending unit."],
     ["LOG", "An Icecutter pilot left a thank-you note carved into a block of vent ice."],
-    ["OUTBOUND", "The relic run stays at four crates. Year-one rule. Not even for the Farfallen.", "sector-02.html"],
+    ["OUTBOUND", "The relic run stays at five crates. Year-one rule. Not even for the Farfallen.", "sector-02.html"],
     ["CUSTOMS", "A pouch from the Hushed scanned. Contents: one very quiet stone."],
     ["INCOMING", "Bisola two-color cords for the relic finishers. Both colors counted.", "sector-02.html"],
     ["ORDER", "Sol-3 visitor asks if STL files ship by tractor beam. They download. Filed anyway.", "sector-04.html"],

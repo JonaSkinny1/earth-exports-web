@@ -300,7 +300,7 @@
     var status = root.querySelector(".cv-lock-status");
     var pin = root.querySelector(".cv-lock-pin");
     var say = root.querySelector(".cv-lock-say");
-    var line = (vexFlip++ % 2 === 0) ? "i got you" : "no worries";
+    var line = (vexFlip++ % 2 === 0) ? "I got you" : "no worries";
     root.classList.remove("is-vex", "is-glitch");
     root.querySelectorAll(".cv-lock-key.is-lit").forEach(function (k) { k.classList.remove("is-lit"); });
     root.classList.add("is-on");
