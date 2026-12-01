@@ -1,6 +1,6 @@
 (function () {
   var SOL = ["Ventkin","Icecutters","Hazedrift","Veilborn","Red Watchers","Slagbacks","Wellkeepers","Farfallen","Lodestars","Edgewardens","Starwake Comet"];
-  var BEYOND = ["Greylight","Bronzeridge","Ceti Highborn","Darkreed","The Kindled","Amberhive","Greenlings","The Forgotten Men","Junkwrights","Bisola","The Hushed","Mimics"];
+  var BEYOND = ["Greylight","Bronzeridge","Ceti Highborn","Darkreed","The Kindled","Amberhive","Greenlings","Protocol Nine","Junkwrights","Bisola","The Hushed","Mimics"];
   var STARTER_DARK = ["Ventkin","Hazedrift","Red Watchers","Edgewardens"];
   function slug(n) { return n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
   function card(n, dark) { return { src: "images/cards/" + slug(n) + (dark ? "-cv" : "-ee") + ".webp?v=20261106", alt: n + (dark ? " Smuggler file card" : " Earth file card") }; }

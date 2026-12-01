@@ -31,7 +31,7 @@
           "scores": {
             "red-watchers": 3,
             "bronzeridge": 2,
-            "the-forgotten-men": 1
+            "protocol-nine": 1
           }
         },
         {
@@ -74,7 +74,7 @@
           "scores": {
             "red-watchers": 3,
             "bronzeridge": 3,
-            "the-forgotten-men": 2
+            "protocol-nine": 2
           }
         },
         {
@@ -83,7 +83,7 @@
           "scores": {
             "the-hushed": 3,
             "mimics": 1,
-            "the-forgotten-men": 1
+            "protocol-nine": 1
           }
         }
       ]
@@ -209,7 +209,7 @@
           "label": "Whoever needs a fair inspection, even if they don’t want one.",
           "scores": {
             "bronzeridge": 3,
-            "the-forgotten-men": 3,
+            "protocol-nine": 3,
             "red-watchers": 1
           }
         }
@@ -243,7 +243,7 @@
           "scores": {
             "bronzeridge": 3,
             "red-watchers": 2,
-            "the-forgotten-men": 2,
+            "protocol-nine": 2,
             "edgewardens": 1
           }
         },
@@ -287,7 +287,7 @@
           "scores": {
             "red-watchers": 3,
             "bronzeridge": 3,
-            "the-forgotten-men": 2
+            "protocol-nine": 2
           }
         },
         {
@@ -384,9 +384,9 @@
       "blurb": "You listen more than you talk, and you don’t give answers away for free. A quiet mouth — and The Hushed have none — can still hold a route tip. People who want the story will have to trade something true for it."
     },
     {
-      "id": "the-forgotten-men",
-      "name": "The Forgotten Men",
-      "slug": "the-forgotten-men",
+      "id": "protocol-nine",
+      "name": "Protocol Nine",
+      "slug": "protocol-nine",
       "index": "archives.html#plain-coat",
       "home": "Barnard's Star (they say; the paperwork is unclear)",
       "blurb": "You want the copy, the record, the missing line on the Manifest. You will follow a trail of offcuts if that’s what the audit needs. Other people forget. You file."

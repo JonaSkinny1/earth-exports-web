@@ -334,7 +334,7 @@
     {
       "from": "plain-coat",
       "to": "scrap-wake",
-      "note": "The Forgotten Men audits every scrap pile."
+      "note": "Protocol Nine audits every scrap pile."
     },
     {
       "from": "scrap-wake",
@@ -349,7 +349,7 @@
     {
       "from": "quiet-margin",
       "to": "plain-coat",
-      "note": "The Forgotten Men want it written down. The Hushed want nothing written."
+      "note": "Protocol Nine wants it written down. The Hushed want nothing written."
     }
   ],
   "species": [
@@ -981,7 +981,7 @@
     },
     {
       "id": "plain-coat",
-      "name": "The Forgotten Men",
+      "name": "Protocol Nine",
       "zones": [
         "beyond"
       ],
@@ -1014,8 +1014,8 @@
       "scienceStatus": "proposed",
       "buys": "Nothing (inspect only)",
       "pack": "beyond",
-      "cardSlug": "the-forgotten-men",
-      "mapLore": "Barnard's Star is a very old red dwarf about 6 light-years away, with a long history of planets that were announced and then withdrawn, until four small planets were confirmed there in 2025. The Forgotten Men have bald heads and plain matte gray-beige skin, plain gray coats and very neat shoes, and their faces slip out of memory as soon as they leave with a copy of your manifest.",
+      "cardSlug": "protocol-nine",
+      "mapLore": "Barnard's Star is a very old red dwarf about 6 light-years away, with a long history of planets that were announced and then withdrawn, until four small planets were confirmed there in 2025. Protocol Nine crews have bald heads and plain matte gray-beige skin, plain gray coats and very neat shoes, and their faces slip out of memory as soon as they leave with a copy of your manifest.",
       "indexUrl": "archives.html#plain-coat",
       "distanceSource": "Wikipedia stellar astrometry table (Gaia/Hipparcos references), 5.9629 ly; read 2026-11-06 EST.",
       "distanceReference": "https://en.wikipedia.org/wiki/Barnard%27s_Star"
@@ -1122,7 +1122,7 @@
       "trade": "Rumors, route tips, and who-owes-who.",
       "tradeRule": "Information only. Pay them a secret (a card you've seen) and they show you another player's hold or the next event.",
       "weakness": "A secret told twice is worthless. If a jar opens on the way, the cargo is spoiled.",
-      "rival": "The Forgotten Men. The Forgotten Men want everything written down; the Hushed want nothing written.",
+      "rival": "Protocol Nine. Protocol Nine wants everything written down; the Hushed want nothing written.",
       "canister": "Lab quarantine",
       "disposition": "hostile-to-trade",
       "resource": "rich",
@@ -1131,7 +1131,7 @@
       "tradeStanding": "poor",
       "tradesWith": "Mimics and Earth / Sol-3",
       "valuableCargo": "Route tips",
-      "wontTradeWith": "The Forgotten Men",
+      "wontTradeWith": "Protocol Nine",
       "shop_url": "",
       "science": "Susurrator eridani",
       "scienceStatus": "proposed",

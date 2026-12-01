@@ -118,8 +118,8 @@
     "weakness": "Flares. Sprouts survive only in sealed jars.",
     "rival": "The Kindled: their glow feels like flare-light."
   },
-  "the-forgotten-men": {
-    "name": "The Forgotten Men",
+  "protocol-nine": {
+    "name": "Protocol Nine",
     "buys": "Nothing (inspect only)",
     "tradeRule": "Never buys or sells. Show them a copy of your manifest for a small reward; refuse, and they follow you for a turn.",
     "weakness": "Without paperwork they’re stuck at port.",
@@ -144,7 +144,7 @@
     "buys": "Secrets",
     "tradeRule": "Information only. Pay them a secret (a card you’ve seen) to see another player’s hold or the next event.",
     "weakness": "A secret told twice is worthless. If a jar opens on the way, the cargo is spoiled.",
-    "rival": "The Forgotten Men: they want everything written down."
+    "rival": "Protocol Nine: the crews want everything written down."
   },
   "mimics": {
     "name": "Mimics",

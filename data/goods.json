@@ -447,7 +447,7 @@
         "METAL",
         "HEAT-PROOF"
       ],
-      "notes": "The Forgotten Men follow anyone carrying them.",
+      "notes": "Protocol Nine crews follow anyone carrying them.",
       "buyable": true
     },
     {
@@ -642,8 +642,8 @@
       "lane": "beyond"
     },
     {
-      "id": "the-forgotten-men",
-      "name": "The Forgotten Men",
+      "id": "protocol-nine",
+      "name": "Protocol Nine",
       "world": "Barnard's Star",
       "buys": "Any",
       "buysNote": "They follow nickel-iron offcuts.",

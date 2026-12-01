@@ -330,17 +330,17 @@
     {
       "code": "BY-08",
       "id": "plain-coat",
-      "slug": "the-forgotten-men",
-      "name": "The Forgotten Men",
+      "slug": "protocol-nine",
+      "name": "Protocol Nine",
       "aliases": [
         "BY-08",
         "plain-coat",
-        "the-forgotten-men",
-        "The Forgotten Men",
-        "the forgotten men",
+        "protocol-nine",
+        "Protocol Nine",
+        "protocol nine",
         "BY08"
       ],
-      "art": "images/cards/the-forgotten-men-ee.webp",
+      "art": "images/cards/protocol-nine-ee.webp",
       "index": "archives.html#plain-coat",
       "log": "They asked for a copy of the Alien Index and followed a box of nickel-iron offcuts down the lane. If the paperwork is unclear, they will stay until it isn’t.",
       "kind": "species"

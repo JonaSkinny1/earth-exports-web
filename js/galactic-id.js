@@ -24,7 +24,7 @@
     { id: "the-kindled", name: "The Kindled", slug: "the-kindled", origin: "55 Cancri e" },
     { id: "amberhive", name: "Amberhive", slug: "amberhive", origin: "Kepler-62f" },
     { id: "greenlings", name: "Greenlings", slug: "greenlings", origin: "Proxima Centauri b" },
-    { id: "the-forgotten-men", name: "The Forgotten Men", slug: "the-forgotten-men", origin: "Barnard's Star" },
+    { id: "protocol-nine", name: "Protocol Nine", slug: "protocol-nine", origin: "Barnard's Star" },
     { id: "junkwrights", name: "Junkwrights", slug: "junkwrights", origin: "The dust ring around Fomalhaut" },
     { id: "bisola", name: "Bisola", slug: "bisola", origin: "Kepler-47" },
     { id: "the-hushed", name: "The Hushed", slug: "the-hushed", origin: "Epsilon Eridani" },
