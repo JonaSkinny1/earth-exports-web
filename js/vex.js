@@ -2,7 +2,8 @@
    Click the Helion vault chip in the footer to open a code panel.
    The accepted code and the featured reward come from
    data/helion-vault.json, keyed by month (America/New_York, YYYY-MM).
-   Months marked proposal:true are never accepted at the door.
+   If the current month has no entry, the last issued month is used.
+   Months marked proposal:true, if ever present, are never accepted at the door.
    A correct code plays the short Vex transmission, then opens the
    Vault archive. A wrong code is denied in-world. Esc or Close
    dismisses. Unlocked state is stored in localStorage (storageKey

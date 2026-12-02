@@ -1,5 +1,5 @@
 {
-  "_comment": "Helion vault door, monthly rotation, discount slot, and Vault archive copy. Preview only until it is approved to go live. Months marked proposal:true are never accepted at the door. Discount stays hidden while enabled is false. Archive text is original phrasing of already-approved site, repo, and Field Guide facts. No new species names.",
+  "_comment": "Helion vault door, monthly rotation, discount slot, and Vault archive copy. The accepted code is the current issued month in months (YYYY-MM, America/New_York). If the current calendar month has no entry, the last issued month is used. Discount stays hidden while enabled is false. Archive text is original phrasing of already-approved site, repo, and Field Guide facts. No new species names.",
   "storageKey": "ee-helion-vault",
   "discount": {
     "enabled": false,
@@ -12,13 +12,6 @@
       "code": "RINGHEART",
       "featured": "Vault archive and the Vault Breaker mark on Galactic Identification.",
       "status": "current"
-    },
-    "2027-01": {
-      "proposal": true,
-      "code": "PLAINCOAT",
-      "featured": "Keep the Vault archive. No new door prize until approved.",
-      "status": "proposal",
-      "note": "PROPOSAL — not issued, not accepted at the door. PLAINCOAT is the existing Alien Index slug for Protocol Nine (plain-coat). For approval only."
     }
   },
   "archive": {
@@ -67,9 +60,9 @@
             "stamp": "Withheld · not in the Alien Index",
             "title": "Species file [[██-24]] [NAME WITHHELD]",
             "body": [
-              "File opened, then painted over. No name is entered here.",
-              "The Index still lists twenty-three species. This leaf is not one of them.",
-              "[[████████]] is [[████]]. Do not add a name."
+              "Name redacted by Outpost order.",
+              "File opened, then painted over. The Index still lists twenty-three species. This leaf is not one of them.",
+              "[[████████]] is [[████]]."
             ]
           },
           {
@@ -77,7 +70,7 @@
             "title": "Species file [[██-25]] [NAME WITHHELD]",
             "body": [
               "Classification [[████]]. Home world [[████████]].",
-              "The Outpost does not name species in this book. Wait for the Field Guide, or for the person who names them."
+              "Name redacted by Outpost order. No further entry is filed."
             ]
           }
         ]
