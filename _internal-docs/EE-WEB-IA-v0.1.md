@@ -183,7 +183,7 @@
 **Tone sample:**  
 *Sixteen filings. One embargo. The rest are for sale on cardstock.*
 
-**Production notes:** Pull names only from AFC-SB-01. Link “full bible” is internal/staff until Jonathan okays a public PDF.
+**Production notes:** Pull names only from AFC-SB-01. Link “full bible” is internal/staff until the owner okays a public PDF.
 
 ---
 

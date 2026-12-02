@@ -2,7 +2,7 @@
 **Fill this out, save, tell CoS you’re done.**  
 We’ll design UI from your answers. Blank = “decide for me / propose.”
 
-Date: __________   Name: Jonathan
+Date: __________   Name: the owner
 
 ---
 
@@ -158,7 +158,7 @@ Mobile: must look great on phone? **Y / N**
 ## 10) Content voice
 Write as:
 - [ ] In-world merchant house (Ohio Outpost staff)
-- [ ] Plain maker brand (Jonathan’s shop)
+- [ ] Plain maker brand (the owner's shop)
 - [ ] Mix: in-world with clear fiction labels
 - [ ] Other: ___________
 

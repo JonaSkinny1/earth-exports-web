@@ -1,6 +1,6 @@
 # EE / Deck 01 CANON UNLOCK — Ohio Only (2026-09-10)
 
-**Directed by:** Jonathan
+**Directed by:** the owner
 
 ## Lock
 Prior local city branding / YNG codes retired from public fiction and chrome:
@@ -14,7 +14,7 @@ Prior local city branding / YNG codes retired from public fiction and chrome:
 - Booth ops in public copy: “local pickup” / “Ohio pickup” — not the city name
 
 ## Still true off-fiction
-Jonathan’s real-world home area may remain in private ops memory; it is not ship or brand lore.
+The owner's real-world home area may remain in private ops memory; it is not ship or brand lore.
 
 ## Files
 - ship-history-brief + Deck 01 research pack patched

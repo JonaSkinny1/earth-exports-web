@@ -1,7 +1,7 @@
 {
   "title": "Captain’s Log",
   "eyebrow": "Workshop diary · Cosmic Voyager build",
-  "blurb": "Behind-the-scenes notes from the Cosmic Voyager basement build and the printer bay. This preview is seeded with sample entries so you can see how the page will work. They are placeholders. They do not describe real build events that have been logged here yet.",
+  "blurb": "Behind-the-scenes notes from the Cosmic Voyager basement build and the printer bay. The entries below are sample entries, not real build events.",
   "posts": [
     {
       "id": "sample-how",
@@ -15,7 +15,7 @@
       "sample": true,
       "dateLabel": "Sample · placeholder · no real date",
       "title": "Printer-bay entry (format only)",
-      "body": "A finished printer-bay post would name the part, the material, and whether the test print passed. It would carry a real date and a photo once those exist. This card is a blank to hold that shape. There is no test print being announced in this preview."
+      "body": "A finished printer-bay post would name the part, the material, and whether the test print passed. It would carry a real date and a photo once those exist. This card is a blank to hold that shape. There is no test print being announced here."
     },
     {
       "id": "sample-hull",

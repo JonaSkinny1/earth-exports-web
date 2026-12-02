@@ -26,7 +26,7 @@ Each page does one job.
 | `outpost.html` | Find Us | Local pickup, custom builds |
 | `contact.html` | Contact | Email + prefilled form |
 | `captains-log.html` | News | Short updates |
-| `policies.html` | Policies | Shipping/pickup, returns, damaged items, custom orders, privacy, STL license. **DRAFT: terms under review** (noindex) until Jonathan approves |
+| `policies.html` | Policies | Shipping/pickup, returns, damaged items, custom orders, privacy, STL license. **DRAFT: terms under review** (noindex) until the owner approves |
 
 Every page has at most one closed "The story" section for lore fans. Sector 03 is intentionally off the nav (year-one deferral).
 
@@ -54,7 +54,7 @@ Optionally update the `alt="..."` text to describe the real photo (it currently 
 | `images/about/workshop.webp` | About page | 4:3 |
 | `images/dossiers/<id>-card.webp` and `<id>-card-dark.webp` | Alien Index and star-map dossier cards (eight Sol species). Other species use the pending plate. | 5:7 |
 
-**Earth goods note:** those 4 cards use the original glowing canister shelf cards (no photo slot yet). The `images/earth/*.webp` files are ready for when Jonathan wants photos there. Ask to switch those cards to photo cards, or add `<img src="images/earth/herbs.webp" width="800" height="600" loading="lazy" alt="…">` in place of the `<div class="canister …">` block in `index.html`.
+**Earth goods note:** those 4 cards use the original glowing canister shelf cards (no photo slot yet). The `images/earth/*.webp` files are ready for when the owner wants photos there. Ask to switch those cards to photo cards, or add `<img src="images/earth/herbs.webp" width="800" height="600" loading="lazy" alt="…">` in place of the `<div class="canister …">` block in `index.html`.
 
 Pictures are cropped to fit (never stretched), so a slightly different size still looks right.
 Placeholder art is original (made from simple shapes, no people, no borrowed characters).

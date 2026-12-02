@@ -2,7 +2,7 @@
 
 # EE CANON UNLOCK — Ohio house + outpost (2026-09-09)
 
-**Directed by:** Jonathan  
+**Directed by:** the owner  
 **Applies to:** house serial, public outpost lore, stamps, web copy, Species Bible headers, year-one gate
 
 ## Locks
