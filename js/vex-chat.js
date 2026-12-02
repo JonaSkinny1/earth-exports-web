@@ -1,5 +1,5 @@
 /* Earth Exports · Vex early-access chat (the shop's early-access email list, told as a friendly "DM").
-   Original character; playful, never menacing. Separate from the RINGHEART / Helion easter egg (js/vex.js).
+   Original character; playful, never menacing. Separate from the Helion vault code panel (js/vex.js).
    Auto-shows once per visitor after ~25–40 s on the site or after scrolling past halfway, never in the
    first 10 s, never on contact.html / policies.html, and never while it would cover the hero Earth goods /
    Space goods buttons (small phones; it waits until they scroll away). "Not now" (or closing it) snoozes it for 7 days.
@@ -132,7 +132,7 @@
   function busy() {
     var a = document.activeElement, tag = a && a.tagName;
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (a && a.isContentEditable)) return true; // visitor is typing
-    if (window.__eeVex && window.__eeVex.active) return true; // RINGHEART / Helion transmission running
+    if (window.__eeVex && window.__eeVex.active) return true; // Helion vault / Vex transmission running
     if (document.querySelector("dialog[open]")) return true; // a dossier is open
     var nt = document.querySelector(".nav-toggle[aria-expanded=true]"); if (nt) return true;
     if (coversHeroTabs()) return true; // 2026-09-27: never pop up on top of the Earth goods / Space goods buttons
