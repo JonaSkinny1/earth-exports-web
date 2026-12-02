@@ -44,3 +44,64 @@
   .brand .wordmark .mark { font-size: .7rem !important; white-space: normal; line-height: 1.25; }
   .nav-toggle { margin-left: auto; flex: 0 0 auto; }
 }
+
+/* Product pictures preview 2026-12-02: flagship above the fold, product renders on cards. */
+.scene-intro .flagship-wrap {
+  max-width: var(--max, 1120px);
+  margin: 0 auto;
+  padding: 0 1.25rem 1.05rem;
+}
+.flagship {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr);
+  gap: .7rem;
+  margin: 0;
+}
+.flagship-item {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  min-width: 0;
+  color: var(--offwhite, #e0e6ed);
+  text-decoration: none;
+}
+.flagship-item:hover img, .flagship-item:focus-visible img { border-color: var(--orange, #f77f00); }
+.flagship-item img {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+  background: #0d1117;
+  border: 1px solid rgba(0,168,150,.35);
+  border-radius: 8px;
+}
+.flagship-item span {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: .68rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--teal-bright, #00d1b8);
+}
+.scene-intro .render-note { margin-top: .55rem; padding-left: 0; padding-right: 0; }
+.spot-art { margin: 0 0 .55rem; border-radius: 8px; overflow: hidden; background: #0d1117; }
+.spot-art img { display: block; width: 100%; height: 180px; object-fit: contain; }
+.spot-art-five { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .2rem; padding: .35rem .3rem; }
+.spot-art-five img { height: 130px; }
+.cat-five { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .15rem; padding: .4rem; height: 100%; box-sizing: border-box; background: #0d1117; }
+.cat-five img { width: 100%; height: 100%; object-fit: contain; }
+.ph-portrait { aspect-ratio: 4 / 5; }
+.ph-portrait img, .ph.ph-contain img { object-fit: contain; background: #0d1117; }
+.canister-listing figure img { aspect-ratio: 4 / 5; }
+@media (min-width: 900px) {
+  .flagship-item img { height: 188px; }
+  .spot-art img { height: 210px; }
+  .spot-art-five img { height: 150px; }
+}
+@media (max-width: 720px) {
+  .preview-home .scene { max-height: 236px !important; }
+  .scene-intro-inner { padding-top: .75rem; padding-bottom: .55rem; }
+  .flagship { grid-template-columns: 1fr 1fr; gap: .45rem; }
+  .flagship-item img { height: 108px; }
+  .flagship-wrap { padding-bottom: .75rem; }
+  .spot-art img { height: 150px; }
+  .spot-art-five img { height: 92px; }
+}
