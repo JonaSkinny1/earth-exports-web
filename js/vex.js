@@ -1,15 +1,22 @@
 /* Earth Exports · Helion vault (optional in-world fiction).
    Click the Helion vault chip in the footer to open a code panel.
-   Change the CODE constant below to set the accepted entry code.
-   A correct code plays the existing Vex transmission reveal; a wrong
-   code is denied in-world. Esc or Close dismisses. Unlocked state is
-   stored in localStorage under STORAGE_KEY. Kid-safe. Photosensitivity:
+   The accepted code and the featured reward come from
+   data/helion-vault.json, keyed by month (America/New_York, YYYY-MM).
+   Months marked proposal:true are never accepted at the door.
+   A correct code plays the short Vex transmission, then opens the
+   Vault archive. A wrong code is denied in-world. Esc or Close
+   dismisses. Unlocked state is stored in localStorage (storageKey
+   in the data file, default ee-helion-vault). The discount slot is
+   shown only when discount.enabled is true. Kid-safe. Photosensitivity:
    no flashes; the only repeating motion in the reveal is a slow scanline
    drift and <=2.5 position shifts per second. Reduced motion: calm card. */
 (function () {
   "use strict";
-  var CODE = "RINGHEART";
+  var FALLBACK_CODE = "RINGHEART";
   var STORAGE_KEY = "ee-helion-vault";
+  var cfg = null;
+  var cfgReady = null;
+  var acceptedCode = FALLBACK_CODE;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
   var ov = null, timers = [], lastFocus = null, runs = 0;
   var api = window.__eeVex = {
@@ -48,6 +55,70 @@
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
 
+  function dataUrl() {
+    var scripts = document.getElementsByTagName("script");
+    var src = "";
+    for (var i = 0; i < scripts.length; i++) {
+      if (/vex\.js/.test(scripts[i].src || "")) { src = scripts[i].src; break; }
+    }
+    if (src) return src.replace(/js\/vex\.js(\?.*)?$/, "data/helion-vault.json");
+    return "data/helion-vault.json";
+  }
+
+  function monthKey(d) {
+    try {
+      var parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "America/New_York", year: "numeric", month: "2-digit"
+      }).formatToParts(d || new Date());
+      var y = "", m = "";
+      parts.forEach(function (p) {
+        if (p.type === "year") y = p.value;
+        if (p.type === "month") m = p.value;
+      });
+      if (y && m) return y + "-" + m;
+    } catch (e) {}
+    var x = d || new Date();
+    return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0");
+  }
+
+  function pickMonth(data) {
+    var months = (data && data.months) || {};
+    var key = monthKey();
+    var cur = months[key];
+    if (cur && !cur.proposal) return { key: key, month: cur };
+    var keys = Object.keys(months).filter(function (k) {
+      return months[k] && !months[k].proposal;
+    }).sort();
+    var pick = "";
+    keys.forEach(function (k) { if (k <= key) pick = k; });
+    if (!pick && keys.length) pick = keys[keys.length - 1];
+    if (pick) return { key: pick, month: months[pick] };
+    return { key: "2026-12", month: { code: FALLBACK_CODE } };
+  }
+
+  function applyConfig(data) {
+    cfg = data || cfg;
+    if (data && data.storageKey) STORAGE_KEY = data.storageKey;
+    var picked = pickMonth(cfg);
+    acceptedCode = (picked.month && picked.month.code) || FALLBACK_CODE;
+    api.month = picked.key;
+    api.codeLoaded = true;
+  }
+
+  function loadConfig() {
+    if (cfgReady) return cfgReady;
+    cfgReady = fetch(dataUrl(), { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error("vault-config");
+      return r.json();
+    }).then(function (data) {
+      applyConfig(data);
+      return data;
+    }).catch(function () {
+      applyConfig({ months: { "2026-12": { code: FALLBACK_CODE } } });
+    });
+    return cfgReady;
+  }
+
   function labelCrystal() {
     document.querySelectorAll(".helion-crystal").forEach(function (btn) {
       btn.setAttribute("aria-label", "Open the Helion vault");
@@ -81,12 +152,22 @@
   function onKey(e) {
     if (!api.active) return;
     if (e.key === "Escape") { e.preventDefault(); closeAll(true); return; }
+    if (api.phase === "archive" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+      var tabs = ov && ov.querySelectorAll(".va-tab");
+      if (tabs && tabs.length && document.activeElement && document.activeElement.classList.contains("va-tab")) {
+        e.preventDefault();
+        var i = Array.prototype.indexOf.call(tabs, document.activeElement);
+        if (e.key === "ArrowRight") i = (i + 1) % tabs.length;
+        else i = (i - 1 + tabs.length) % tabs.length;
+        selectTab(tabs[i].getAttribute("data-tab"), true);
+      }
+    }
     trap(e);
   }
 
   function openPanel() {
-    if (api.active && api.phase === "panel") {
-      var input = ov && ov.querySelector("#hv-code");
+    if (api.active && (api.phase === "panel" || api.phase === "archive")) {
+      var input = ov && ov.querySelector("#hv-code, .va-tab[aria-selected='true'], .hv-close");
       if (input) input.focus();
       return;
     }
@@ -95,15 +176,26 @@
     api.active = true;
     api.phase = "panel";
     document.documentElement.classList.add("hv-open");
-    ov = isUnlocked() ? buildUnlocked() : buildKeypad();
-    document.body.appendChild(ov);
     document.addEventListener("keydown", onKey, true);
-    requestAnimationFrame(function () { ov.classList.add("in"); });
-    var focusFirst = ov.querySelector("#hv-code, .hv-replay, .hv-close");
-    if (focusFirst) focusFirst.focus({ preventScroll: true });
+    function mount(el, phase) {
+      ov = el;
+      api.phase = phase;
+      document.body.appendChild(ov);
+      requestAnimationFrame(function () { ov.classList.add("in"); });
+      var focusFirst = ov.querySelector("#hv-code, .va-tab[aria-selected='true'], .hv-close");
+      if (focusFirst) focusFirst.focus({ preventScroll: true });
+    }
+    if (isUnlocked()) {
+      loadConfig().then(function () {
+        if (!api.active) return;
+        mount(buildArchive(), "archive");
+      });
+    } else {
+      mount(buildKeypad(), "panel");
+    }
   }
 
-  function panelShell(inner, label) {
+  function panelShell(inner, title, extraClass) {
     var el = document.createElement("div");
     el.className = "hv-ov";
     el.setAttribute("role", "dialog");
@@ -111,12 +203,13 @@
     el.setAttribute("aria-labelledby", "hv-title");
     el.innerHTML =
       '<div class="hv-backdrop" data-hv-close="1"></div>' +
-      '<div class="hv-panel">' +
+      '<div class="hv-panel' + (extraClass ? " " + extraClass : "") + '">' +
         '<p class="hv-kicker">Cosmic Voyager · cargo bay</p>' +
-        '<h2 id="hv-title">Helion vault</h2>' +
+        '<h2 id="hv-title"></h2>' +
         inner +
         '<button type="button" class="hv-close">Close <kbd>Esc</kbd></button>' +
       '</div>';
+    el.querySelector("#hv-title").textContent = title || "Helion vault";
     el.addEventListener("click", function (e) {
       if (e.target && e.target.getAttribute("data-hv-close")) closeAll(true);
     });
@@ -148,7 +241,7 @@
         input.focus();
         return;
       }
-      if (value === norm(CODE)) {
+      if (value === norm(acceptedCode)) {
         msg.textContent = "Channel opening…";
         msg.className = "hv-msg is-ok";
         setUnlocked();
@@ -163,13 +256,157 @@
     return el;
   }
 
-  function buildUnlocked() {
-    var el = panelShell(
-      '<p class="hv-lead">This device already presented the code. The vault itself stays locked.</p>' +
-      '<p class="hv-msg" role="status">Manifest check already logged on this device.</p>' +
-      '<button type="button" class="hv-replay">Replay the last channel</button>'
-    );
-    el.querySelector(".hv-replay").addEventListener("click", function () { startReveal(); });
+  function redactNodes(str) {
+    var frag = document.createDocumentFragment();
+    String(str || "").split(/(\[\[[^\]]*\]\])/).forEach(function (part) {
+      if (/^\[\[[^\]]*\]\]$/.test(part)) {
+        var span = document.createElement("span");
+        span.className = "va-redact";
+        span.setAttribute("aria-label", "redacted");
+        span.textContent = part.slice(2, -2) || "████████";
+        frag.appendChild(span);
+      } else if (part) {
+        frag.appendChild(document.createTextNode(part));
+      }
+    });
+    return frag;
+  }
+
+  function appendParagraphs(parent, lines) {
+    (lines || []).forEach(function (line) {
+      var p = document.createElement("p");
+      p.appendChild(redactNodes(line));
+      parent.appendChild(p);
+    });
+  }
+
+  function fillDoc(article, entry) {
+    if (entry.stamp) {
+      var stamp = document.createElement("p");
+      stamp.className = "va-stamp";
+      stamp.textContent = entry.stamp;
+      article.appendChild(stamp);
+    }
+    if (entry.title) {
+      var h = document.createElement("h3");
+      h.appendChild(redactNodes(entry.title));
+      article.appendChild(h);
+    }
+    appendParagraphs(article, entry.body);
+  }
+
+  function discountBlock() {
+    var d = cfg && cfg.discount;
+    if (!d || !d.enabled || !d.code) return null;
+    var ticket = document.createElement("aside");
+    ticket.className = "va-discount";
+    ticket.setAttribute("aria-label", "Shop code");
+    var stamp = document.createElement("p");
+    stamp.className = "va-stamp";
+    stamp.textContent = "Shop code";
+    ticket.appendChild(stamp);
+    var code = document.createElement("p");
+    code.className = "va-code";
+    code.textContent = d.code;
+    ticket.appendChild(code);
+    if (d.label) {
+      var lab = document.createElement("p");
+      lab.textContent = d.label;
+      ticket.appendChild(lab);
+    }
+    return ticket;
+  }
+
+  function selectTab(id, focusTab) {
+    if (!ov) return;
+    ov.querySelectorAll(".va-tab").forEach(function (tab) {
+      var on = tab.getAttribute("data-tab") === id;
+      tab.setAttribute("aria-selected", on ? "true" : "false");
+      tab.tabIndex = on ? 0 : -1;
+      if (on && focusTab) tab.focus();
+    });
+    ov.querySelectorAll(".va-panel-page").forEach(function (page) {
+      var on = page.getAttribute("data-tab") === id;
+      page.hidden = !on;
+    });
+  }
+
+  function buildArchive() {
+    var archive = (cfg && cfg.archive) || {};
+    var mount = document.createElement("div");
+    mount.className = "va-body";
+
+    var lead = document.createElement("p");
+    lead.className = "hv-lead";
+    lead.textContent = archive.lead || "This device already presented the code. The vault itself stays locked.";
+    mount.appendChild(lead);
+
+    var intro = archive.intro || {
+      stamp: "Channel log · CH-7",
+      title: "Vex transmission",
+      body: ["He asked after the Helion crystals. The Manifest says no. The vault stays locked."],
+      replay: "Replay the transmission"
+    };
+    var introEl = document.createElement("article");
+    introEl.className = "va-doc va-intro";
+    fillDoc(introEl, intro);
+    var replay = document.createElement("button");
+    replay.type = "button";
+    replay.className = "hv-replay";
+    replay.textContent = intro.replay || "Replay the transmission";
+    introEl.appendChild(replay);
+    mount.appendChild(introEl);
+
+    var ticket = discountBlock();
+    if (ticket) mount.appendChild(ticket);
+
+    var tabs = archive.tabs || [];
+    if (tabs.length) {
+      var list = document.createElement("div");
+      list.className = "va-tabs";
+      list.setAttribute("role", "tablist");
+      list.setAttribute("aria-label", "Vault archive sections");
+      tabs.forEach(function (tab, i) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "va-tab";
+        btn.id = "va-tab-" + tab.id;
+        btn.setAttribute("role", "tab");
+        btn.setAttribute("data-tab", tab.id);
+        btn.setAttribute("aria-controls", "va-page-" + tab.id);
+        btn.setAttribute("aria-selected", i === 0 ? "true" : "false");
+        btn.tabIndex = i === 0 ? 0 : -1;
+        btn.textContent = tab.label;
+        btn.addEventListener("click", function () { selectTab(tab.id, false); });
+        list.appendChild(btn);
+      });
+      mount.appendChild(list);
+      tabs.forEach(function (tab, i) {
+        var page = document.createElement("div");
+        page.className = "va-panel-page";
+        page.id = "va-page-" + tab.id;
+        page.setAttribute("role", "tabpanel");
+        page.setAttribute("data-tab", tab.id);
+        page.setAttribute("aria-labelledby", "va-tab-" + tab.id);
+        if (i !== 0) page.hidden = true;
+        (tab.entries || []).forEach(function (entry) {
+          var doc = document.createElement("article");
+          doc.className = "va-doc";
+          fillDoc(doc, entry);
+          page.appendChild(doc);
+        });
+        mount.appendChild(page);
+      });
+    }
+
+    var holder = document.createElement("div");
+    holder.appendChild(mount);
+    var el = panelShell(holder.innerHTML, archive.title || "Vault archive", "va-shell");
+    var replayBtn = el.querySelector(".hv-replay");
+    if (replayBtn) replayBtn.addEventListener("click", function () { startReveal(); });
+    el.querySelectorAll(".va-tab").forEach(function (btn) {
+      btn.addEventListener("click", function () { selectTab(btn.getAttribute("data-tab"), false); });
+    });
     return el;
   }
 
@@ -211,6 +448,25 @@
     (function tick() { el.textContent = text.slice(0, ++i); if (i < text.length) at(step, tick); })();
   }
 
+  function openArchiveFromReveal() {
+    clearTimers();
+    document.documentElement.classList.remove("vex-glitch", "vex-on");
+    if (ov) { ov.remove(); ov = null; }
+    api.active = true;
+    api.phase = "archive";
+    document.documentElement.classList.add("hv-open");
+    document.removeEventListener("keydown", onKey, true);
+    document.addEventListener("keydown", onKey, true);
+    loadConfig().then(function () {
+      if (!api.active || api.phase !== "archive") return;
+      ov = buildArchive();
+      document.body.appendChild(ov);
+      requestAnimationFrame(function () { ov.classList.add("in"); });
+      var focusFirst = ov.querySelector(".va-tab[aria-selected='true'], .hv-close");
+      if (focusFirst) focusFirst.focus({ preventScroll: true });
+    });
+  }
+
   function startReveal() {
     clearTimers();
     if (ov) { ov.remove(); ov = null; }
@@ -230,7 +486,7 @@
       phase("vex"); line.textContent = "“Where’s my crystals?”";
       at(3600, function () { phase("cut"); });
       at(4800, function () { phase("recover"); });
-      at(6200, function () { closeAll(false); });
+      at(6200, openArchiveFromReveal);
       return;
     }
     phase("glitch");
@@ -242,7 +498,7 @@
     });
     at(3900, function () { phase("cut"); });
     at(5000, function () { phase("recover"); });
-    at(6600, function () { closeAll(false); });
+    at(6600, openArchiveFromReveal);
     if (window.__eeFeed && window.__eeFeed.push && !api.logged) {
       api.logged = true;
       window.__eeFeed.push(["CUSTOMS", "Unregistered hull hailed the lounge asking about crystals. Channel cut. Helion vault still locked."]);
@@ -257,9 +513,13 @@
     openPanel();
   });
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", labelCrystal);
-  } else {
+  function boot() {
     labelCrystal();
+    loadConfig();
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
   }
 })();

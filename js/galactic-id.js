@@ -533,6 +533,32 @@
     ctx.restore();
   }
 
+
+  function vaultUnlocked() {
+    try { return localStorage.getItem("ee-helion-vault") === "unlocked"; } catch (e) { return false; }
+  }
+  function vaultBreakerOn() {
+    return !!(els.vaultBreaker && els.vaultBreaker.checked && vaultUnlocked());
+  }
+  function drawVaultBreakerMark(ctx, t, cx, cy) {
+    if (!vaultBreakerOn()) return;
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.rotate(-0.22);
+    ctx.strokeStyle = t.foil;
+    ctx.fillStyle = t.foil;
+    ctx.globalAlpha = 0.78;
+    ctx.lineWidth = 2;
+    var w = 132, h = 38;
+    ctx.strokeRect(-w / 2, -h / 2, w, h);
+    ctx.strokeRect(-w / 2 + 4, -h / 2 + 4, w - 8, h - 8);
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.font = "700 11px 'IBM Plex Mono', ui-monospace, monospace";
+    ctx.fillText("VAULT BREAKER", 0, 1);
+    ctx.restore();
+  }
+
   function currentPhotoZoom() { return Number(els.zoom.value) || 1; }
   function currentPanX() { return Number(els.panx.value) || 0; }
   function currentPanY() { return Number(els.pany.value) || 0; }
@@ -566,6 +592,7 @@
     fieldLabel(ctx, t, 720, 520, "Issued");
     fieldValue(ctx, t, 720, 550, state.issued, 20);
     drawStamp(ctx, t, W - 110, 300, 52);
+    drawVaultBreakerMark(ctx, t, W - 110, 430);
   }
 
   function drawFrontVertical(ctx, W, H, t, style) {
@@ -595,6 +622,7 @@
     fieldValue(ctx, t, x, y + 410, state.holder, 20);
     fieldLabel(ctx, t, 340, y + 380, "Issued");
     fieldValue(ctx, t, 340, y + 410, state.issued, 18);
+    drawVaultBreakerMark(ctx, t, W - 90, H - 70);
   }
 
   function drawFrontBadge(ctx, W, H, t, style) {
@@ -639,6 +667,7 @@
     ctx.fillText(state.issued, W / 2, 672);
     ctx.font = "11px 'IBM Plex Mono', ui-monospace, monospace";
     ctx.fillText(ISSUER, W / 2, 710);
+    drawVaultBreakerMark(ctx, t, W / 2, 800);
   }
 
   function fitText(ctx, text, max, size) {
@@ -700,6 +729,12 @@
     ctx.font = "12px 'IBM Plex Mono', ui-monospace, monospace";
     ctx.fillText("HOLDER  " + state.holder, x, barY + barH + 22);
     ctx.fillText("ISSUED  " + state.issued, x, barY + barH + 42);
+    if (vaultBreakerOn()) {
+      ctx.fillStyle = t.foil;
+      ctx.font = "600 11px 'IBM Plex Mono', ui-monospace, monospace";
+      ctx.textAlign = "left";
+      ctx.fillText("MARK  VAULT BREAKER", x, barY + barH + 62);
+    }
     ctx.restore();
   }
 
@@ -922,6 +957,8 @@
     els.flip = $("gid-flip");
     els.flipBtn = $("gid-flip-btn");
     els.status = $("gid-status");
+    els.vaultBreaker = $("gid-vault-breaker");
+    els.vaultBreakerRow = $("gid-vault-breaker-row");
     if (!els.front || !els.alias) return;
 
     fillSelect(els.role, ROLES, true);
@@ -946,6 +983,12 @@
     els.layout.value = "horizontal";
     els.alias.value = "";
     els.homeport.value = "Ohio Outpost // Sol-3";
+    if (els.vaultBreakerRow && vaultUnlocked()) {
+      els.vaultBreakerRow.classList.remove("gid-hidden");
+    }
+    if (els.vaultBreaker) {
+      els.vaultBreaker.addEventListener("change", scheduleRender);
+    }
 
     ["alias", "role", "roleCustom", "species", "origin", "originCustom", "theme", "style", "layout", "ship", "shipCustom", "homeport", "handle", "zoom", "panx", "pany"].forEach(function (k) {
       if (!els[k]) return;

@@ -1,0 +1,207 @@
+{
+  "_comment": "Helion vault door, monthly rotation, discount slot, and Vault archive copy. Preview only until it is approved to go live. Months marked proposal:true are never accepted at the door. Discount stays hidden while enabled is false. Archive text is original phrasing of already-approved site, repo, and Field Guide facts. No new species names.",
+  "storageKey": "ee-helion-vault",
+  "discount": {
+    "enabled": false,
+    "code": "",
+    "label": "",
+    "note": "Off until the shop is selling. Show nothing in the vault while enabled is false."
+  },
+  "months": {
+    "2026-12": {
+      "code": "RINGHEART",
+      "featured": "Vault archive and the Vault Breaker mark on Galactic Identification.",
+      "status": "current"
+    },
+    "2027-01": {
+      "proposal": true,
+      "code": "PLAINCOAT",
+      "featured": "Keep the Vault archive. No new door prize until approved.",
+      "status": "proposal",
+      "note": "PROPOSAL — not issued, not accepted at the door. PLAINCOAT is the existing Alien Index slug for Protocol Nine (plain-coat). For approval only."
+    }
+  },
+  "archive": {
+    "title": "Vault archive",
+    "lead": "This device already presented the code. The vault itself stays locked. A few misfiled leaves are on this terminal.",
+    "intro": {
+      "stamp": "Channel log · CH-7 · video degraded",
+      "title": "Vex transmission",
+      "body": [
+        "Vex, Mimic collector, not cleared, hailed the cargo bay on an unregistered hull.",
+        "He asked after the Helion crystals. The Manifest says no. The vault stays locked."
+      ],
+      "replay": "Replay the transmission"
+    },
+    "tabs": [
+      {
+        "id": "classified",
+        "label": "Classified files",
+        "entries": [
+          {
+            "stamp": "Classified · Alien Index copy",
+            "title": "Species file P9-08 · Protocol Nine",
+            "body": [
+              "Home listed as Barnard's Star; they say that. The paperwork is unclear.",
+              "Crews wear plain gray coats and very neat shoes. Faces slip out of memory as soon as they leave with a copy of the Manifest.",
+              "They have already asked for a copy of the Alien Index."
+            ]
+          },
+          {
+            "stamp": "Classified · vault adjacent",
+            "title": "Species file SOL-04 · Veilborn",
+            "body": [
+              "They held a jar of ocean water to the light for a long time and did not speak.",
+              "Helion is what they actually want. The vault stays locked."
+            ]
+          },
+          {
+            "stamp": "Classified · identity check",
+            "title": "Species file BY-12 · Mimics",
+            "body": [
+              "Only the two dark eye spots stayed still. The voice was ours. The code was typed.",
+              "The Manifest check held, and the vault is still locked."
+            ]
+          },
+          {
+            "stamp": "Withheld · not in the Alien Index",
+            "title": "Species file [[██-24]] [NAME WITHHELD]",
+            "body": [
+              "File opened, then painted over. No name is entered here.",
+              "The Index still lists twenty-three species. This leaf is not one of them.",
+              "[[████████]] is [[████]]. Do not add a name."
+            ]
+          },
+          {
+            "stamp": "Withheld · name reserved",
+            "title": "Species file [[██-25]] [NAME WITHHELD]",
+            "body": [
+              "Classification [[████]]. Home world [[████████]].",
+              "The Outpost does not name species in this book. Wait for the Field Guide, or for the person who names them."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "leaked",
+        "label": "Leaked pages",
+        "entries": [
+          {
+            "stamp": "Misfiled · not for the Manifest",
+            "title": "Helion vault leaf",
+            "body": [
+              "Inventory, leaf 11. Most of the lines have been painted over.",
+              "Item [[████████]] — present, counted, locked.",
+              "Item [[████████]] — present, counted, locked.",
+              "Visitor log: a familiar voice asked for the crew-deck code and walked into the Manifest check. The two dark eye spots did not change.",
+              "Last line, unredacted: the vault stays locked."
+            ]
+          },
+          {
+            "stamp": "Transcript · crew deck · torn at the margin",
+            "title": "Lock attempt",
+            "body": [
+              "VOICE: (our own voice)",
+              "KEYS: [[••••••••]]",
+              "VOICE: I got you",
+              "MANIFEST: check held. Identity inconsistent except for two dark eye spots.",
+              "The rest of the page is missing. Everyone on the deck already knows what was being asked for, and that it did not leave the ship."
+            ]
+          },
+          {
+            "stamp": "Work slate · Ceres · torn corner",
+            "title": "Lamps",
+            "body": [
+              "Pump failed. Lamps out. They can't dig and haul at the same time.",
+              "Spare parts went down under a Lodestar escort. Water came up by the bucket.",
+              "Offer: a bucket for every good we brought. Kept: one bucket. The rest, the captain said, was what we're here for.",
+              "Earth Exports. Always there."
+            ]
+          },
+          {
+            "stamp": "Torn page · systems leaf",
+            "title": "Secondary jump ring",
+            "body": [
+              "After the torn margin, one flag is checked: secondary jump ring.",
+              "Status: [[████████]]. The rest of the leaf is gone.",
+              "This line is not entered on the Manifest."
+            ]
+          },
+          {
+            "stamp": "Inventory · EVA locker",
+            "title": "Empty EVA suit",
+            "body": [
+              "Suit logged. Name tape: MORROW. Occupant: none.",
+              "The locker was otherwise [[████]]. No further note is filed here."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shipments",
+        "label": "Next shipments",
+        "entries": [
+          {
+            "stamp": "Roadmap · no date announced",
+            "title": "Merchant Starter (Sol)",
+            "body": [
+              "The full merchant trading game for 2 players (up to 4), with all 11 Sol species as Earth file cards plus 4 Smuggler cards.",
+              "In the works. The Beyond Sol expansion needs it to play."
+            ]
+          },
+          {
+            "stamp": "Roadmap · in development",
+            "title": "The first five RELIC-02 canisters",
+            "body": [
+              "Original display canisters with screw closures: Lab Quarantine, Cargo, Salvage Worn, Alien Recover and the Wayfinder Lantern.",
+              "Not for sale from this leaf."
+            ]
+          },
+          {
+            "stamp": "Roadmap · after the Starter",
+            "title": "Beyond Sol expansion + boosters",
+            "body": [
+              "12 more species, outer-system cargo and 5-card boosters. Needs the Merchant Starter."
+            ]
+          },
+          {
+            "stamp": "Roadmap · no date announced",
+            "title": "MANIFEST tabletop game",
+            "body": [
+              "2–4 players, about 20 minutes."
+            ]
+          },
+          {
+            "stamp": "Roadmap · files being prepared",
+            "title": "RELIC-02 STL files",
+            "body": [
+              "Versioned 3D-print designs. Personal and commercial licenses. Files are being prepared."
+            ]
+          },
+          {
+            "stamp": "Roadmap · concepts only",
+            "title": "More prop concepts",
+            "body": [
+              "Scanner, specimen jar, alien coin set and status beacon. Concepts, not for sale."
+            ]
+          },
+          {
+            "stamp": "Roadmap · not in a pack yet",
+            "title": "Earth cards",
+            "body": [
+              "Not assigned to a pack yet. Dual-file twin-pack comes later."
+            ]
+          },
+          {
+            "stamp": "Coming soon · no date, buy link or price",
+            "title": "Earth Exports Field Guide",
+            "body": [
+              "A Field Guide to our original species, by Jay Koski.",
+              "Cover placeholder only. No publication date announced."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

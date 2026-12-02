@@ -178,3 +178,122 @@ html[data-face="cv"] .hv-panel {
 html[data-face="cv"] .hv-kicker, html[data-face="cv"] .hv-label, html[data-face="cv"] .hv-close { color: #e6d7b3; }
 html[data-face="cv"] .hv-row input { border-color: rgba(196,165,116,.45); }
 html[data-face="cv"] .hv-submit, html[data-face="cv"] .hv-replay { background: #e6d7b3; }
+
+/* Vault archive (text-only redacted leaves; no new art) */
+.hv-panel.va-shell {
+  width: min(42rem, calc(100vw - 1.6rem));
+  max-height: min(86vh, 860px);
+  overflow: auto;
+  padding-bottom: 1.1rem;
+}
+.va-body { margin-top: .15rem; }
+.va-doc {
+  position: relative;
+  margin: .85rem 0 0;
+  padding: 1rem 1rem 1.1rem;
+  background:
+    repeating-linear-gradient(-12deg, transparent, transparent 18px, rgba(11,14,20,.22) 19px),
+    linear-gradient(180deg, #1A1E24 0%, #14181E 100%);
+  color: #D5CBB8;
+  border: 1px solid #3A342C;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: .92rem;
+  line-height: 1.45;
+}
+.va-doc h3 {
+  font-family: var(--font-display, Outfit, system-ui, sans-serif);
+  color: #E6E0D4;
+  font-size: 1.15rem;
+  margin: 0 0 .55rem;
+  font-weight: 650;
+}
+.va-doc p { margin: 0 0 .45rem; }
+.va-doc p:last-child { margin-bottom: 0; }
+.va-stamp {
+  font-size: .68rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #C45B4A;
+  margin: 0 0 .55rem;
+  display: inline-block;
+  border: 2px solid #C45B4A;
+  padding: .15rem .45rem;
+  transform: rotate(-2deg);
+  font-weight: 700;
+}
+.va-intro .va-stamp { color: #c9b8ff; border-color: rgba(123, 92, 255, .55); }
+.va-redact {
+  display: inline-block;
+  background: #0a0a0a;
+  color: transparent;
+  user-select: none;
+  border-radius: 1px;
+  padding: 0 .15em;
+  box-shadow: inset 0 0 0 1px #111;
+}
+.va-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: 1rem 0 .2rem;
+}
+.va-tab {
+  min-height: 44px;
+  padding: .45rem .85rem;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #c9b8ff;
+  background: transparent;
+  border: 1px solid rgba(123, 92, 255, .4);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.va-tab[aria-selected="true"] {
+  color: #0b0e14;
+  background: #c9b8ff;
+  border-color: #c9b8ff;
+}
+.va-tab:focus-visible, .va-discount .va-code:focus-visible {
+  outline: 2px solid #c9b8ff;
+  outline-offset: 2px;
+}
+.va-panel-page { margin-top: .15rem; }
+.va-discount {
+  margin-top: .85rem;
+  padding: 1rem;
+  border: 1px dashed rgba(123, 92, 255, .45);
+  border-radius: 8px;
+}
+.va-code {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  font-size: 1.05rem;
+  color: #E6E0D4;
+  margin: .2rem 0 0;
+}
+.gid-vault-breaker-row {
+  margin: .7rem 0 0;
+}
+.gid-vault-breaker-row label {
+  display: flex;
+  align-items: flex-start;
+  gap: .55rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.gid-vault-breaker-row input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: .2rem;
+  flex: 0 0 auto;
+}
+@media (max-width: 720px) {
+  .hv-panel.va-shell { width: calc(100vw - 1.2rem); max-height: 88vh; }
+  .va-tab { flex: 1 1 auto; }
+}
+html[data-face="cv"] .va-tab { color: #e6d7b3; border-color: rgba(196,165,116,.45); }
+html[data-face="cv"] .va-tab[aria-selected="true"] { color: #12141a; background: #e6d7b3; border-color: #e6d7b3; }
+html[data-face="cv"] .va-intro .va-stamp { color: #e6d7b3; border-color: rgba(196,165,116,.55); }
