@@ -386,7 +386,7 @@
       "pack": "sol",
       "cardSlug": "ventkin",
       "mapLore": "Under Europa’s ice is a salty ocean that may hold about twice as much water as all of Earth’s oceans. The Ventkin are clear, jelly-soft beings who remember where the warm vents open, and they trade sealed brine because they cannot leave the water.",
-      "indexUrl": "archives.html#brine-court"
+      "indexUrl": "alien-index.html#brine-court"
     },
     {
       "id": "plume-kin",
@@ -420,7 +420,7 @@
       "pack": "sol",
       "cardSlug": "icecutters",
       "mapLore": "Geysers at Enceladus’s south pole spray salt and organic molecules from an ocean under the ice, and that spray helps feed one of Saturn’s rings. The Icecutters are stocky engineers in the tiger-stripe cracks. They cut mineral-rich ice from the walls and trade only when the geysers fire.",
-      "indexUrl": "archives.html#plume-kin"
+      "indexUrl": "alien-index.html#plume-kin"
     },
     {
       "id": "haze-wick",
@@ -454,7 +454,7 @@
       "pack": "sol",
       "cardSlug": "hazedrift",
       "mapLore": "Titan is the only world besides Earth known to have lakes and seas, and those lakes are liquid methane and ethane under a thick orange haze. Hazedrift are slow, waxy waders who bottle that haze as pigment and can take a whole day to cross a puddle.",
-      "indexUrl": "archives.html#haze-wick"
+      "indexUrl": "alien-index.html#haze-wick"
     },
     {
       "id": "glass-lung",
@@ -488,7 +488,7 @@
       "pack": "sol",
       "cardSlug": "veilborn",
       "mapLore": "About 50 to 60 km above Venus, where the ground is hot enough to melt lead, the air is closer to Earth’s temperature, though the clouds are sulfuric acid. The Veilborn are floating creatures with glassy, acid-proof skin who never touch the ground.",
-      "indexUrl": "archives.html#glass-lung"
+      "indexUrl": "alien-index.html#glass-lung"
     },
     {
       "id": "red-ledger",
@@ -522,7 +522,7 @@
       "pack": "sol",
       "cardSlug": "red-watchers",
       "mapLore": "Mars is red because its dust is rusty iron, and dust storms there can wrap the whole planet. The Red Watchers are low, armored burrowers who dig toward old ice and wait those storms out underground, keeping a count that does not change.",
-      "indexUrl": "archives.html#red-ledger"
+      "indexUrl": "alien-index.html#red-ledger"
     },
     {
       "id": "cinder-mote",
@@ -556,7 +556,7 @@
       "pack": "sol",
       "cardSlug": "slagbacks",
       "mapLore": "Io is the most volcanic world in the solar system, with about 400 active volcanoes kept hot by Jupiter’s gravity. Slagbacks are small ember-colored crawlers in stone shells who hop between lava vents and sell sulfur cakes that stay hot.",
-      "indexUrl": "archives.html#cinder-mote"
+      "indexUrl": "alien-index.html#cinder-mote"
     },
     {
       "id": "wellhold",
@@ -590,7 +590,7 @@
       "pack": "sol",
       "cardSlug": "wellkeepers",
       "mapLore": "Ceres’s bright spots are salt left behind when salty water from underground seeped up and dried. The Wellkeepers are pale, round-backed diggers who sip that brine and sell the rarest drink in the belt: clean water.",
-      "indexUrl": "archives.html#wellhold"
+      "indexUrl": "alien-index.html#wellhold"
     },
     {
       "id": "cold-wake",
@@ -624,7 +624,7 @@
       "pack": "sol",
       "cardSlug": "farfallen",
       "mapLore": "Triton orbits Neptune backwards, and Voyager 2 saw geyser plumes there shoot dark dust about 8 km high. The Farfallen are tall, frost-white stilt-walkers who only move when those geysers go off, trading nitrogen ice before it shrinks.",
-      "indexUrl": "archives.html#cold-wake"
+      "indexUrl": "alien-index.html#cold-wake"
     },
     {
       "id": "ganymede-yard",
@@ -657,7 +657,7 @@
       "pack": "sol",
       "cardSlug": "lodestars",
       "mapLore": "Ganymede is the biggest moon in the solar system, larger than Mercury, and the only moon known to have its own magnetic field. The Lodestars are robots built on Earth by Earth Exports and sent out ahead of people: tall lantern-headed surveyors, four-legged builders with crane arms, and round greeter drones with open hands. They came first and built the road, and they still build the water-suits the Ventkin need and escort cargo for a little metal. OP-S3-80 stands for Original Planet, Sol 3 (Earth), 80-year expected service life, and the oldest of them are nowhere near done.",
-      "indexUrl": "archives.html#ganymede-yard"
+      "indexUrl": "alien-index.html#ganymede-yard"
     },
     {
       "id": "charon-scale",
@@ -690,7 +690,7 @@
       "pack": "sol",
       "cardSlug": "edgewardens",
       "mapLore": "Charon is about half as wide as Pluto, so the two circle a point between them like a double world. The Edgewardens are gray, broad-footed surveyors who measure that edge and collect the toll in weigh-stones.",
-      "indexUrl": "archives.html#charon-scale"
+      "indexUrl": "alien-index.html#charon-scale"
     },
     {
       "id": "ash-court",
@@ -729,7 +729,7 @@
       "pack": "beyond",
       "cardSlug": "greylight",
       "mapLore": "TRAPPIST-1e is about Earth’s size, about 40 light-years away, and it likely keeps one face toward its dim red star. Greylight are short, ash-pale counters with wide dark eyes who live in the twilight band between endless day and endless night, and they send tally slips instead of cargo.",
-      "indexUrl": "archives.html#ash-court",
+      "indexUrl": "alien-index.html#ash-court",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 12.42988881 pc; × 3.261563777 = 40.5409 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27TRAPPIST-1%27&format=json"
     },
@@ -770,7 +770,7 @@
       "pack": "beyond",
       "cardSlug": "bronzeridge",
       "mapLore": "Kepler-452b was announced as an older cousin of Earth, circling a Sun-like star about once a year, though a later recheck made the planet itself less certain. Bronzeridge are tall, bronze-green officers who inspect every hold and trade seal wax only after the paperwork is right.",
-      "indexUrl": "archives.html#keel-scale",
+      "indexUrl": "alien-index.html#keel-scale",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 551.727 pc; × 3.261563777 = 1799.4928 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-452%27&format=json"
     },
@@ -811,7 +811,7 @@
       "pack": "beyond",
       "cardSlug": "ceti-highborn",
       "mapLore": "Tau Ceti is a nearby Sun-like star with only about a third as much iron as the Sun, wrapped in a dusty belt that likely means more falling rocks. The Ceti Highborn grew up in orbital shelters, weave what they cannot mine, and pay late with a bonus.",
-      "indexUrl": "archives.html#bright-holt",
+      "indexUrl": "alien-index.html#bright-holt",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 3.60304 pc; × 3.261563777 = 11.7515 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27tau+Cet%27&format=json"
     },
@@ -852,7 +852,7 @@
       "pack": "beyond",
       "cardSlug": "darkreed",
       "mapLore": "Kepler-186f was the first Earth-size planet found where liquid water might be possible, and midday there would look like the hour before sunset. Darkreed are long, gray-green clerks among dark reeds who count only in threes and buy baskets in sets of 3, 6, or 9.",
-      "indexUrl": "archives.html#reed-tally",
+      "indexUrl": "alien-index.html#reed-tally",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 177.594 pc; × 3.261563777 = 579.2342 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-186%27&format=json"
     },
@@ -893,7 +893,7 @@
       "pack": "beyond",
       "cardSlug": "the-kindled",
       "mapLore": "55 Cancri e circles its star in about 18 hours, and its dayside is hot enough for a lava ocean. The Kindled have no body, only a floating glow that brightens when you ask a question, and they sell jars of living light.",
-      "indexUrl": "archives.html#lamp-drift",
+      "indexUrl": "alien-index.html#lamp-drift",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 12.5855 pc; × 3.261563777 = 41.0484 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%2755+Cnc%27&format=json"
     },
@@ -934,7 +934,7 @@
       "pack": "beyond",
       "cardSlug": "amberhive",
       "mapLore": "Kepler-62f is larger than Earth and sits in the habitable zone of a cooler star, where it may need extra warmth to stay above freezing. Amberhive are thumb-sized workers who pack together into one shape to think, the way bees huddle to keep warm, and they sell wax tiles.",
-      "indexUrl": "archives.html#waxwright-hive",
+      "indexUrl": "alien-index.html#waxwright-hive",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 300.874 pc; × 3.261563777 = 981.3197 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-62%27&format=json"
     },
@@ -975,7 +975,7 @@
       "pack": "beyond",
       "cardSlug": "greenlings",
       "mapLore": "Proxima Centauri b is the closest known planet outside our solar system, and its small red star throws huge flares. Greenlings are knee-high, moss-green gardeners whose fuzz works as sunscreen, and they dive for cover when a flare is coming.",
-      "indexUrl": "archives.html#pip-moss",
+      "indexUrl": "alien-index.html#pip-moss",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 1.30119 pc; × 3.261563777 = 4.2439 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Proxima+Cen%27&format=json"
     },
@@ -1016,7 +1016,7 @@
       "pack": "beyond",
       "cardSlug": "protocol-nine",
       "mapLore": "Barnard's Star is a very old red dwarf about 6 light-years away, with a long history of planets that were announced and then withdrawn, until four small planets were confirmed there in 2025. Protocol Nine crews have bald heads and plain matte gray-beige skin, plain gray coats and very neat shoes, and their faces slip out of memory as soon as they leave with a copy of your manifest.",
-      "indexUrl": "archives.html#plain-coat",
+      "indexUrl": "alien-index.html#plain-coat",
       "distanceSource": "Wikipedia stellar astrometry table (Gaia/Hipparcos references), 5.9629 ly; read 2026-11-06 EST.",
       "distanceReference": "https://en.wikipedia.org/wiki/Barnard%27s_Star"
     },
@@ -1057,7 +1057,7 @@
       "pack": "beyond",
       "cardSlug": "junkwrights",
       "mapLore": "Fomalhaut has a bright dust ring of crushed rock, and a planet photographed there later turned out to be a cloud from a collision. The Junkwrights are squat, two-armed crews who buy broken cargo at half price and say that dust cloud was them, taking something apart.",
-      "indexUrl": "archives.html#scrap-wake",
+      "indexUrl": "alien-index.html#scrap-wake",
       "distanceSource": "Wikipedia stellar astrometry table (Gaia/Hipparcos references), 25.13 ly; read 2026-11-06 EST.",
       "distanceReference": "https://en.wikipedia.org/wiki/Fomalhaut"
     },
@@ -1098,7 +1098,7 @@
       "pack": "beyond",
       "cardSlug": "bisola",
       "mapLore": "Kepler-47 was the first system found with more than one planet circling two suns, so the sky there shows a golden sun and a small red one. Bisola look almost human: blue-skinned, with sparkly white freckles across the cheeks. When both suns go down, the freckles glow soft blue: the nightfall glow. Every bill they pay is two different goods.",
-      "indexUrl": "archives.html#split-kin",
+      "indexUrl": "alien-index.html#split-kin",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 1025.02 pc; × 3.261563777 = 3343.1681 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-47%27&format=json"
     },
@@ -1139,7 +1139,7 @@
       "pack": "beyond",
       "cardSlug": "the-hushed",
       "mapLore": "Epsilon Eridani is a young, stormy star about 10.5 light-years away, and in 1960 it was one of the first stars anyone pointed a radio dish at. The Hushed are hooded, with deep purple skin, pale almond eyes and no mouth or large ears. They communicate mind to mind.",
-      "indexUrl": "archives.html#quiet-margin",
+      "indexUrl": "alien-index.html#quiet-margin",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 3.2026 pc; × 3.261563777 = 10.4455 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27eps+Eri%27&format=json"
     },
@@ -1180,7 +1180,7 @@
       "pack": "beyond",
       "cardSlug": "mimics",
       "mapLore": "In 2017 a radio dish in Norway beamed music and a short lesson toward a planet at Luyten's Star, about 12 light-years away. Mimics are soft and putty-gray, never quite the same shape twice. Copying you is how they say hello, and their true eyes stay two small dark spots. The crew's lock-screen visitor Vex is a Mimic: he copied the crew's password, and only those two dark spots give him away.",
-      "indexUrl": "archives.html#echo-fold",
+      "indexUrl": "alien-index.html#echo-fold",
       "distanceSource": "Wikipedia stellar astrometry table (Gaia/Hipparcos references), 12.348 ly; read 2026-11-06 EST.",
       "distanceReference": "https://en.wikipedia.org/wiki/Luyten%27s_Star"
     },
@@ -1218,7 +1218,7 @@
       "pack": "sol",
       "cardSlug": "starwake-comet",
       "mapLore": "’Oumuamua, spotted in 2017, was the first object seen passing through our solar system from another star. Starwake Comet is a loud crowd under patchwork awnings on a tumbling rock. They sell one mystery crate, then the rock moves on.",
-      "indexUrl": "archives.html#tumble-fair"
+      "indexUrl": "alien-index.html#tumble-fair"
     }
   ]
 }

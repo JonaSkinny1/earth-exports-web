@@ -70,7 +70,7 @@
     var art = artFor(s);
     var z = zoneOf(s);
     var lane = z === "beyond" ? "Beyond Sol" : "Sol";
-    var indexUrl = s.indexUrl || ("archives.html#" + s.id);
+    var indexUrl = s.indexUrl || ("alien-index.html#" + s.id);
     var canHref = CANISTER_HREF[s.canister] || "sector-02.html#canisters";
     var flavor = FLAVOR[s.id] || "";
     var sells = s.valuableCargo || "";
@@ -93,7 +93,7 @@
           (flavor ? '<p class="mp-flavor">' + esc(flavor) + "</p>" : "") +
           '<div class="mp-links">' +
             '<a href="' + esc(indexUrl) + '">Alien Index</a>' +
-            '<a href="sector-01.html">Cards &amp; Games</a>' +
+            '<a href="cards-and-games.html">Cards &amp; Games</a>' +
             (s.canister ? '<a href="' + esc(canHref) + '">' + esc(s.canister) + "</a>" : "") +
             '<a href="star-map.html">Star Map</a>' +
           "</div>" +
@@ -139,6 +139,6 @@
       render();
     })
     .catch(function () {
-      grid.innerHTML = "<p>The concourse list could not load. Try the <a href='archives.html'>Alien Index</a>.</p>";
+      grid.innerHTML = "<p>The concourse list could not load. Try the <a href='alien-index.html'>Alien Index</a>.</p>";
     });
 })();

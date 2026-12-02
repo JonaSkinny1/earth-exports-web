@@ -732,7 +732,7 @@
     }
     els.home.textContent = home;
     els.lore.textContent = species.mapLore || species.look || "";
-    els.indexLink.href = species.indexUrl || "archives.html#" + species.id;
+    els.indexLink.href = species.indexUrl || "alien-index.html#" + species.id;
     els.indexLink.setAttribute("aria-label", "Read " + species.name + " in the Alien Index");
     paintScience(species);
     els.facts.replaceChildren();

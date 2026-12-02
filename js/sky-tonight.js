@@ -20,7 +20,7 @@
   function speciesLine(list) {
     if (!list || !list.length) return "<p class='eg-fineprint'>No Alien Index species is tied to this body in the current files.</p>";
     return "<ul>" + list.map(function (s) {
-      return "<li><a href='archives.html#" + s.id + "'>" + s.name + "</a> — " + s.world + ' · <a href="star-map.html#' + s.id + '">Star map</a></li>';
+      return "<li><a href='alien-index.html#" + s.id + "'>" + s.name + "</a> — " + s.world + ' · <a href="star-map.html#' + s.id + '">Star map</a></li>';
     }).join("") + "</ul>";
   }
   function sources(item) {

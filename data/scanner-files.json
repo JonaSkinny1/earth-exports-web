@@ -17,7 +17,7 @@
         "SOL01"
       ],
       "art": "images/cards/ventkin-ee.webp",
-      "index": "archives.html#brine-court",
+      "index": "alien-index.html#brine-court",
       "log": "Private note, not for the Manifest: the elders still argue over which vent map is oldest. The sealed brine is the easy part. The memory is the cargo they won’t sell.",
       "kind": "species"
     },
@@ -35,7 +35,7 @@
         "SOL02"
       ],
       "art": "images/cards/icecutters-ee.webp",
-      "index": "archives.html#plume-kin",
+      "index": "alien-index.html#plume-kin",
       "log": "A crack that freezes shut is a dead city. Tonight’s cut is already aging. If the hauler is late, the jar will look full and be empty.",
       "kind": "species"
     },
@@ -53,7 +53,7 @@
         "SOL03"
       ],
       "art": "images/cards/hazedrift-ee.webp",
-      "index": "archives.html#haze-wick",
+      "index": "alien-index.html#haze-wick",
       "log": "The pigment is fine if the hold stays Titan-cold. A dock that smells like Io sulfur is a dock we walk past, even if the price is friendly.",
       "kind": "species"
     },
@@ -71,7 +71,7 @@
         "SOL04"
       ],
       "art": "images/cards/veilborn-ee.webp",
-      "index": "archives.html#glass-lung",
+      "index": "alien-index.html#glass-lung",
       "log": "They held a jar of ocean water to the light for a long time and did not speak. Helion is what they actually want. The vault stays locked.",
       "kind": "species"
     },
@@ -89,7 +89,7 @@
         "SOL05"
       ],
       "art": "images/cards/red-watchers-ee.webp",
-      "index": "archives.html#red-ledger",
+      "index": "alien-index.html#red-ledger",
       "log": "Price written, price kept. They sent a red dust jar home with the last sale, whether we wanted it or not. The Veilborn will not meet us until it’s off the ship.",
       "kind": "species"
     },
@@ -107,7 +107,7 @@
         "SOL06"
       ],
       "art": "images/cards/slagbacks-ee.webp",
-      "index": "archives.html#cinder-mote",
+      "index": "alien-index.html#cinder-mote",
       "log": "The cake is hot. They bought heat-proof gloves at double and said they were for a friend. Do not stow this crate next to any ice, for anyone’s sake.",
       "kind": "species"
     },
@@ -125,7 +125,7 @@
         "SOL07"
       ],
       "art": "images/cards/wellkeepers-ee.webp",
-      "index": "archives.html#wellhold",
+      "index": "alien-index.html#wellhold",
       "log": "When the lamps failed, they still offered a bucket for every good we brought. The captain took one. The rest, they said, was what we’re here for.",
       "kind": "species"
     },
@@ -143,7 +143,7 @@
         "SOL08"
       ],
       "art": "images/cards/farfallen-ee.webp",
-      "index": "archives.html#cold-wake",
+      "index": "alien-index.html#cold-wake",
       "log": "Nitrogen ice left Triton at a high value and has already lost a little in the hold. They find that funny. We do not.",
       "kind": "species"
     },
@@ -161,7 +161,7 @@
         "SOL09"
       ],
       "art": "images/cards/lodestars-ee.webp",
-      "index": "archives.html#ganymede-yard",
+      "index": "alien-index.html#ganymede-yard",
       "log": "Two robots on the escort: a lantern out front, a builder in the hold, paid in metal. A Junkwright skiff eyed the magnets, got a wave, and left.",
       "kind": "species"
     },
@@ -179,7 +179,7 @@
         "SOL10"
       ],
       "art": "images/cards/edgewardens-ee.webp",
-      "index": "archives.html#charon-scale",
+      "index": "alien-index.html#charon-scale",
       "log": "Weigh-stone issued; its mark certified the weight of the cargo, a fixed official count. Twenty minutes later a visitor skipped the toll. The record is slow, and it is complete.",
       "kind": "species"
     },
@@ -197,7 +197,7 @@
         "SOL11"
       ],
       "art": "images/cards/starwake-comet-ee.webp",
-      "index": "archives.html#tumble-fair",
+      "index": "alien-index.html#tumble-fair",
       "log": "They sold a face-down crate and were gone before the ink dried. Sometimes the crate holds comet ice. Sometimes it holds nothing. One time, it didn’t.",
       "kind": "species"
     },
@@ -215,7 +215,7 @@
         "BY01"
       ],
       "art": "images/cards/greylight-ee.webp",
-      "index": "archives.html#ash-court",
+      "index": "alien-index.html#ash-court",
       "log": "They live in the twilight band and they will recount a deal until the numbers sit still. Carry pale cloth onto their dock and the conversation ends.",
       "kind": "species"
     },
@@ -233,7 +233,7 @@
         "BY02"
       ],
       "art": "images/cards/bronzeridge-ee.webp",
-      "index": "archives.html#keel-scale",
+      "index": "alien-index.html#keel-scale",
       "log": "Inspection held. Face did not match the papers. Cords seized. The fine is already in the ledger, in a hand that does not hurry.",
       "kind": "species"
     },
@@ -251,7 +251,7 @@
         "BY03"
       ],
       "art": "images/cards/ceti-highborn-ee.webp",
-      "index": "archives.html#bright-holt",
+      "index": "alien-index.html#bright-holt",
       "log": "They will pay late, and they will pay the bonus. The cloth is light. Greylight will not look at us while we still have it in the hold.",
       "kind": "species"
     },
@@ -269,7 +269,7 @@
         "BY04"
       ],
       "art": "images/cards/darkreed-ee.webp",
-      "index": "archives.html#reed-tally",
+      "index": "alien-index.html#reed-tally",
       "log": "Four crates arrived. Three were counted. The fourth is still sitting on the dock because four is not a number they will take.",
       "kind": "species"
     },
@@ -287,7 +287,7 @@
         "BY05"
       ],
       "art": "images/cards/the-kindled-ee.webp",
-      "index": "archives.html#lamp-drift",
+      "index": "alien-index.html#lamp-drift",
       "log": "One free answer per visit, given before we asked. The Hushed went quiet for the rest of the run. The jar of living light stays covered around seedlings.",
       "kind": "species"
     },
@@ -305,7 +305,7 @@
         "BY06"
       ],
       "art": "images/cards/amberhive-ee.webp",
-      "index": "archives.html#waxwright-hive",
+      "index": "alien-index.html#waxwright-hive",
       "log": "Six-sided tiles, priced as loyalty: the second deal in a row cost more. Darkreed will not take a crate that still smells like wax.",
       "kind": "species"
     },
@@ -323,7 +323,7 @@
         "BY07"
       ],
       "art": "images/cards/greenlings-ee.webp",
-      "index": "archives.html#pip-moss",
+      "index": "alien-index.html#pip-moss",
       "log": "The seedling will be a crop if we give it time. A garden gnome from Earth made them kinder than the price list suggested. No living light in that hold.",
       "kind": "species"
     },
@@ -341,7 +341,7 @@
         "BY08"
       ],
       "art": "images/cards/protocol-nine-ee.webp",
-      "index": "archives.html#plain-coat",
+      "index": "alien-index.html#plain-coat",
       "log": "They asked for a copy of the Alien Index and followed a box of nickel-iron offcuts down the lane. If the paperwork is unclear, they will stay until it isn’t.",
       "kind": "species"
     },
@@ -359,7 +359,7 @@
         "BY09"
       ],
       "art": "images/cards/junkwrights-ee.webp",
-      "index": "archives.html#scrap-wake",
+      "index": "alien-index.html#scrap-wake",
       "log": "Spoiled cargo is not nothing here. Half value, paid in offcuts, no speech required. They are still not allowed near the Lodestars’ magnets.",
       "kind": "species"
     },
@@ -377,7 +377,7 @@
         "BY10"
       ],
       "art": "images/cards/bisola-ee.webp",
-      "index": "archives.html#split-kin",
+      "index": "alien-index.html#split-kin",
       "log": "Two suns, two colors, one honest cord. A cheaper copy is already in circulation. If the seal is perfect and the face is not, send it to Bronzeridge.",
       "kind": "species"
     },
@@ -395,7 +395,7 @@
         "BY11"
       ],
       "art": "images/cards/the-hushed-ee.webp",
-      "index": "archives.html#quiet-margin",
+      "index": "alien-index.html#quiet-margin",
       "log": "They sell answers for secrets and they have no mouth to waste on small talk. Today they are not speaking to us, which may also be an answer.",
       "kind": "species"
     },
@@ -413,7 +413,7 @@
         "BY12"
       ],
       "art": "images/cards/mimics-ee.webp",
-      "index": "archives.html#echo-fold",
+      "index": "alien-index.html#echo-fold",
       "log": "Only the two dark eye spots stayed still. The voice was ours. The code was typed. The Manifest check held, and the vault is still locked.",
       "kind": "species"
     },

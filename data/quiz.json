@@ -307,7 +307,7 @@
       "id": "ventkin",
       "name": "Ventkin",
       "slug": "ventkin",
-      "index": "archives.html#brine-court",
+      "index": "alien-index.html#brine-court",
       "home": "Europa, a moon of Jupiter",
       "blurb": "You remember the safe paths and you keep what matters sealed. Warmth is a risk, and a careful jar is a kind of promise. People trust you with the wet cargo because you never pretend it can live in the dry air."
     },
@@ -315,7 +315,7 @@
       "id": "icecutters",
       "name": "Icecutters",
       "slug": "icecutters",
-      "index": "archives.html#plume-kin",
+      "index": "alien-index.html#plume-kin",
       "home": "Enceladus, a moon of Saturn",
       "blurb": "You open a path and you keep it open. The work is cold, the window is short, and you would rather cut a fresh channel than wait for someone else to do it. Just don’t dawdle: some jobs only keep for one trip."
     },
@@ -323,7 +323,7 @@
       "id": "hazedrift",
       "name": "Hazedrift",
       "slug": "hazedrift",
-      "index": "archives.html#haze-wick",
+      "index": "alien-index.html#haze-wick",
       "home": "Titan, a moon of Saturn",
       "blurb": "You take the long way across a puddle and you like your world kept at its own temperature. Warm rooms feel like a threat, not a comfort. People who rush past you miss the pigment in the air."
     },
@@ -331,7 +331,7 @@
       "id": "red-watchers",
       "name": "Red Watchers",
       "slug": "red-watchers",
-      "index": "archives.html#red-ledger",
+      "index": "alien-index.html#red-ledger",
       "home": "Mars",
       "blurb": "You write the price once and you mean it. A broken promise is worse than a hard bargain, and a tally book is how you sleep at night. Dry worlds run on records, and you are the one who keeps them straight."
     },
@@ -339,7 +339,7 @@
       "id": "wellkeepers",
       "name": "Wellkeepers",
       "slug": "wellkeepers",
-      "index": "archives.html#wellhold",
+      "index": "alien-index.html#wellhold",
       "home": "Ceres, in the asteroid belt",
       "blurb": "You keep the lamps on and the water moving, even when that means a long haul with a bucket. Useful work matters more than a perfect deal. When the lights fail, you are already on the way down with spare parts."
     },
@@ -347,7 +347,7 @@
       "id": "lodestars",
       "name": "Lodestars",
       "slug": "lodestars",
-      "index": "archives.html#ganymede-yard",
+      "index": "alien-index.html#ganymede-yard",
       "home": "Ganymede, a moon of Jupiter",
       "blurb": "You are the escort and the repair crew. Lodestars are robots: surveyors out front, builders in the hold, paid in metal, loyal to the crate they agreed to keep safe. If someone is eyeing the magnets, you wave and you stay on the job."
     },
@@ -355,7 +355,7 @@
       "id": "junkwrights",
       "name": "Junkwrights",
       "slug": "junkwrights",
-      "index": "archives.html#scrap-wake",
+      "index": "alien-index.html#scrap-wake",
       "home": "The dust ring around Fomalhaut",
       "blurb": "Nothing is worth nothing if you’re looking closely. You can make a useful piece from a spoiled crate, and you notice hardware other people have given up on. Just try not to unhook a magnet that still belongs to someone."
     },
@@ -363,7 +363,7 @@
       "id": "bronzeridge",
       "name": "Bronzeridge",
       "slug": "bronzeridge",
-      "index": "archives.html#keel-scale",
+      "index": "alien-index.html#keel-scale",
       "home": "Kepler-452b",
       "blurb": "The papers have to match the face. You would rather halt a deal than let a perfect seal hide a bad copy. People call it picky. You call it how the lane stays honest."
     },
@@ -371,7 +371,7 @@
       "id": "greenlings",
       "name": "Greenlings",
       "slug": "greenlings",
-      "index": "archives.html#pip-moss",
+      "index": "alien-index.html#pip-moss",
       "home": "Proxima Centauri b",
       "blurb": "You take care of what’s still growing, and you think a garden gnome might be a cousin. Living cargo needs time, not a hot lamp all night. Give you a seedling and a little patience, and you’ll hand back more than you were given."
     },
@@ -379,7 +379,7 @@
       "id": "the-hushed",
       "name": "The Hushed",
       "slug": "the-hushed",
-      "index": "archives.html#quiet-margin",
+      "index": "alien-index.html#quiet-margin",
       "home": "Epsilon Eridani",
       "blurb": "You listen more than you talk, and you don’t give answers away for free. A quiet mouth — and The Hushed have none — can still hold a route tip. People who want the story will have to trade something true for it."
     },
@@ -387,7 +387,7 @@
       "id": "protocol-nine",
       "name": "Protocol Nine",
       "slug": "protocol-nine",
-      "index": "archives.html#plain-coat",
+      "index": "alien-index.html#plain-coat",
       "home": "Barnard's Star (they say; the paperwork is unclear)",
       "blurb": "You want the copy, the record, the missing line on the Manifest. You will follow a trail of offcuts if that’s what the audit needs. Other people forget. You file."
     }
