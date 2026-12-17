@@ -811,7 +811,7 @@
       speciesImg = null;
       if (cb) cb();
     };
-    img.src = "images/id-heads/" + slug + ".webp";
+    img.src = "images/id-heads/" + slug + ".webp" + (slug === "slagbacks" ? "?v=20261217-8legs" : "");
   }
 
   function render() {
