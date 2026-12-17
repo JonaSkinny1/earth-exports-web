@@ -1,5 +1,6 @@
 /* Shop cleanup preview 2026-12-02: one header, ticker below the hero, quieter notes, spotlight + roadmap. */
-.cargo-feed { margin: 0; border-top: 1px solid rgba(0,168,150,.25); }
+/* Preview: live feed sits at the very top of every page, so no top border */
+.cargo-feed { margin: 0; border-top: 0; }
 .render-note {
   max-width: var(--max, 1120px);
   margin: .7rem auto 0;
