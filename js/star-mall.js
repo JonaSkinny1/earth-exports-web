@@ -78,6 +78,8 @@
     var trade = s.trade || "";
     return (
       '<article class="mall-post" id="post-' + esc(s.id) + '" data-zone="' + z + '">' +
+        /* Alias anchor so links by card name (e.g. #post-slagbacks) land on the same post. */
+        ((s.cardSlug && s.cardSlug !== s.id) ? '<span class="mp-alias" id="post-' + esc(s.cardSlug) + '" aria-hidden="true"></span>' : '') +
         '<figure class="mp-art">' +
           '<img alt="' + esc(s.name) + ' — Earth file art" src="' + esc(art.src) + '" width="750" height="525" loading="lazy" decoding="async"/>' +
         "</figure>" +
@@ -115,6 +117,23 @@
     }
   }
 
+  /* Posts are rendered by JS after load, so the browser's own #hash jump finds nothing.
+     After rendering, scroll to the matching post (e.g. star-mall.html#post-slagbacks). */
+  function scrollToHash() {
+    var h = location.hash || "";
+    if (h.length < 2) return;
+    var id;
+    try { id = decodeURIComponent(h.slice(1)); } catch (e) { id = h.slice(1); }
+    var target = document.getElementById(id);
+    if (!target || !grid.contains(target)) return;
+    var go = function () { target.scrollIntoView({ block: "start", behavior: "auto" }); };
+    go();
+    /* Re-align once images above the post have their size, in case layout shifts. */
+    if (document.readyState !== "complete") window.addEventListener("load", function () { setTimeout(go, 50); }, { once: true });
+  }
+
+  window.addEventListener("hashchange", scrollToHash);
+
   function selectTab(next) {
     zone = next;
     tabs.forEach(function (t) {
@@ -137,6 +156,7 @@
       var beyond = species.filter(function (s) { return zoneOf(s) === "beyond"; });
       species = sol.concat(beyond);
       render();
+      scrollToHash();
     })
     .catch(function () {
       grid.innerHTML = "<p>The concourse list could not load. Try the <a href='alien-index.html'>Alien Index</a>.</p>";
