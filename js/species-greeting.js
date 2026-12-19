@@ -67,6 +67,15 @@
     return "images/id-heads/" + s.cardSlug + ".webp" + (s.cardSlug === "slagbacks" ? "?v=20261217-8legs" : "");
   }
 
+  /* "The Hushed" / "The Kindled" already carry "The", so never print "The The ...". */
+  function withThe(name) {
+    name = String(name || "");
+    return /^the\s/i.test(name) ? name : "The " + name;
+  }
+  function bareName(name) {
+    return String(name || "").replace(/^the\s+/i, "");
+  }
+
   function place(s) {
     if (s.bodyLabel && !/^no homeworld/i.test(s.bodyLabel)) return s.bodyLabel;
     if (s.mapLabel && !/^no homeworld/i.test(s.mapLabel)) return s.mapLabel;
@@ -108,6 +117,10 @@
 
     var top = forced ? { s: forced, n: 0 } : (previewFirst ? null : topSpecies());
 
+    /* Homepage: the hero owns the first screen. No first-visit onboarding box here;
+       only returning visitors (or ?preview_species=...) get the trader greeting, below the hero. */
+    if (isHome && !top) return;
+
     var box = el("aside", "sg");
     box.setAttribute("aria-label", "Outpost trader greeting");
 
@@ -131,11 +144,11 @@
       img.alt = s.name + " portrait";
       var where = place(s);
       kicker.textContent = "Outpost trader greeting · " + s.name + (where ? " of " + where : "");
-      title.textContent = "Welcome back to Ohio Outpost // Sol-3.";
-      line.appendChild(document.createTextNode("The " + s.name + " trader kept your stall warm. From their post: "));
+      title.textContent = "Welcome back to the Trade Desk.";
+      line.appendChild(document.createTextNode(withThe(s.name) + " trader kept your post warm. From their post: "));
       var em = el("em", null, "“" + (s.trade || s.mapLore || "") + "”");
       line.appendChild(em);
-      actions.appendChild(link("sg-btn sg-primary", "star-mall.html#post-" + s.id, "Visit the " + s.name + " stall"));
+      actions.appendChild(link("sg-btn sg-primary", "star-mall.html#post-" + s.id, "Visit the " + bareName(s.name) + " post"));
       actions.appendChild(link("sg-btn", s.indexUrl || ("alien-index.html#" + s.id), "Alien Index entry"));
       actions.appendChild(button("sg-link", "Reset my greeting", function () {
         lsDel(KEY);
@@ -295,6 +308,9 @@
           byKey[slugify(s.id)] = s;
           byKey[slugify(s.cardSlug)] = s;
           byKey[slugify(s.name)] = s;
+          /* Allow short preview keys such as ?preview_species=hushed for "The Hushed". */
+          var shortName = slugify(s.name).replace(/^the-/, "");
+          if (shortName && !byKey[shortName]) byKey[shortName] = s;
         });
         setupTracking();
         if (isHome || isMall) renderGreeting();
