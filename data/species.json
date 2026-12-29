@@ -66,7 +66,7 @@
       "to": "earth",
       "strength": 3,
       "type": "trade",
-      "note": "Drinking water, the rarest good in the belt."
+      "note": "Well Water, the rarest good in the belt."
     },
     {
       "from": "cold-wake",
@@ -446,7 +446,7 @@
       "difficulty": "hard",
       "danger": "medium",
       "tradeStanding": "fair",
-      "tradesWith": "Farfallen",
+      "tradesWith": "Farfallen and Icecutters",
       "valuableCargo": "Haze pigment",
       "wontTradeWith": "Slagbacks",
       "shop_url": "",
@@ -490,7 +490,7 @@
       "buys": "Not HEAVY",
       "pack": "sol",
       "cardSlug": "veilborn",
-      "mapLore": "About 50 to 60 km above Venus, where the ground is hot enough to melt lead, the air is closer to Earth’s temperature, though the clouds are sulfuric acid. The Veilborn are floating creatures with glassy, acid-proof skin who never touch the ground.",
+      "mapLore": "About 50 to 60 km above Venus, where the ground is hot enough to melt lead, the air is closer to Earth’s temperature, though the clouds are sulfuric acid. The Veilborn are about human-sized, slender, pale cloud-dwellers who never touch the ground. They have wide, veined veil-wings, glassy acid-proof skin, and an iridescent glass crown orb, and they trade hand-blown acid-proof glass.",
       "indexUrl": "alien-index.html#glass-lung",
       "weight": "About 30 kg (66 lb); light enough to float"
     },
@@ -525,7 +525,7 @@
       "buys": "Anything, fixed price",
       "pack": "sol",
       "cardSlug": "red-watchers",
-      "mapLore": "Mars is red because its dust is rusty iron, and dust storms there can wrap the whole planet. The Red Watchers are low, armored burrowers who dig toward old ice and wait those storms out underground, keeping a count that does not change.",
+      "mapLore": "Mars is red because its dust is rusty iron, and dust storms there can wrap the whole planet. The Red Watchers are tall, lanky diggers with long, hard-tipped fingers who dig toward old ice and wait those storms out underground, keeping a count that never changes.",
       "indexUrl": "alien-index.html#red-ledger",
       "weight": "About 72 kg (159 lb)"
     },
@@ -560,7 +560,7 @@
       "buys": "HEAT-PROOF",
       "pack": "sol",
       "cardSlug": "slagbacks",
-      "mapLore": "Io is the most volcanic world in the solar system, with about 400 active volcanoes kept hot by Jupiter’s gravity. Slagbacks are small ember-colored crawlers in stone shells who hop between lava vents and sell sulfur cakes that stay hot.",
+      "mapLore": "Io is the most volcanic world in the solar system, with about 400 active volcanoes kept hot by Jupiter’s gravity. Slagbacks are large, heavy crawlers (about 350 kg) on eight long, jointed, black plated legs under domed stone shells. They stride between lava vents and sell sulfur cakes that still smell burnt.",
       "indexUrl": "alien-index.html#cinder-mote",
       "weight": "About 350 kg (770 lb), heavy for its size"
     },
@@ -595,7 +595,7 @@
       "buys": "Barter only",
       "pack": "sol",
       "cardSlug": "wellkeepers",
-      "mapLore": "Ceres’s bright spots are salt left behind when salty water from underground seeped up and dried. The Wellkeepers are pale, round-backed diggers who sip that brine and sell the rarest drink in the belt: clean water.",
+      "mapLore": "Ceres’s bright spots are salt left behind when salty water from underground seeped up and dried. The Wellkeepers are pangolin-like burrowers in overlapping copper-bronze plates who sip that brine and trade the rarest drink in the belt: Well Water.",
       "indexUrl": "alien-index.html#wellhold",
       "weight": "About 60 kg (132 lb)"
     },
@@ -630,7 +630,7 @@
       "buys": "Not HOT",
       "pack": "sol",
       "cardSlug": "farfallen",
-      "mapLore": "Triton orbits Neptune backwards, and Voyager 2 saw geyser plumes there shoot dark dust about 8 km high. The Farfallen are tall, frost-white stilt-walkers who only move when those geysers go off, trading nitrogen ice before it shrinks.",
+      "mapLore": "Triton orbits Neptune backwards, and Voyager 2 saw geyser plumes there shoot dark dust about 8 km high. The Farfallen are tall stilt-walkers with frosted-glass bodies showing the skeleton inside and an ice-spine crest. They only move when those geysers go off, trading nitrogen ice before it melts.",
       "indexUrl": "alien-index.html#cold-wake",
       "weight": "About 150 kg (330 lb)"
     },
@@ -664,7 +664,7 @@
       "buys": "METAL",
       "pack": "sol",
       "cardSlug": "lodestars",
-      "mapLore": "Ganymede is the biggest moon in the solar system, larger than Mercury, and the only moon known to have its own magnetic field. The Lodestars are robots built on Earth by Earth Exports and sent out ahead of people: tall lantern-headed surveyors, four-legged builders with crane arms, and round greeter drones with open hands. They came first and built the road, and they still build the water-suits the Ventkin need and escort cargo for a little metal. OP-S3-80 stands for Original Planet, Sol 3 (Earth), 80-year expected service life, and the oldest of them are nowhere near done.",
+      "mapLore": "Ganymede is the biggest moon in the solar system, larger than Mercury, and the only moon known to have its own magnetic field. The Lodestars are robots built on Earth by Earth Exports and sent out ahead of people: tall sensor-headed surveyors with beacon poles, bulky four-legged builders with crane arms, and round greeter drones with two short side arms. They came first, built the road, and still work for metal.",
       "indexUrl": "alien-index.html#ganymede-yard",
       "weight": "150 / 2,500 / 12 kg (330 / 5,500 / 26 lb) (surveyor / builder / greeter)"
     },
@@ -698,7 +698,7 @@
       "buys": "HEAVY",
       "pack": "sol",
       "cardSlug": "edgewardens",
-      "mapLore": "Charon is about half as wide as Pluto, so the two circle a point between them like a double world. The Edgewardens are gray, broad-footed surveyors who measure that edge and collect the toll in weigh-stones.",
+      "mapLore": "Charon is about half as wide as Pluto, so the two circle a point between them like a double world. The Edgewardens are squat, pebbly-gray surveyors in woven snowshoes with a rust-red crown, a row of small dark eyes, and a brow lamp. They measure that edge and collect the toll in weigh-stones.",
       "indexUrl": "alien-index.html#charon-scale",
       "weight": "About 110 kg (243 lb)"
     },
@@ -729,7 +729,7 @@
       "difficulty": "tricky",
       "danger": "low",
       "tradeStanding": "fair",
-      "tradesWith": "Bronzeridge",
+      "tradesWith": "Bronzeridge and Darkreed",
       "valuableCargo": "Tally slips",
       "wontTradeWith": "Ceti Highborn",
       "shop_url": "",
@@ -864,7 +864,7 @@
       "buys": "Sets of 3",
       "pack": "beyond",
       "cardSlug": "darkreed",
-      "mapLore": "Kepler-186f was the first Earth-size planet found where liquid water might be possible, and midday there would look like the hour before sunset. Darkreed are long, gray-green clerks among dark reeds who count only in threes and buy baskets in sets of 3, 6, or 9.",
+      "mapLore": "Kepler-186f was the first Earth-size planet found where liquid water might be possible, and midday there would look like the hour before sunset. Darkreed are tall, stick-limbed clerks in hard dark shells and woven reed capes among the dark reeds, and they count only in sets of 3, 6, or 9.",
       "indexUrl": "alien-index.html#reed-tally",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 177.594 pc; × 3.261563777 = 579.2342 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-186%27&format=json",
@@ -1023,7 +1023,7 @@
       "difficulty": "hard",
       "danger": "low",
       "tradeStanding": "poor",
-      "tradesWith": "Nobody",
+      "tradesWith": "Earth / Sol-3 (inspect only)",
       "valuableCargo": "Manifest copy",
       "wontTradeWith": "Junkwrights",
       "shop_url": "",
@@ -1032,7 +1032,7 @@
       "buys": "Nothing (inspect only)",
       "pack": "beyond",
       "cardSlug": "protocol-nine",
-      "mapLore": "Barnard's Star is a very old red dwarf about 6 light-years away, with a long history of planets that were announced and then withdrawn, until four small planets were confirmed there in 2025. Protocol Nine crews have bald heads and plain matte gray-beige skin, plain gray coats and very neat shoes, and their faces slip out of memory as soon as they leave with a copy of your manifest.",
+      "mapLore": "Barnard's Star is a very old red dwarf about 6 light-years away, with a long history of planets that were announced and then withdrawn, until four small planets were confirmed there in 2025. Protocol Nine crews have bald heads, plain matte gray-beige skin, long dark high-collared coats, clipboards, and very neat shoes. They never buy or sell — they only ask for a copy of your manifest, and leave a receipt and a mint.",
       "indexUrl": "alien-index.html#plain-coat",
       "distanceSource": "Wikipedia stellar astrometry table (Gaia/Hipparcos references), 5.9629 ly; read 2026-11-06 EST.",
       "distanceReference": "https://en.wikipedia.org/wiki/Barnard%27s_Star",
@@ -1116,7 +1116,7 @@
       "buys": "Two different goods",
       "pack": "beyond",
       "cardSlug": "bisola",
-      "mapLore": "Kepler-47 was the first system found with more than one planet circling two suns, so the sky there shows a golden sun and a small red one. Bisola look almost human: blue-skinned, with sparkly white freckles across the cheeks. When both suns go down, the freckles glow soft blue: the nightfall glow. Every bill they pay is two different goods.",
+      "mapLore": "Kepler-47 was the first system found with more than one planet circling two suns, so the sky there shows a golden sun and a small red one. Bisola look almost human, with rows of softly glowing blue dots on the cheeks. When both suns go down, the cheek dots glow soft blue: the nightfall glow. They only trade in pairs of two different goods.",
       "indexUrl": "alien-index.html#split-kin",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 1025.02 pc; × 3.261563777 = 3343.1681 ly; approximate display rounded.",
       "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-47%27&format=json",
@@ -1239,7 +1239,7 @@
       "buys": "FRESH",
       "pack": "sol",
       "cardSlug": "starwake-comet",
-      "mapLore": "’Oumuamua, spotted in 2017, was the first object seen passing through our solar system from another star. Starwake Comet is a loud crowd under patchwork awnings on a tumbling rock. They sell one mystery crate, then the rock moves on.",
+      "mapLore": "’Oumuamua, spotted in 2017, was the first object seen passing through our solar system from another star. Starwake Comet is a comet town of glass domes, cranes and towers bolted to a tumbling rock of dirty ice. They sell one mystery crate, then the comet moves on.",
       "indexUrl": "alien-index.html#tumble-fair",
       "weight": "About 30 g to 500 kg (1 oz to 1,100 lb)"
     }

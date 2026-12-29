@@ -60,7 +60,7 @@
     },
     {
       "id": "oven-mitts",
-      "name": "Oven Mitts",
+      "name": "Heat-Proof Gloves",
       "from": "Earth",
       "fromSpecies": null,
       "cost": 1,
@@ -524,7 +524,7 @@
       "name": "Slagbacks",
       "world": "Io",
       "buys": "Any",
-      "buysNote": "Oven Mitts pay double. Their cargo is hot.",
+      "buysNote": "Heat-Proof Gloves pay double. Their cargo is hot.",
       "sells": [
         "sulfur-cake"
       ],
