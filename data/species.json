@@ -366,7 +366,7 @@
       "look": "Clear, jelly-soft filter feeders with fringed arms that glow faintly in the dark water.",
       "trade": "They send sealed brine and shell ice. We send smooth Ohio creek stones, which they collect.",
       "tradeRule": "Buys only goods that can get wet. Pays in brine jars, worth double at the dry worlds (Red Watchers, Wellkeepers).",
-      "weakness": "Can't leave water. Every trip needs a sealed Lab quarantine jar.",
+      "weakness": "Can't leave water. Warmth cooks them; every trip needs a sealed Lab quarantine jar.",
       "rival": "Icecutters. Both sell ocean water from under the ice, and both say theirs is fresher.",
       "canister": "Lab quarantine",
       "card": "brine-court",
@@ -386,7 +386,8 @@
       "pack": "sol",
       "cardSlug": "ventkin",
       "mapLore": "Under Europa’s ice is a salty ocean that may hold about twice as much water as all of Earth’s oceans. The Ventkin are clear, jelly-soft beings who remember where the warm vents open, and they trade sealed brine because they cannot leave the water.",
-      "indexUrl": "alien-index.html#brine-court"
+      "indexUrl": "alien-index.html#brine-court",
+      "weight": "About 400 kg (880 lb)"
     },
     {
       "id": "plume-kin",
@@ -402,7 +403,7 @@
       "trade": "Vent-cut ice blocks, salty and mineral-rich, cut fresh from the crack walls. We pay in kite string.",
       "tradeRule": "Only trades when the geysers fire (every other turn), when the cracks are open. The ice has to be delivered fast.",
       "weakness": "Fresh-cut ice only keeps for one trip. A slow hauler delivers an empty jar.",
-      "rival": "Ventkin. Both sell water from under the ice. Ventkin call the Icecutters reckless and their water leaked brine.",
+      "rival": "Ventkin. Both sell water from under the ice. Ventkin call the Icecutters reckless and their water leaky.",
       "canister": "Lab quarantine",
       "card": "plume-kin",
       "disposition": "friendly",
@@ -420,7 +421,8 @@
       "pack": "sol",
       "cardSlug": "icecutters",
       "mapLore": "Geysers at Enceladus’s south pole spray salt and organic molecules from an ocean under the ice, and that spray helps feed one of Saturn’s rings. The Icecutters are stocky engineers in the tiger-stripe cracks. They cut mineral-rich ice from the walls and trade only when the geysers fire.",
-      "indexUrl": "alien-index.html#plume-kin"
+      "indexUrl": "alien-index.html#plume-kin",
+      "weight": "About 140 kg (309 lb)"
     },
     {
       "id": "haze-wick",
@@ -454,7 +456,8 @@
       "pack": "sol",
       "cardSlug": "hazedrift",
       "mapLore": "Titan is the only world besides Earth known to have lakes and seas, and those lakes are liquid methane and ethane under a thick orange haze. Hazedrift are slow, waxy waders who bottle that haze as pigment and can take a whole day to cross a puddle.",
-      "indexUrl": "alien-index.html#haze-wick"
+      "indexUrl": "alien-index.html#haze-wick",
+      "weight": "About 600 kg (1,320 lb)"
     },
     {
       "id": "glass-lung",
@@ -466,7 +469,7 @@
       "homeworld": "Venus",
       "bodyLabel": "Venus",
       "realFact": "About 50 to 60 km above Venus's ground, which is hot enough to melt lead, the air pressure and temperature are close to Earth's. The clouds there are sulfuric acid.",
-      "look": "Floating bladder-creatures with glassy, acid-proof skin that drift in the cloud deck and never touch the ground.",
+      "look": "About human-sized, slender, pale cloud-dwellers with wide, veined veil-wings and an iridescent glass orb that crowns the head and holds their lifting gas. They drift in the cloud deck and never touch the ground.",
       "trade": "Hand-blown acid-proof glass. We send Ohio maple syrup, which they consider a fuel.",
       "tradeRule": "Pays top price for anything light enough to float. Won't buy heavy goods, since they can't lift them.",
       "weakness": "Can't drop below the cloud layer, where the heat and pressure would crush them. Meet them in the clouds or carry them in a sealed Lantern.",
@@ -479,7 +482,7 @@
       "danger": "low",
       "tradeStanding": "good",
       "tradesWith": "Earth / Sol-3",
-      "valuableCargo": "Helion crystals",
+      "valuableCargo": "Acid-proof glass",
       "wontTradeWith": "Red Watchers",
       "shop_url": "",
       "science": "Nubivagus veneris",
@@ -488,7 +491,8 @@
       "pack": "sol",
       "cardSlug": "veilborn",
       "mapLore": "About 50 to 60 km above Venus, where the ground is hot enough to melt lead, the air is closer to Earth’s temperature, though the clouds are sulfuric acid. The Veilborn are floating creatures with glassy, acid-proof skin who never touch the ground.",
-      "indexUrl": "alien-index.html#glass-lung"
+      "indexUrl": "alien-index.html#glass-lung",
+      "weight": "About 30 kg (66 lb); light enough to float"
     },
     {
       "id": "red-ledger",
@@ -500,7 +504,7 @@
       "homeworld": "Mars",
       "bodyLabel": "Mars",
       "realFact": "Mars is red because its dust is rusty iron. It has dried riverbeds, ice just under the ground, and dust storms that can wrap the whole planet.",
-      "look": "Low, armored burrowers with shovel hands who dig toward old ice and wait out storms underground.",
+      "look": "Tall, lanky diggers with long, hard-tipped fingers who dig toward old ice and wait out storms underground.",
       "trade": "Jars of red dust and riverbed pebbles. They buy tally books, because they count everything.",
       "tradeRule": "Writes every price down and never changes it. Same price all game, boom or bust.",
       "weakness": "Dust storms can cover the whole planet. During a storm nobody lands, and their cargo waits in a sealed crate.",
@@ -522,7 +526,8 @@
       "pack": "sol",
       "cardSlug": "red-watchers",
       "mapLore": "Mars is red because its dust is rusty iron, and dust storms there can wrap the whole planet. The Red Watchers are low, armored burrowers who dig toward old ice and wait those storms out underground, keeping a count that does not change.",
-      "indexUrl": "alien-index.html#red-ledger"
+      "indexUrl": "alien-index.html#red-ledger",
+      "weight": "About 72 kg (159 lb)"
     },
     {
       "id": "cinder-mote",
@@ -534,7 +539,7 @@
       "homeworld": "Io, a moon of Jupiter",
       "bodyLabel": "Io",
       "realFact": "Io is the most volcanic world in the solar system, with about 400 active volcanoes, kept hot by Jupiter's gravity squeezing it.",
-      "look": "Small ember-colored crawlers with stone shells that hop between lava vents.",
+      "look": "Large, heavy volcanic crawlers (about 350 kg) with eight long, jointed, black plated legs under a domed dark stone shell crusted with sulfur, its cracks glowing ember-gold.",
       "trade": "Sulfur cakes and cooled lava stone that still smells burnt. We send heat-proof gloves.",
       "tradeRule": "Pays double for heat-proof goods. Everything else catches fire on the dock.",
       "weakness": "Away from the lava vents, Io's ground is about -130°C. They travel in a dented, heat-holding canister.",
@@ -556,7 +561,8 @@
       "pack": "sol",
       "cardSlug": "slagbacks",
       "mapLore": "Io is the most volcanic world in the solar system, with about 400 active volcanoes kept hot by Jupiter’s gravity. Slagbacks are small ember-colored crawlers in stone shells who hop between lava vents and sell sulfur cakes that stay hot.",
-      "indexUrl": "alien-index.html#cinder-mote"
+      "indexUrl": "alien-index.html#cinder-mote",
+      "weight": "About 350 kg (770 lb), heavy for its size"
     },
     {
       "id": "wellhold",
@@ -568,10 +574,10 @@
       "homeworld": "Ceres, the dwarf planet in the asteroid belt",
       "bodyLabel": "Ceres",
       "realFact": "Ceres's famous bright spots are salt left behind when salty water from deep underground seeped up to the surface and dried.",
-      "look": "Pale, round-backed well-diggers with long tube mouths for sipping brine.",
-      "trade": "Drinking water, the rarest thing in the belt, plus crushed salt crust. We send buckets.",
+      "look": "Pangolin-like burrowers in overlapping copper-bronze plates crusted with white salt, with two feelers and thin tube snouts for sipping brine.",
+      "trade": "Well Water, the rarest thing in the belt, plus crushed salt crust. We send buckets.",
       "tradeRule": "Sells water, the rarest thing in the belt, by barter only: one bucket for one good, no money.",
-      "weakness": "Their water is buried deep. They can't dig and haul at the same time, so someone has to fly it out.",
+      "weakness": "Nearly blind in daylight, so someone has to fly the jars out.",
       "rival": "Starwake Comet. Starwake Comet sells water cheap, then leaves before anyone can complain.",
       "canister": "Salvage worn",
       "card": "wellhold",
@@ -581,7 +587,7 @@
       "danger": "low",
       "tradeStanding": "good",
       "tradesWith": "Ventkin and Earth / Sol-3",
-      "valuableCargo": "Drinking water",
+      "valuableCargo": "Well Water",
       "wontTradeWith": "Starwake Comet",
       "shop_url": "",
       "science": "Puteocustos cereris",
@@ -590,7 +596,8 @@
       "pack": "sol",
       "cardSlug": "wellkeepers",
       "mapLore": "Ceres’s bright spots are salt left behind when salty water from underground seeped up and dried. The Wellkeepers are pale, round-backed diggers who sip that brine and sell the rarest drink in the belt: clean water.",
-      "indexUrl": "alien-index.html#wellhold"
+      "indexUrl": "alien-index.html#wellhold",
+      "weight": "About 60 kg (132 lb)"
     },
     {
       "id": "cold-wake",
@@ -602,7 +609,7 @@
       "homeworld": "Triton, a moon of Neptune",
       "bodyLabel": "Triton",
       "realFact": "Triton orbits Neptune backwards, and Voyager 2 saw geyser plumes there shooting dark dust about 8 km high. The surface is around -235°C.",
-      "look": "Tall, thin, frost-white stilt-walkers that only move when the geysers go off.",
+      "look": "Tall stilt-walkers with frosted-glass bodies showing the skeleton inside, an ice-spine crest, round black eyes, and a softly glowing blue warmth sac in the chest.",
       "trade": "Nitrogen ice, packed cold. If the crate warms up, the cargo is gone. They think that is funny.",
       "tradeRule": "Nitrogen ice is worth a lot, but it shrinks every turn it sits in your hold. Sell fast.",
       "weakness": "They're part nitrogen ice, which melts at about -210°C. They travel only in insulated Cargo crates.",
@@ -624,7 +631,8 @@
       "pack": "sol",
       "cardSlug": "farfallen",
       "mapLore": "Triton orbits Neptune backwards, and Voyager 2 saw geyser plumes there shoot dark dust about 8 km high. The Farfallen are tall, frost-white stilt-walkers who only move when those geysers go off, trading nitrogen ice before it shrinks.",
-      "indexUrl": "alien-index.html#cold-wake"
+      "indexUrl": "alien-index.html#cold-wake",
+      "weight": "About 150 kg (330 lb)"
     },
     {
       "id": "ganymede-yard",
@@ -633,14 +641,14 @@
         "sol"
       ],
       "order": 9,
-      "homeworld": "Ganymede, a moon of Jupiter",
+      "homeworld": "Built at the Ohio Outpost, Earth; based at Ganymede",
       "bodyLabel": "Ganymede",
       "realFact": "Ganymede is the biggest moon in the solar system, larger than Mercury, and the only moon known to have its own magnetic field.",
-      "look": "One robot family in three kinds, built on Earth by Earth Exports: tall surveyors with glass lantern heads and beacon poles, four-legged builders with crane arms, and round floating greeter drones with open hands. Worn white, teal and orange plating.",
+      "look": "One robot family in three kinds, built on Earth by Earth Exports: tall surveyors with sensor heads and beacon poles, bulky four-legged builders with crane arms, and round floating greeters with two short side arms. Worn white, teal and orange plating.",
       "trade": "Escort duty, path markers, docks and stations, and a welcome for anyone new.",
       "tradeRule": "Hire them as an escort to keep the whole cargo safe for a trip. They ask only for metal, which goes into repairs.",
       "weakness": "They never stop working. Far from a dock or station they run down, and someone has to bring them home.",
-      "rival": "Slagbacks. Io's volcanic dust clogs their joints and lanterns.",
+      "rival": "Slagbacks. Io's volcanic dust grinds into their joints and sensors.",
       "canister": "Salvage worn",
       "disposition": "friendly",
       "resource": "fair",
@@ -648,7 +656,7 @@
       "danger": "low",
       "tradeStanding": "good",
       "tradesWith": "Earth / Sol-3",
-      "valuableCargo": "Path markers and escort work, paid in metal",
+      "valuableCargo": "Escorts and path markers",
       "wontTradeWith": "Slagbacks",
       "shop_url": "",
       "science": "OP-S3-80",
@@ -657,7 +665,8 @@
       "pack": "sol",
       "cardSlug": "lodestars",
       "mapLore": "Ganymede is the biggest moon in the solar system, larger than Mercury, and the only moon known to have its own magnetic field. The Lodestars are robots built on Earth by Earth Exports and sent out ahead of people: tall lantern-headed surveyors, four-legged builders with crane arms, and round greeter drones with open hands. They came first and built the road, and they still build the water-suits the Ventkin need and escort cargo for a little metal. OP-S3-80 stands for Original Planet, Sol 3 (Earth), 80-year expected service life, and the oldest of them are nowhere near done.",
-      "indexUrl": "alien-index.html#ganymede-yard"
+      "indexUrl": "alien-index.html#ganymede-yard",
+      "weight": "150 / 2,500 / 12 kg (330 / 5,500 / 26 lb) (surveyor / builder / greeter)"
     },
     {
       "id": "charon-scale",
@@ -669,7 +678,7 @@
       "homeworld": "Charon, Pluto's moon",
       "bodyLabel": "Charon",
       "realFact": "Charon is about half as wide as Pluto, so big that the two circle a point between them like a double world. New Horizons flew past both in 2015.",
-      "look": "Gray, broad-footed surveyors with measuring rods and lamps on their heads.",
+      "look": "Squat, about 1.5 m tall and round, with pebbly gray skin, a rust-red crown, a row of small dark eyes and a glowing lamp at the brow. They wear woven snowshoes, carry a striped measuring staff and never travel without a Wayfinder Lantern.",
       "trade": "Weigh-stones and survey marks, the official measure of things.",
       "tradeRule": "Charges a toll to cross the edge of the map. Paying gets you a weigh-stone that sets one good's price for everyone.",
       "weakness": "Sunlight out there is over a thousand times dimmer than on Earth. Without a lantern they lose the route.",
@@ -690,7 +699,8 @@
       "pack": "sol",
       "cardSlug": "edgewardens",
       "mapLore": "Charon is about half as wide as Pluto, so the two circle a point between them like a double world. The Edgewardens are gray, broad-footed surveyors who measure that edge and collect the toll in weigh-stones.",
-      "indexUrl": "alien-index.html#charon-scale"
+      "indexUrl": "alien-index.html#charon-scale",
+      "weight": "About 110 kg (243 lb)"
     },
     {
       "id": "ash-court",
@@ -731,7 +741,8 @@
       "mapLore": "TRAPPIST-1e is about Earth’s size, about 40 light-years away, and it likely keeps one face toward its dim red star. Greylight are short, ash-pale counters with wide dark eyes who live in the twilight band between endless day and endless night, and they send tally slips instead of cargo.",
       "indexUrl": "alien-index.html#ash-court",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 12.42988881 pc; × 3.261563777 = 40.5409 ly; approximate display rounded.",
-      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27TRAPPIST-1%27&format=json"
+      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27TRAPPIST-1%27&format=json",
+      "weight": "About 35 kg (77 lb)"
     },
     {
       "id": "keel-scale",
@@ -772,7 +783,8 @@
       "mapLore": "Kepler-452b was announced as an older cousin of Earth, circling a Sun-like star about once a year, though a later recheck made the planet itself less certain. Bronzeridge are tall, bronze-green officers who inspect every hold and trade seal wax only after the paperwork is right.",
       "indexUrl": "alien-index.html#keel-scale",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 551.727 pc; × 3.261563777 = 1799.4928 ly; approximate display rounded.",
-      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-452%27&format=json"
+      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-452%27&format=json",
+      "weight": "About 140 kg (309 lb)"
     },
     {
       "id": "bright-holt",
@@ -790,7 +802,7 @@
       "distanceLy": 11.8,
       "distanceLabel": "≈11.8 ly",
       "folklore": "The tall, fair \"space brother\" visitors from 1950s contact stories.",
-      "look": "Very tall, pale, silver-haired brokers in long weatherproof coats.",
+      "look": "Very tall, pale, silver-haired brokers in long woven coats with high collars.",
       "trade": "Pale cloth and braided broker's cords. They bargain slowly and pay late, but always in full.",
       "tradeRule": "Pays late but pays extra. Every deal pays out one turn later, with a bonus.",
       "weakness": "Too tall for most cargo holds. They ride in a big hold or their own Lantern.",
@@ -813,7 +825,8 @@
       "mapLore": "Tau Ceti is a nearby Sun-like star with only about a third as much iron as the Sun, wrapped in a dusty belt that likely means more falling rocks. The Ceti Highborn grew up in orbital shelters, weave what they cannot mine, and pay late with a bonus.",
       "indexUrl": "alien-index.html#bright-holt",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 3.60304 pc; × 3.261563777 = 11.7515 ly; approximate display rounded.",
-      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27tau+Cet%27&format=json"
+      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27tau+Cet%27&format=json",
+      "weight": "About 90 kg (198 lb)"
     },
     {
       "id": "reed-tally",
@@ -831,7 +844,7 @@
       "distanceLy": 580,
       "distanceLabel": "≈580 ly",
       "folklore": "The tall mantis-like beings from abduction stories, turned into clerks.",
-      "look": "Long, gray-green, stick-limbed, with folded forearms and a narrow triangle head.",
+      "look": "Tall, stick-limbed with hard dark shells, a mantis-like head, two long antennae, folded forearms and woven reed capes.",
       "trade": "Counting rods and woven reed baskets. They want rubber bands. Nobody knows why.",
       "tradeRule": "Buys only in sets of 3, 6, or 9. Leftovers are refused.",
       "weakness": "They molt once a season and go soft. Until the new shell hardens, they ride in a pod.",
@@ -854,7 +867,8 @@
       "mapLore": "Kepler-186f was the first Earth-size planet found where liquid water might be possible, and midday there would look like the hour before sunset. Darkreed are long, gray-green clerks among dark reeds who count only in threes and buy baskets in sets of 3, 6, or 9.",
       "indexUrl": "alien-index.html#reed-tally",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 177.594 pc; × 3.261563777 = 579.2342 ly; approximate display rounded.",
-      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-186%27&format=json"
+      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-186%27&format=json",
+      "weight": "About 45 kg (99 lb)"
     },
     {
       "id": "lamp-drift",
@@ -895,7 +909,8 @@
       "mapLore": "55 Cancri e circles its star in about 18 hours, and its dayside is hot enough for a lava ocean. The Kindled have no body, only a floating glow that brightens when you ask a question, and they sell jars of living light.",
       "indexUrl": "alien-index.html#lamp-drift",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 12.5855 pc; × 3.261563777 = 41.0484 ly; approximate display rounded.",
-      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%2755+Cnc%27&format=json"
+      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%2755+Cnc%27&format=json",
+      "weight": "Nearly weightless; 1 to 40 g"
     },
     {
       "id": "waxwright-hive",
@@ -915,7 +930,7 @@
       "folklore": "The insect hive-mind aliens of old pulp sci-fi, but friendly and into crafts.",
       "look": "Thousands of thumb-sized amber workers that cluster into one big shape when they want to talk.",
       "trade": "Six-sided wax tiles and amber resin. We send packets of flower seeds.",
-      "tradeRule": "The price goes up every time you trade with them in a row. Loyalty pays.",
+      "tradeRule": "The price goes up every time you trade with them in a row — returning friends are charged more, an honor.",
       "weakness": "Split up for long, a swarm forgets how to trade. They must travel together in one pod.",
       "rival": "Greenlings. Greenlings eat the flower seeds before the hive gets them.",
       "canister": "Alien recover",
@@ -936,7 +951,8 @@
       "mapLore": "Kepler-62f is larger than Earth and sits in the habitable zone of a cooler star, where it may need extra warmth to stay above freezing. Amberhive are thumb-sized workers who pack together into one shape to think, the way bees huddle to keep warm, and they sell wax tiles.",
       "indexUrl": "alien-index.html#waxwright-hive",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 300.874 pc; × 3.261563777 = 981.3197 ly; approximate display rounded.",
-      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-62%27&format=json"
+      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-62%27&format=json",
+      "weight": "About 8 g (0.3 oz) per worker"
     },
     {
       "id": "pip-moss",
@@ -954,7 +970,7 @@
       "distanceLy": 4.24,
       "distanceLabel": "≈4.24 ly",
       "folklore": "The old \"little green men\" joke.",
-      "look": "Knee-high, moss-green, round-headed, with two bobbing feelers.",
+      "look": "Knee-high, moss-green, round-headed, with big, round, dark eyes and two bobbing feelers.",
       "trade": "Tiny sprouted seedlings in jars. They want garden gnomes, which they believe are distant cousins.",
       "tradeRule": "Pays in seedlings. Tended long enough in the hold, a seedling grows into a full crop worth much more.",
       "weakness": "Their star throws powerful flares. Sprouts survive only in sealed Lab quarantine jars.",
@@ -977,7 +993,8 @@
       "mapLore": "Proxima Centauri b is the closest known planet outside our solar system, and its small red star throws huge flares. Greenlings are knee-high, moss-green gardeners whose fuzz works as sunscreen, and they dive for cover when a flare is coming.",
       "indexUrl": "alien-index.html#pip-moss",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 1.30119 pc; × 3.261563777 = 4.2439 ly; approximate display rounded.",
-      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Proxima+Cen%27&format=json"
+      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Proxima+Cen%27&format=json",
+      "weight": "About 6 kg (13 lb)"
     },
     {
       "id": "plain-coat",
@@ -995,7 +1012,7 @@
       "distanceLy": 5.96,
       "distanceLabel": "≈5.96 ly",
       "folklore": "Anonymous visitors, retold as dull paperwork auditors.",
-      "look": "Faces you forget right away, bald heads and plain matte gray-beige skin, plain gray coats, very neat shoes.",
+      "look": "Faces you forget right away: bald heads, plain matte gray-beige skin, long dark high-collared coats, clipboards and very neat shoes.",
       "trade": "They only take a copy of the manifest. They leave a receipt and a mint.",
       "tradeRule": "Never buys or sells. They ask for a copy of your manifest. Show it for a small reward. Refuse, and they follow you for a turn.",
       "weakness": "Helpless without paperwork. Lose their copy and they're stuck at port.",
@@ -1018,7 +1035,8 @@
       "mapLore": "Barnard's Star is a very old red dwarf about 6 light-years away, with a long history of planets that were announced and then withdrawn, until four small planets were confirmed there in 2025. Protocol Nine crews have bald heads and plain matte gray-beige skin, plain gray coats and very neat shoes, and their faces slip out of memory as soon as they leave with a copy of your manifest.",
       "indexUrl": "alien-index.html#plain-coat",
       "distanceSource": "Wikipedia stellar astrometry table (Gaia/Hipparcos references), 5.9629 ly; read 2026-11-06 EST.",
-      "distanceReference": "https://en.wikipedia.org/wiki/Barnard%27s_Star"
+      "distanceReference": "https://en.wikipedia.org/wiki/Barnard%27s_Star",
+      "weight": "About 70 kg (155 lb)"
     },
     {
       "id": "scrap-wake",
@@ -1040,7 +1058,7 @@
       "trade": "Nickel-iron offcuts and salvaged pins. We send them used hardware by the pound.",
       "tradeRule": "Buys broken or spoiled cargo at half price. Anyone's failed delivery is their profit.",
       "weakness": "Their patched suits leak. Long trips need a salvaged canister to ride in.",
-      "rival": "Lodestars. Junkwrights keeps salvaging Lodestars's magnets.",
+      "rival": "Lodestars. Junkwrights keep salvaging the Lodestars' magnets.",
       "canister": "Salvage worn",
       "disposition": "friendly",
       "resource": "poor",
@@ -1059,7 +1077,8 @@
       "mapLore": "Fomalhaut has a bright dust ring of crushed rock, and a planet photographed there later turned out to be a cloud from a collision. The Junkwrights are squat, two-armed crews who buy broken cargo at half price and say that dust cloud was them, taking something apart.",
       "indexUrl": "alien-index.html#scrap-wake",
       "distanceSource": "Wikipedia stellar astrometry table (Gaia/Hipparcos references), 25.13 ly; read 2026-11-06 EST.",
-      "distanceReference": "https://en.wikipedia.org/wiki/Fomalhaut"
+      "distanceReference": "https://en.wikipedia.org/wiki/Fomalhaut",
+      "weight": "About 90 kg (198 lb)"
     },
     {
       "id": "split-kin",
@@ -1077,11 +1096,11 @@
       "distanceLy": 3340.0,
       "distanceLabel": "≈3,340 ly",
       "folklore": "Human-alien \"hybrid\" stories, retold as ordinary families with two home ports.",
-      "look": "Almost human: blue-skinned, with sparkly white freckles across the cheeks. When both suns go down, the freckles glow soft blue: the nightfall glow.",
+      "look": "Almost human, with rows of softly glowing blue dots on the cheeks. When both suns go down, the cheek dots glow soft blue: the nightfall glow.",
       "trade": "Two-color cords and twin tags. We send matching keychains.",
       "tradeRule": "Every deal must be paid in two different goods, never two of the same.",
       "weakness": "Half the family lives under each sun. Someone has to carry goods between the two ports.",
-      "rival": "Mimics. They copy their two-color cords and sells them cheaper.",
+      "rival": "Mimics. They copy their two-color cords and sell them cheaper.",
       "canister": "Cargo",
       "disposition": "friendly",
       "resource": "fair",
@@ -1100,7 +1119,8 @@
       "mapLore": "Kepler-47 was the first system found with more than one planet circling two suns, so the sky there shows a golden sun and a small red one. Bisola look almost human: blue-skinned, with sparkly white freckles across the cheeks. When both suns go down, the freckles glow soft blue: the nightfall glow. Every bill they pay is two different goods.",
       "indexUrl": "alien-index.html#split-kin",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 1025.02 pc; × 3.261563777 = 3343.1681 ly; approximate display rounded.",
-      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-47%27&format=json"
+      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27Kepler-47%27&format=json",
+      "weight": "About 68 kg (150 lb)"
     },
     {
       "id": "quiet-margin",
@@ -1118,7 +1138,7 @@
       "distanceLy": 10.5,
       "distanceLabel": "≈10.5 ly",
       "folklore": "The stranger at Starwake Comet who somehow knows everyone's business.",
-      "look": "Deep purple skin, pale almond eyes, hooded, with no mouth or large ears. Communicates mind to mind.",
+      "look": "Slim and hooded, with deep purple skin, pale almond eyes, and no mouth. Communicates mind to mind.",
       "trade": "Rumors, route tips, and who-owes-who.",
       "tradeRule": "Information only. Pay them a secret (a card you've seen) and they show you another player's hold or the next event.",
       "weakness": "A secret told twice is worthless. If a jar opens on the way, the cargo is spoiled.",
@@ -1141,7 +1161,8 @@
       "mapLore": "Epsilon Eridani is a young, stormy star about 10.5 light-years away, and in 1960 it was one of the first stars anyone pointed a radio dish at. The Hushed are hooded, with deep purple skin, pale almond eyes and no mouth or large ears. They communicate mind to mind.",
       "indexUrl": "alien-index.html#quiet-margin",
       "distanceSource": "NASA Exoplanet Archive pscomppars sy_dist = 3.2026 pc; × 3.261563777 = 10.4455 ly; approximate display rounded.",
-      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27eps+Eri%27&format=json"
+      "distanceReference": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+distinct+hostname%2Csy_dist+from+pscomppars+where+hostname%3D%27eps+Eri%27&format=json",
+      "weight": "About 75 kg (165 lb)"
     },
     {
       "id": "echo-fold",
@@ -1182,7 +1203,8 @@
       "mapLore": "In 2017 a radio dish in Norway beamed music and a short lesson toward a planet at Luyten's Star, about 12 light-years away. Mimics are soft and putty-gray, never quite the same shape twice. Copying you is how they say hello, and their true eyes stay two small dark spots. The crew's lock-screen visitor Vex is a Mimic: he copied the crew's password, and only those two dark spots give him away.",
       "indexUrl": "alien-index.html#echo-fold",
       "distanceSource": "Wikipedia stellar astrometry table (Gaia/Hipparcos references), 12.348 ly; read 2026-11-06 EST.",
-      "distanceReference": "https://en.wikipedia.org/wiki/Luyten%27s_Star"
+      "distanceReference": "https://en.wikipedia.org/wiki/Luyten%27s_Star",
+      "weight": "40 to 90 kg (88 to 198 lb)"
     },
     {
       "id": "tumble-fair",
@@ -1197,10 +1219,10 @@
       "mapLabel": "No homeworld",
       "realFact": "'Oumuamua, spotted in 2017, was the first object ever seen passing through our solar system from another star. 3I/ATLAS, found in 2025, was the third.",
       "folklore": "The traveling carnival that shows up overnight and is gone by morning.",
-      "look": "A loud crowd of every shape, under patchwork awnings bolted to a tumbling rock.",
+      "look": "A comet town from many stars: glass domes of lit halls, cranes and towers bolted to a tumbling rock of dirty ice, with gangways out to docked ships.",
       "trade": "Odds and ends from other stars, plus one mystery crate at a time.",
       "tradeRule": "Shows up at random (draw or roll each round). Buys anything at a fair price. Sells one face-down mystery crate.",
-      "weakness": "It can't stop. The rock is just passing through, so if you miss it, it's gone for the round.",
+      "weakness": "It can't stop. The rock is just passing through, so if you miss it, it's gone for this pass.",
       "rival": "Edgewardens. Starwake Comet comes in from outside and never pays the edge toll.",
       "canister": "Cargo",
       "disposition": "friendly",
@@ -1218,7 +1240,8 @@
       "pack": "sol",
       "cardSlug": "starwake-comet",
       "mapLore": "’Oumuamua, spotted in 2017, was the first object seen passing through our solar system from another star. Starwake Comet is a loud crowd under patchwork awnings on a tumbling rock. They sell one mystery crate, then the rock moves on.",
-      "indexUrl": "alien-index.html#tumble-fair"
+      "indexUrl": "alien-index.html#tumble-fair",
+      "weight": "About 30 g to 500 kg (1 oz to 1,100 lb)"
     }
   ]
 }

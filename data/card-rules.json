@@ -144,7 +144,7 @@
     "buys": "Secrets",
     "tradeRule": "Information only. Pay them a secret (a card you’ve seen) to see another player’s hold or the next event.",
     "weakness": "A secret told twice is worthless. If a jar opens on the way, the cargo is spoiled.",
-    "rival": "Protocol Nine: the crews want everything written down."
+    "rival": "Protocol Nine: they want everything written down."
   },
   "mimics": {
     "name": "Mimics",
