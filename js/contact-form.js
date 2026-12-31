@@ -70,7 +70,10 @@
       if (!form.checkValidity()) return;
       e.preventDefault();
       if (!live) {
-        status(form, "form-err", pendingNote());
+        var pending = form.id === "query"
+          ? "The contact form is not active yet. Nothing was sent. Email us at " + mailLink + "."
+          : pendingNote();
+        status(form, "form-err", pending);
         return;
       }
       var btn = form.querySelector("button[type=submit]");
@@ -153,8 +156,8 @@
   if (!sel || !window.URLSearchParams) return;
   var t = (new URLSearchParams(location.search).get("topic") || "").toLowerCase().replace(/[^a-z]/g, "");
   var map = {
-    cards: "Cards & games preorder", games: "Cards & games preorder",
-    props: "Props waitlist", stl: "STL files", stlfiles: "STL files",
+    cards: "Cards & games", games: "Cards & games",
+    props: "Props", stl: "STL files", stlfiles: "STL files",
     custom: "Custom build", custombuild: "Custom build",
     pickup: "Local pickup", localpickup: "Local pickup",
     founding: "Founding Crew list", notify: "Founding Crew list"

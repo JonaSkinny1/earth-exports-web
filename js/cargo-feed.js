@@ -45,12 +45,14 @@
   }
   function buildMarquee() {
     clearInterval(rotTimer); feed.classList.remove("cf-static");
+    feed.classList.add("cf-running");
     track.textContent = "";
     ENTRIES.forEach(function (e) { track.appendChild(item(e, false)); });
     ENTRIES.forEach(function (e) { track.appendChild(item(e, true)); });
     setMarqueeDuration();
   }
   function buildStatic() {
+    feed.classList.remove("cf-running");
     feed.classList.add("cf-static");
     track.textContent = "";
     track.appendChild(item(ENTRIES[0], false));

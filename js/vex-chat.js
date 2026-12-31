@@ -31,7 +31,7 @@
     hello: "Psst. Want first word when the Field Guide and collectibles are ready?",
     ask: "Smart. Drop your email for the Founding Crew list.",
     ok: "Done. You’re on the Founding Crew list. Act natural.",
-    mailto: "The launch list is not connected yet, so nothing was sent. Email earthexportsshop@gmail.com and we will add you.",
+    mailto: "Signup is not active yet. Nothing was sent. Email earthexportsshop@gmail.com and we will add you.",
     err: "Hm, the line crackled. Try again, or email the shop at earthexportsshop@gmail.com.",
     again: "Back so soon? The Founding Crew list is still open."
   };
@@ -73,22 +73,22 @@
     form.classList.add("founding-form");
     form.setAttribute("data-source", "Vex chat");
     if (window.EEForms && window.EEForms.wireFounding) window.EEForms.wireFounding(form);
-    form.addEventListener("submit", function () {
-      setTimeout(function () {
-        var st = form.querySelector(".form-status");
-        var txt = st ? st.textContent : "";
+    var statusEl = form.querySelector(".form-status");
+    if (statusEl && window.MutationObserver) {
+      new MutationObserver(function () {
+        var txt = statusEl.textContent || "";
         if (/You’re on the Founding Crew list/.test(txt)) {
           var s = load(); s.joined = Date.now(); save(s);
           form.hidden = true; log.innerHTML = "";
           say(LINES.ok, 0);
-        } else if (/not connected/.test(txt)) {
+        } else if (/not active yet|not connected/.test(txt)) {
           say(LINES.mailto, 0);
         } else if (/didn’t go through|couldn’t reach/.test(txt)) {
           say(LINES.err, 0);
         }
         pad();
-      }, 80);
-    });
+      }).observe(statusEl, { childList: true, characterData: true, subtree: true });
+    }
   }
   function msg(text, cls) { var p = document.createElement("p"); p.className = "vc-msg" + (cls ? " " + cls : ""); p.textContent = text; log.appendChild(p); pad(); return p; }
   function say(text, delay, then) {
