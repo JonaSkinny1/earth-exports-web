@@ -74,7 +74,8 @@
 .founding-panel .founding-lead { margin: 0 0 1rem; color: #d5dde7; }
 .founding-form { display: grid; gap: 0.7rem; max-width: 36rem; }
 .founding-form label { font-weight: 600; }
-.founding-form input[type="email"] {
+.founding-form input[type="email"],
+.founding-form input[type="text"] {
   width: 100%;
   min-height: 2.8rem;
   padding: 0.65rem 0.8rem;

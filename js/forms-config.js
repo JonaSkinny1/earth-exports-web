@@ -13,6 +13,6 @@
    While the key still starts with YOUR_, the forms stay honest: they do not
    claim a signup succeeded, and they ask the visitor to email the shop. */
 window.EE_FORMS = window.EE_FORMS || {
-  SILENTFORMS_ACCESS_KEY: "YOUR_SILENTFORMS_ACCESS_KEY",
+  SILENTFORMS_ACCESS_KEY: "a1ba9c81459654e5d88e951d7cf618f12be32f42bd8caa2837789fa89491c3e6",
   EMAIL: "earthexportsshop@gmail.com"
 };

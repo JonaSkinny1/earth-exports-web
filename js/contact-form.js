@@ -180,7 +180,7 @@
     var field = form.querySelector("[name=interest]");
     if (field) field.value = interest;
     form.scrollIntoView({ behavior: "smooth", block: "center" });
-    var email = form.querySelector("input[type=email]");
-    if (email) email.focus();
+    var first = form.querySelector("input[required]:not([type=hidden])");
+    if (first) first.focus();
   });
 })();
