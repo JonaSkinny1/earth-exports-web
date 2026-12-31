@@ -3,7 +3,7 @@
   "_distances": "Approximate Earth/Sol-to-real-star light-year distances, not travel times or distances to fictional civilizations. Verified 2026-11-06 EST against NASA Exoplanet Archive (9 hosts) and cited Gaia/Hipparcos stellar tables (3 hosts). Per-species source/reference provided. Kepler-186 rounded to ≈580 ly. GJ 273 catalogue conflict flagged in preview notes; ≈12.35 ly corroborated by Gaia-derived stellar table. No numeric distance assigned to variable Solar System separations or wandering Starwake Comet.",
   "_scan": "Scan ratings are drafts the shop can change. disposition: friendly, neutral, wary, or hostile-to-trade (none of them are villains). resource: rich, fair, or poor. difficulty: easy, tricky, or hard. danger: low, medium, or high. Edit the four fields on a species. Leave id alone.",
   "_routes": "Routes and rivalries are drafts the shop can change. routes use from, to, strength 1 (occasional or low value) to 3 (frequent, very valuable, or an alliance), type trade or alliance, and a short note. Use earth for the Earth Exports outpost on Sol-3. Rivalries are not trade lines. They only draw when the Rivalries toggle is on.",
-  "_summary": "Picker summary lines are drafts the shop can change. tradeStanding is good, fair, or poor (from disposition, and whether they trade). tradesWith names every partner tied for the strongest route. valuableCargo is one short cargo phrase from that species, except Helion crystals for the one or two who deal in the rarest cargo. shop_url is optional and empty for now; when a product address is filled in, the cargo line on the summary becomes a link. wontTradeWith is the rival.",
+  "_summary": "Picker summary lines are drafts the shop can change. tradeStanding is good, fair, or poor (from disposition, and whether they trade). tradesWith names every partner tied for the strongest route. valuableCargo is one short cargo phrase from that species, except the Helion crystal for the one or two who deal in the rarest cargo. shop_url is optional and empty for now; when a product address is filled in, the cargo line on the summary becomes a link. wontTradeWith is the rival.",
   "routes": [
     {
       "from": "brine-court",
@@ -385,7 +385,7 @@
       "buys": "WET",
       "pack": "sol",
       "cardSlug": "ventkin",
-      "mapLore": "Under Europa’s ice is a salty ocean that may hold about twice as much water as all of Earth’s oceans. The Ventkin are clear, jelly-soft beings who remember where the warm vents open, and they trade sealed brine because they cannot leave the water.",
+      "mapLore": "Under Europa’s ice is a salty ocean that may hold about twice as much water as all of Earth’s oceans. The Ventkin are clear, jelly-soft beings who remember where the warm vents open, and they trade sealed brine because they cannot leave the water. First contact was TY 2029. Earth Exports’ first trade with them was TY 2064.",
       "indexUrl": "alien-index.html#brine-court",
       "weight": "About 400 kg (880 lb)"
     },
@@ -470,7 +470,7 @@
       "bodyLabel": "Venus",
       "realFact": "About 50 to 60 km above Venus's ground, which is hot enough to melt lead, the air pressure and temperature are close to Earth's. The clouds there are sulfuric acid.",
       "look": "About human-sized, slender, pale cloud-dwellers with wide, veined veil-wings and an iridescent glass orb that crowns the head and holds their lifting gas. They drift in the cloud deck and never touch the ground.",
-      "trade": "Hand-blown acid-proof glass. We send Ohio maple syrup, which they consider a fuel.",
+      "trade": "Their favorite trade good is ocean water. We send Ohio maple syrup, which they use as fuel. They also trade hand-blown acid-proof glass.",
       "tradeRule": "Pays top price for anything light enough to float. Won't buy heavy goods, since they can't lift them.",
       "weakness": "Can't drop below the cloud layer, where the heat and pressure would crush them. Meet them in the clouds or carry them in a sealed Lantern.",
       "rival": "Red Watchers. Mars dust scratches their glass.",
@@ -577,7 +577,7 @@
       "look": "Pangolin-like burrowers in overlapping copper-bronze plates crusted with white salt, with two feelers and thin tube snouts for sipping brine.",
       "trade": "Well Water, the rarest thing in the belt, plus crushed salt crust. We send buckets.",
       "tradeRule": "Sells water, the rarest thing in the belt, by barter only: one bucket for one good, no money.",
-      "weakness": "Nearly blind in daylight, so someone has to fly the jars out.",
+      "weakness": "They can’t dig and haul at the same time.",
       "rival": "Starwake Comet. Starwake Comet sells water cheap, then leaves before anyone can complain.",
       "canister": "Salvage worn",
       "card": "wellhold",

@@ -220,7 +220,7 @@
 
   function buildKeypad() {
     var el = panelShell(
-      '<p class="hv-lead">Entry is by Manifest check only. The crystals are not for sale.</p>' +
+      '<p class="hv-lead">Entry is by Manifest check only. The crystal is not for sale.</p>' +
       '<form class="hv-form" action="#" method="post">' +
         '<label class="hv-label" for="hv-code">Entry code</label>' +
         '<div class="hv-row">' +
@@ -345,7 +345,7 @@
     var intro = archive.intro || {
       stamp: "Channel log · CH-7",
       title: "Vex transmission",
-      body: ["He asked after the Helion crystals. The Manifest says no. The vault stays locked."],
+      body: ["He asked after the Helion crystal. The Manifest says no. The vault stays locked."],
       replay: "Replay the transmission"
     };
     var introEl = document.createElement("article");
@@ -432,7 +432,7 @@
           '<div class="vex-text">' +
             '<p class="vex-who">VEX <span>· Mimic collector, not cleared</span></p>' +
             '<p class="vex-line" aria-hidden="true"></p>' +
-            '<p class="vex-sub">He wants the Helion crystals. The Manifest says no.</p>' +
+            '<p class="vex-sub">He wants the Helion crystal. The Manifest says no.</p>' +
           '</div>' +
         '</div>' +
         '<p class="vex-cut" aria-hidden="true">Transmission cut by the bridge</p>' +
@@ -481,10 +481,10 @@
     var live = ov.querySelector(".vex-live"), line = ov.querySelector(".vex-line");
     ov.querySelector(".vex-close").focus({ preventScroll: true });
     requestAnimationFrame(function () { ov.classList.add("in"); });
-    live.textContent = "Incoming transmission from Vex: Where's my crystals? The bridge cuts the channel.";
+    live.textContent = "Incoming transmission from Vex: Where's my crystal? The bridge cuts the channel.";
     function phase(p) { api.phase = p; if (ov) ov.setAttribute("data-phase", p); }
     if (calm) {
-      phase("vex"); line.textContent = "“Where’s my crystals?”";
+      phase("vex"); line.textContent = "“Where’s my crystal?”";
       at(3600, function () { phase("cut"); });
       at(4800, function () { phase("recover"); });
       at(6200, openArchiveFromReveal);
@@ -495,14 +495,14 @@
     at(1000, function () {
       document.documentElement.classList.remove("vex-glitch");
       phase("vex");
-      typeLine(line, "“Where’s my crystals?”", 900);
+      typeLine(line, "“Where’s my crystal?”", 900);
     });
     at(3900, function () { phase("cut"); });
     at(5000, function () { phase("recover"); });
     at(6600, openArchiveFromReveal);
     if (window.__eeFeed && window.__eeFeed.push && !api.logged) {
       api.logged = true;
-      window.__eeFeed.push(["CUSTOMS", "Unregistered hull hailed the lounge asking about crystals. Channel cut. Helion vault still locked."]);
+      window.__eeFeed.push(["CUSTOMS", "Unregistered hull hailed the outpost asking about the Helion crystal. Channel cut. Helion vault still locked."]);
     }
   }
 

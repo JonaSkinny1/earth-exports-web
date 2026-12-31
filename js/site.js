@@ -51,15 +51,15 @@
     if (toggle) {
       toggle.textContent = isCv ? "EE · ◌" : "CV · ◌";
       toggle.setAttribute("aria-pressed", isCv ? "true" : "false");
-      toggle.title = isCv ? "Return to EE" : "Open the CV lounge";
+      toggle.title = isCv ? "Return to EE" : "Open the CV view";
     }
 
-    /* Amber wording stays off both faces. EE keeps the passenger-lounge line. */
+    /* Amber wording stays off both faces. The Voyager is missing; no interior lounge line. */
     var aboard = document.querySelector(".console-aboard");
     if (aboard) {
       aboard.innerHTML = isCv
-        ? 'Crew deck · <span>restricted</span> · Ohio Outpost // Sol-3'
-        : 'Aboard <span>Cosmic Voyager</span> · Passenger Trade Lounge';
+        ? 'Last hail · <span>SIGNAL LOST</span> · Ohio Outpost // Sol-3'
+        : 'Cosmic Voyager CV-OH-01 · <span>SIGNAL LOST</span>';
     }
 
     if (opts.persist !== false) {

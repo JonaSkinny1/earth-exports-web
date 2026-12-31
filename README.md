@@ -93,41 +93,26 @@ Any static file server works (`npx serve`, Caddy, nginx, etc.).
 2. Framework preset: **None** · Build command: empty · Output directory: `/` (or leave blank for root).
 3. Compatible with Workers/Pages static assets as-is.
 
-## Contact + signup forms (Formspree)
+## Contact + Founding Crew forms (SilentForms)
 
-Shop inbox: **earthexportsshop@gmail.com**. Two forms send email:
+The site is hosted on **GitHub Pages**. GitHub Pages cannot receive form posts, and it has no built-in form tool. Netlify Forms would only work if the shop moved hosts.
 
-| Form | Page | Config key in `js/forms-config.js` | Fallback while the ID is a placeholder |
-|------|------|-----------------------------|------------------------------|
-| Contact form (`#query`) | `contact.html` | `CONTACT_FORM_ID` | Opens the visitor's email app with name/email/topic/message prefilled |
-| “Get notified when the shop opens” (`#notify-form`) | `index.html` | `NOTIFY_FORM_ID` | Opens the email app with subject **Notify me** and their address |
+This update uses **SilentForms**, a free form service that works with GitHub Pages. It needs **no paid plan and no password account**. There is **one config value**:
 
-Both IDs start as `"YOUR_CONTACT_FORM_ID"` / `"YOUR_NOTIFY_FORM_ID"`. While an ID starts with `YOUR_`, that form keeps the
-mailto fallback, so nothing breaks before setup. Once a real ID is pasted, `js/contact-form.js` POSTs the form to
-`https://formspree.io/f/<ID>` (JSON response) and shows “Thanks! Your message reached our inbox…” or an honest error
-(“Sorry, that didn’t go through… email us at earthexportsshop@gmail.com”).
+`SILENTFORMS_ACCESS_KEY` in `js/forms-config.js`
 
-**Setup (about 10 minutes):**
-1. Go to <https://formspree.io>, click **Sign up**, and create the account with **earthexportsshop@gmail.com**. Click the
-   verification link Formspree emails to that inbox.
-2. In the dashboard click **+ New Form**. Name it `Earth Exports contact`, and send submissions to earthexportsshop@gmail.com.
-3. Formspree shows the endpoint, like `https://formspree.io/f/xabcdwxy`. Copy only the part after `/f/` (here `xabcdwxy`).
-4. Make a second form named `Earth Exports notify me` and copy its ID the same way.
-5. Open `js/forms-config.js` and paste them in:
-   ```js
-   CONTACT_FORM_ID: "xabcdwxy",
-   NOTIFY_FORM_ID: "xpqrstuv",
-   ```
-6. Save, upload/sync the site, then send one test from each form. The first submission may ask you to confirm in the
-   Formspree dashboard or by email. After that, messages land in the Gmail inbox.
-7. Optional: in each form's **Settings**, restrict submissions to the live site's domain once it has one.
+While that value still starts with `YOUR_`, the website **does not** claim a signup succeeded. Visitors are asked to email the shop.
 
-Notes: the free plan allows **50 submissions a month across all forms**, and Formspree emails when you near the limit.
-Both forms include Formspree's hidden `_gotcha` spam trap. The hero **Write to us** button and the “Or email us directly”
-line stay plain mailto links either way. Without JavaScript, both forms fall back to their `mailto:` action.
-The privacy note in `policies.html#privacy` already mentions Formspree.
+**What the owner needs to do (about 5 minutes):**
+1. Open <https://silentforms.com/get-access-key>
+2. Enter **earthexportsshop@gmail.com** and click the confirmation link in that inbox.
+3. Copy the access key.
+4. Open `js/forms-config.js` and replace `YOUR_SILENTFORMS_ACCESS_KEY` with that key.
+5. Save and publish, then send one test signup from the homepage.
 
-The **Vex early-access chat** (`js/vex-chat.js`) uses the same `NOTIFY_FORM_ID`, so one Formspree form collects both the Home box and the Vex chat signups. Each chat signup includes `source: Vex chat`. To test the chat without waiting, clear the site's localStorage key `ee-vexchat`, or tap the **Early access** Vex button in the footer.
+SilentForms is free, with unlimited submissions. Each signup or contact message is emailed to the shop inbox. The privacy note is in `policies.html#privacy`.
+
+The homepage Founding Crew form, the Notify me forms on shop pages, the contact form, and Vex’s chat all use this same key.
 
 ## Design locks
 

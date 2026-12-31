@@ -45,7 +45,7 @@
     "name": "Wellkeepers",
     "buys": "Barter only",
     "tradeRule": "Sells water, the rarest thing in the belt, by barter only: one jar for one good, no money. Their stores never run dry, so they can always sell.",
-    "weakness": "Nearly blind in daylight. They won’t leave the tunnels, so someone has to fly the jars out.",
+    "weakness": "They can’t dig and haul at the same time.",
     "rival": "Starwake Comet: sells water cheap, then leaves."
   },
   "farfallen": {
