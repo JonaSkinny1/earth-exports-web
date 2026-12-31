@@ -181,7 +181,7 @@
         picks.appendChild(a);
       });
       body.appendChild(kicker); body.appendChild(title); body.appendChild(line); body.appendChild(picks);
-      actions.appendChild(link("sg-btn", "alien-index.html", "Meet all 23 alien neighbors and trading partners"));
+      actions.appendChild(link("sg-btn", "alien-index.html", "Meet all 23 neighbors and trading partners"));
     }
 
     if (top) { body.appendChild(kicker); body.appendChild(title); body.appendChild(line); }
