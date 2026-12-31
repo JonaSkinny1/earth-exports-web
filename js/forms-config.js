@@ -1,11 +1,18 @@
-/* PREVIEW: provider setup needs the shop owner's own account and explicit setup approval.
-   Replace the YOUR_* IDs below only after connection; placeholders keep mail-draft mode. */
-/* Earth Exports · form settings (the ONE place to paste Formspree form IDs).
-   How to get an ID: README.md → "Contact + signup forms (Formspree)".
-   While an ID still starts with "YOUR_", that form falls back to opening the visitor's
-   email app with a prefilled message to earthexportsshop@gmail.com (nothing is lost). */
+/* Earth Exports · form settings.
+   THE ONE CONFIG VALUE for the Founding Crew launch list:
+
+     SILENTFORMS_ACCESS_KEY
+
+   How to get it (no paid plan, no password account):
+   1. Open https://silentforms.com/get-access-key
+   2. Enter earthexportsshop@gmail.com and click the confirmation link in that inbox.
+   3. Copy the access key they show you.
+   4. Paste it below in place of YOUR_SILENTFORMS_ACCESS_KEY.
+   5. Save, then send one test signup from the homepage.
+
+   While the key still starts with YOUR_, the forms stay honest: they do not
+   claim a signup succeeded, and they ask the visitor to email the shop. */
 window.EE_FORMS = window.EE_FORMS || {
-  CONTACT_FORM_ID: "YOUR_CONTACT_FORM_ID", // e.g. "xayzabcd" from https://formspree.io/f/xayzabcd
-  NOTIFY_FORM_ID: "YOUR_NOTIFY_FORM_ID",   // separate form for "Get notified when the shop opens"
+  SILENTFORMS_ACCESS_KEY: "YOUR_SILENTFORMS_ACCESS_KEY",
   EMAIL: "earthexportsshop@gmail.com"
 };

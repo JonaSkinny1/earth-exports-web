@@ -3,8 +3,9 @@
    Auto-shows once per visitor after ~25–40 s on the site or after scrolling past halfway, never in the
    first 10 s, never on contact.html / policies.html, and never while it would cover the hero Earth goods /
    Space goods buttons (small phones; it waits until they scroll away). "Not now" (or closing it) snoozes it for 7 days.
-   The footer "Early access" Vex button reopens it any time. Signup = Formspree NOTIFY_FORM_ID via
-   window.EEForms (js/contact-form.js), falling back to a "Notify me" mailto while the ID is a placeholder. */
+   The footer "Early access" Vex button reopens it any time. Signup uses the Founding Crew
+   SilentForms key in js/forms-config.js. If that key is still a placeholder, the chat never
+   claims the visitor is on the list. */
 (function () {
   "use strict";
   if (/(^|\/)(contact|policies)\.html$/.test(location.pathname)) return;
@@ -27,12 +28,12 @@
     '<path class="vf-mouth" d="M50 65 q10 7 20 0"/>' +
     '<path class="vf-gem" d="M86 94 l5 6 -5 10 -5 -10 Z"/></svg>';
   var LINES = {
-    hello: "Psst. Want to see the underground stuff before anyone else?",
-    ask: "Smart. Drop your email and I’ll slip you word before the shop opens to everyone.",
-    ok: "Done. You’re on the early-access list. Act natural.",
-    mailto: "An email draft should open. We cannot confirm signup until you send it and the shop receives it. If it did not open, email earthexportsshop@gmail.com.",
+    hello: "Psst. Want first word when the Field Guide and collectibles are ready?",
+    ask: "Smart. Drop your email for the Founding Crew list.",
+    ok: "Done. You’re on the Founding Crew list. Act natural.",
+    mailto: "Signup is not active yet. Nothing was sent. Email earthexportsshop@gmail.com and we will add you.",
     err: "Hm, the line crackled. Try again, or email the shop at earthexportsshop@gmail.com.",
-    again: "Back so soon? The early-access list is still open."
+    again: "Back so soon? The Founding Crew list is still open."
   };
 
   var el, log, actions, form, opener = null, open = false, typingTimer = null;
@@ -48,7 +49,7 @@
     el.innerHTML =
       '<div class="vc-head">' + AV +
         '<div class="vc-id"><p class="vc-title" id="vc-title">Vex <span>· early access</span></p>' +
-        '<p class="vc-sub">Earth Exports shop newsletter</p></div>' +
+        '<p class="vc-sub">Founding Crew launch list</p></div>' +
         '<button type="button" class="vc-x" aria-label="Close the early-access chat">✕</button>' +
       '</div>' +
       '<div class="vc-log" aria-live="polite"></div>' +
@@ -61,7 +62,7 @@
         '<input type="hidden" name="source" value="Vex chat">' +
         '<p class="form-status" role="status" aria-live="polite"></p>' +
       '</form>' +
-      '<p class="vc-note" id="vc-note">The shop’s early-access email list: one note when we open. <a href="policies.html#privacy">Privacy</a></p>';
+      '<p class="vc-note" id="vc-note">Founding Crew list: first access to the Field Guide, collectibles, and transmissions. We only use your email for launch notes. <a href="policies.html#privacy">Privacy</a></p>';
     var pl = document.querySelector('footer a[href$="policies.html"]');
     if (pl) el.querySelector(".vc-note a").setAttribute("href", pl.getAttribute("href") + "#privacy");
     document.body.appendChild(el);
@@ -69,15 +70,24 @@
     el.querySelector(".vc-x").addEventListener("click", function () { close("x"); });
     el.querySelector(".vc-no").addEventListener("click", function () { close("notnow"); });
     el.querySelector(".vc-yes").addEventListener("click", showForm);
-    if (window.EEForms) {
-      window.EEForms.wire(form, (window.EEForms.cfg || {}).NOTIFY_FORM_ID, function () {
-        return window.EEForms.notifyMail(el.querySelector("#vc-email").value.trim());
-      }, "You’re on the early-access list.", { onResult: function (kind) {
-        if (kind === "ok") { var s = load(); s.joined = Date.now(); save(s); }
-        if (kind === "ok") { form.hidden = true; log.innerHTML = ""; }
-        say(LINES[kind] || LINES.err, 0);
+    form.classList.add("founding-form");
+    form.setAttribute("data-source", "Vex chat");
+    if (window.EEForms && window.EEForms.wireFounding) window.EEForms.wireFounding(form);
+    var statusEl = form.querySelector(".form-status");
+    if (statusEl && window.MutationObserver) {
+      new MutationObserver(function () {
+        var txt = statusEl.textContent || "";
+        if (/You’re on the Founding Crew list/.test(txt)) {
+          var s = load(); s.joined = Date.now(); save(s);
+          form.hidden = true; log.innerHTML = "";
+          say(LINES.ok, 0);
+        } else if (/not active yet|not connected/.test(txt)) {
+          say(LINES.mailto, 0);
+        } else if (/didn’t go through|couldn’t reach/.test(txt)) {
+          say(LINES.err, 0);
+        }
         pad();
-      } });
+      }).observe(statusEl, { childList: true, characterData: true, subtree: true });
     }
   }
   function msg(text, cls) { var p = document.createElement("p"); p.className = "vc-msg" + (cls ? " " + cls : ""); p.textContent = text; log.appendChild(p); pad(); return p; }
