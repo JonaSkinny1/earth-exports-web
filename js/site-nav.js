@@ -1,6 +1,8 @@
 /* Earth Exports · four main menus, plus About. Works on every page, including files/ and 404. */
 (function () {
   "use strict";
+  if (window.__eeNavBooted) return;
+  window.__eeNavBooted = true;
   var nav = document.getElementById("site-nav");
   if (!nav) return;
 

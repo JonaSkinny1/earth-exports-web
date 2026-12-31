@@ -4,6 +4,8 @@
    YOUR_ placeholder, the page never claims a signup or message was delivered. */
 (function () {
   "use strict";
+  if (window.__eeFormsBooted) return;
+  window.__eeFormsBooted = true;
   var CFG = window.EE_FORMS || {};
   var TO = CFG.EMAIL || "earthexportsshop@gmail.com";
   var ENDPOINT = "https://silentforms.com/api/submit";
@@ -31,7 +33,7 @@
   var mailLink = '<a href="mailto:' + TO + '">' + TO + "</a>";
 
   function pendingNote() {
-    return "This form is not connected yet, so nothing was sent and you are not on the list. Email us at " + mailLink + " and we will add you.";
+    return "Signup is not active yet. Nothing was sent and you are not on the list. Email us at " + mailLink + " and we will add you.";
   }
 
   function postSilent(form, extra) {
@@ -59,6 +61,8 @@
   }
 
   function wire(form, buildMail, okMsg, extra) {
+    if (!form || form.dataset.wired === "1") return;
+    form.dataset.wired = "1";
     var key = CFG.SILENTFORMS_ACCESS_KEY;
     var live = configured(key);
     form.dataset.mode = live ? "silentforms" : "pending";
@@ -100,7 +104,6 @@
 
   function wireFounding(form) {
     if (!form || form.dataset.wired === "1") return;
-    form.dataset.wired = "1";
     var interest = form.querySelector("[name=interest]");
     wire(form, null, "You’re on the Founding Crew list. We’ll write when the Field Guide, collectibles, or transmissions are ready.", {
       subject: "Founding Crew signup",
